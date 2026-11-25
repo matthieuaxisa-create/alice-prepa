@@ -1062,6 +1062,13 @@ html.theme-wahou .souv::after{content:"";position:absolute;inset:0;z-index:2;bor
 .souv-foot .chip{flex:1 1 170px;justify-content:center;min-height:46px;border-radius:12px}
 .souv-foot .chip svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .souv.vu .souv-foot .chip{color:var(--chalk);border-color:rgb(255 110 140 / .6);background:rgb(255 50 90 / .16)}
+.souv-where{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:16px;background:rgb(255 50 90 / .08);border:1px solid rgb(255 110 140 / .3)}
+.souv-q{font:700 12px/1.2 var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:#ff9fb4}
+.souv-ch{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.souv-ch .chip{justify-content:center;min-height:46px;border-radius:12px;color:var(--chalk);border-color:rgb(255 110 140 / .55);background:rgb(255 50 90 / .14)}
+.souv-ch .chip svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tr-it.wk .tr-time{align-items:center;justify-content:center}
+.tr-it.wk .tr-time svg{width:24px;height:24px;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .souv.keep{animation:none;box-shadow:0 16px 38px rgb(0 0 0 / .45),0 0 54px rgb(255 80 120 / .55)}
 .souv.hey{animation:ntf-hey .7s ease-in-out 2}
 .souv-fly{position:fixed;z-index:76;pointer-events:none;margin:0;border-radius:16px;box-shadow:0 14px 40px rgb(0 0 0 / .5),0 0 30px rgb(255 60 100 / .5)}
@@ -1086,6 +1093,45 @@ html.theme-wahou .souv::after{content:"";position:absolute;inset:0;z-index:2;bor
 @keyframes hrt-glow{50%{transform:scale(1.12);opacity:.7}}
 .pf.souv-pf{background:rgb(255 50 90 / .14);overflow:visible}
 .souv-badge{display:inline-flex;align-items:center;gap:4px;font:700 10px/1 var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:linear-gradient(100deg,#ff3d7f,#e8001f);padding:3px 6px;border-radius:4px;margin-left:6px;vertical-align:2px}
+/* « La pensée » avec le cœur : le cœur tourne en haut à droite à la place des projecteurs, reflets roses */
+.ntf > .hrt3d.ntf-h{position:absolute;top:4px;right:8px;z-index:1;pointer-events:none}
+.ntf.hrt{border-color:rgb(255 110 140 / .42);background:radial-gradient(90% 70% at 100% 0,rgb(255 50 90 / .24),transparent 60%),linear-gradient(165deg,var(--deck-2),var(--ink) 92%);animation:ntf-in .75s cubic-bezier(.2,.9,.3,1.15) both,souv-glow 3.6s ease-in-out 1.6s infinite}
+html.theme-wahou .ntf.hrt{background:radial-gradient(90% 70% at 100% 0,rgb(255 50 100 / .28),transparent 60%),linear-gradient(165deg,rgb(44 31 92 / .9),rgb(16 11 42 / .92) 92%)}
+html.theme-wahou .ntf.hrt::after{background:linear-gradient(120deg,#ff3d7f,#ff1f3d 40%,#ffd23f 72%,#3d7bff)}
+.ntf.hrt .ntf-t{background:linear-gradient(100deg,#ff9fb4,#ffe7a8);-webkit-background-clip:text;background-clip:text}
+.ntf.hrt .ntf-p{font-size:23px;line-height:1.32;text-shadow:0 0 24px rgb(255 90 120 / .55)}
+.ntf.hrt .ntf-hint{color:#ff9fb4}
+.ntf.hrt.keep{animation:none;box-shadow:0 16px 38px rgb(0 0 0 / .45),0 0 54px rgb(255 80 120 / .55)}
+.ntf.hrt.hey{animation:ntf-hey .7s ease-in-out 2}
+.ntf.pin.hrt,.ntf.read.hrt{animation:none}
+.ntf.read.hrt .ntf-p{font-size:26px}
+.ph-from .hrt3d.xs{width:20px;height:20px;perspective:160px;margin:-3px 0}
+.hrt3d.xs::before,.hrt3d.xs .hrt-sh{display:none}
+.hrt3d.xs .hrt-spin{width:15px;height:14px}
+/* Nouvelles vidéos sur l'accueil : reflets turquoise, deux miniatures côte à côte */
+.nvc-wrap{display:block}
+.nvc{position:relative;isolation:isolate;display:flex;flex-direction:column;gap:12px;padding:15px 16px 16px;border-radius:24px;overflow:hidden;color:var(--chalk);background:radial-gradient(85% 60% at 100% 0,rgb(40 220 210 / .2),transparent 62%),linear-gradient(165deg,var(--deck-2),var(--ink) 92%);border:1px solid rgb(80 230 220 / .4);box-shadow:0 16px 38px rgb(0 0 0 / .45),0 0 30px rgb(40 220 210 / .14);animation:ntf-in .75s cubic-bezier(.2,.9,.3,1.15) both}
+.nvc > *{position:relative;z-index:1}
+html.theme-wahou .nvc{border-color:transparent;background:radial-gradient(85% 60% at 100% 0,rgb(40 220 210 / .24),transparent 62%),linear-gradient(165deg,rgb(44 31 92 / .9),rgb(16 11 42 / .92) 92%);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3)}
+html.theme-wahou .nvc::after{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;padding:1.5px;background:linear-gradient(120deg,#2de2d0,#3d7bff 45%,#ff3d7f 78%,#ffd23f);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.nvc .ntf-app{padding-right:0}
+.nvc-msg{font:400 24px/1.22 var(--f-hand);color:#fff;text-shadow:0 0 24px rgb(40 220 210 / .45);overflow-wrap:anywhere}
+.nvc-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nvc-v{display:flex;flex-direction:column;gap:5px;min-width:0}
+.nvc-v .souv-vid{border-radius:12px}
+.nvc-v .souv-play{width:40px;height:40px;margin:-20px 0 0 -20px;box-shadow:0 0 0 4px rgb(255 255 255 / .16),0 6px 18px rgb(0 0 0 / .5)}
+.nvc-v .souv-play svg{width:18px;height:18px;margin-left:2px}
+.nvc-v .souv-dur{right:6px;bottom:6px;font-size:10.5px;text-transform:uppercase}
+.nvc-v b{margin-top:3px;font:600 13.5px/1.25 var(--f-body);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.nvc-v small{font-size:11.5px;line-height:1.25;color:var(--dust)}
+.nvc-tr{display:flex;flex-direction:column;gap:10px;padding:12px;border-radius:16px;background:rgb(40 220 210 / .08);border:1px solid rgb(80 230 220 / .3)}
+.nvc-tr p{display:flex;align-items:flex-start;gap:9px;margin:0;font:600 15px/1.35 var(--f-body);color:var(--chalk)}
+.nvc-tr p svg{width:20px;height:20px;flex:none;margin-top:-1px;fill:none;stroke:#7ff0e6;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nvc-tr.on p b{color:#7ff0e6}
+.nvc-tr .chip{align-self:flex-start;color:#7ff0e6;border-color:rgb(80 230 220 / .45);background:rgb(40 220 210 / .1)}
+.nvc-range{justify-content:center;min-height:46px;border-radius:12px}
+.nvc-range svg{width:16px;height:16px}
+.nvc.keep{animation:none;box-shadow:0 16px 38px rgb(0 0 0 / .45),0 0 54px rgb(40 220 210 / .5)}
 .ntf.read.big .ntf-t{font-size:clamp(56px,17vw,84px)}
 .ntf.read .ntf-p.rich{font-size:21.5px;gap:12px}
 .ntf.read .ntf-q{font-size:25px}
@@ -1728,6 +1774,9 @@ const VIDS = [
   {u:FB('383589781132842'),t:'Attaque à 45° · 3 (+ pivot)',a:'Facebook',c:'1c1',s:['jeu-pm']},
   {u:FB('1088373685780901'),t:'Attaque à 45° · 4',a:'Facebook',c:'1c1',s:['jeu-pm']},
   {u:FB('396051383364191'),t:'Attaque à 45° · 5',a:'Facebook',c:'1c1',s:['jeu-pm']},
+  // nv:'nv1' = annoncées sur l'accueil par la carte « Nouvelles vidéos » (NVIDS).
+  {u:'https://www.youtube.com/shorts/HIwKYHJD5wE',t:'Se séparer de la défense : le jeu de pieds',a:'HoopStudy · Short',c:'appuis',s:[],fresh:true,nv:'nv1'},
+  {u:YT('pv48sXW2Fa4'),t:'Les 5 meilleurs exercices de dribble · avec Isaiah Thomas',a:'Phil Handy',c:'dribble',s:[],fresh:true,nv:'nv1'},
   {u:YT('FTB-sUXtp-k'),t:'Dribble et finitions : la séance complète de Jewell Loyd',a:'Phil Handy',c:'dribble',s:[],fresh:true,souv:'s1'},
   {u:'https://www.youtube.com/shorts/8JNX9DDJrUM',t:'10 appuis que toute joueuse doit maîtriser',a:'Danny Cooper · Short',c:'appuis',s:[],fresh:true},
   {u:'https://www.youtube.com/shorts/SJ6VXQ-PewQ',t:'Hip swivel contre la prise à deux, puis pull-up à 3 pts',a:'Danny Cooper · Short',c:'1c1',s:[],fresh:true},
@@ -2137,6 +2186,7 @@ function vAccueil(){
   const lm = lastMatch();
   return `
   ${ntfHTML() || ntfPinHTML()}
+  ${nvHTML()}
   ${souvHTML()}
   ${bookHTML()}
   ${rpeHomeHTML()}
@@ -4467,8 +4517,17 @@ function tpText(k, bilan){
 }
 function shTrSend(){
   const src = SH.src || {}, L = trUpcoming(10);
-  const what = src.k === 'vid' ? '« ' + vidTitle(src.u) + ' »' : 'Ta routine « ' + (String(src.part).startsWith('d-') ? dowName(src.part.slice(2)) : (RT.find(r => r[0] === src.part) || [, 'Routine'])[1]) + ' »';
-  return `<div class="sh-title"><span class="eyebrow gold">Avant un entraînement</span><h2>Quelle séance ?</h2><p>${esc(what)} s’ajoutera à ta routine d’avant-entraînement.</p></div>
+  const many = src.k === 'vids' && src.us.length > 1;
+  const what = src.k === 'vids' ? (many ? 'Les ' + src.us.length + ' nouvelles vidéos' : '« ' + vidTitle(src.us[0]) + ' »') : src.k === 'vid' ? '« ' + vidTitle(src.u) + ' »' : 'Ta routine « ' + (String(src.part).startsWith('d-') ? dowName(src.part.slice(2)) : (RT.find(r => r[0] === src.part) || [, 'Routine'])[1]) + ' »';
+  // Depuis la carte de la vidéo souvenir : la routine de la semaine (Technique) OU une séance.
+  const wk = !!src.souv, us = src.k === 'vids' ? src.us : [src.u];
+  const inWk = wk && us.every(u => ((rtDoc().tech || {}).vids || []).includes(u));
+  if(wk) return `<div class="sh-title"><span class="eyebrow gold">Ma routine</span><h2>Où ${many ? 'les' : 'la'} mettre ?</h2><p>${esc(what)} ${many ? 'iront' : 'ira'} dans ta routine de la semaine, ou avant un entraînement.</p></div>
+  <div class="stack"><button class="tr-it wk" data-act="trsend-week" style="--c:var(--gold)"><span class="tr-time">${svg('list')}</span><i></i><span class="tr-main"><b>Ma routine de la semaine</b><small>Partie Technique${inWk ? ' · déjà dedans' : ''}</small></span>${svg(inWk ? 'check' : 'plus')}</button></div>
+  <div class="h-sec" style="margin-top:18px"><h2>Avant un entraînement</h2></div>
+  ${L.length ? `<div class="stack">${L.map(({t, d}) => { const T = TRK[t.type] || TRK.autre, A = (S.entrprep[tpKey(d, t.id)] || {}).avant || []; return `<button class="tr-it" data-act="trsend-go" data-id="${esc(t.id)}" data-d="${d}" style="--c:${T[3]}"><span class="tr-time"><b>${hhm(t.s)}</b><small>${hhm(t.e)}</small></span><i></i><span class="tr-main"><b>${esc(dayWord(d))} · ${esc(trTitle(t))}</b><small>${A.length ? `Déjà ${A.length} élément${A.length > 1 ? 's' : ''} avant la séance` : esc(t.lieu || T[1])}</small></span>${svg('plus')}</button>`; }).join('')}</div>`
+    : `<p class="small muted">Aucun entraînement dans ton planning pour les deux prochaines semaines. Tu peux en ajouter dans <a href="#entrainements" style="color:var(--gold)">Programme › Planning entraînements</a>.</p>`}`;
+  return `<div class="sh-title"><span class="eyebrow gold">Avant un entraînement</span><h2>Quelle séance ?</h2><p>${esc(what)} ${many ? 's’ajouteront' : 's’ajoutera'} à ta routine d’avant-entraînement.</p></div>
   ${L.length ? `<div class="stack">${L.map(({t, d}) => { const T = TRK[t.type] || TRK.autre, A = (S.entrprep[tpKey(d, t.id)] || {}).avant || []; return `<button class="tr-it" data-act="trsend-go" data-id="${esc(t.id)}" data-d="${d}" style="--c:${T[3]}"><span class="tr-time"><b>${hhm(t.s)}</b><small>${hhm(t.e)}</small></span><i></i><span class="tr-main"><b>${esc(dayWord(d))} · ${esc(trTitle(t))}</b><small>${A.length ? `Déjà ${A.length} élément${A.length > 1 ? 's' : ''} avant la séance` : esc(t.lieu || T[1])}</small></span>${svg('plus')}</button>`; }).join('')}</div>`
     : `<div class="empty">Ton planning d’entraînements est vide pour les deux prochaines semaines. Ajoute tes séances dans <a href="#entrainements" style="color:var(--gold)">Programme › Planning entraînements</a>.</div>`}`;
 }
@@ -5011,8 +5070,15 @@ const NEW_ACT = {
     const src = SH && SH.src, id = el.dataset.id, d = el.dataset.d, k = tpKey(d, id); if(!src || !guard()) return;
     const doc = tpBuild(k), A = doc.avant || [];
     if(src.k === 'vid'){ if(!A.some(x => x.k === 'vid' && x.u === src.u)) doc.avant = [...A, {k:'vid', u:src.u, done:false}]; }
+    else if(src.k === 'vids') doc.avant = [...A, ...src.us.filter(u => !A.some(x => x.k === 'vid' && x.u === u)).map(u => ({k:'vid', u, done:false}))];
     else { const o = tpRtChoices().find(x => x.part === src.part); if(!o){ toast('Cette partie de ta routine est vide.'); return; } doc.avant = [...A.filter(x => !(x.k === 'rt' && x.part === o.part)), tpItemFrom(o)]; }
-    tpCommit(k, doc, 100); closeSheet(); toast(`Ajouté avant l’entraînement : ${dayWord(d).toLowerCase()} ${hhm((S.planning[id] || {}).s)}.`);
+    tpCommit(k, doc, 100); closeSheet(); trSent(src, 'programme', `${src.k === 'vids' && src.us.length > 1 ? 'Ajoutées' : 'Ajouté'} avant l’entraînement : ${dayWord(d).toLowerCase()} ${hhm((S.planning[id] || {}).s)}.`);
+  },
+  'trsend-week': () => {
+    const src = SH && SH.src; if(!src || !guard()) return;
+    const us = src.k === 'vids' ? src.us : [src.u], cur = (rtDoc().tech || {}).vids || [];
+    rtSet('tech', {vids:[...cur, ...us.filter(u => !cur.includes(u))]}); buzz(20);
+    closeSheet(); trSent(src, 'routine', `${us.length > 1 ? 'Ajoutées' : 'Ajoutée'} à ta routine de la semaine, partie Technique.`);
   },
   // Photos de fond
   'bg-open': el => openSheet({type:'bg', g:el.dataset.g || tabOf(S.tab)}),
@@ -5631,11 +5697,12 @@ function phrasesTeaser(){
 }
 function phRow(text, id, own){
   const doc = S.phrases[id] || {}, from = own && doc.src === 'mot' ? doc.from || NOTIF_TITLE : '';
-  // Un message sur plusieurs lignes (YES DAY…) ne va pas dans le livre : la case l'épingle en haut de l'accueil.
-  const rich = own && String(text).includes('\n'), on = rich ? !!doc.pin : phraseOn(text);
+  // Un message sur plusieurs lignes (YES DAY…) ou à cœur ne va pas dans le livre : la case l'épingle en haut de l'accueil.
+  const hrt = own && doc.src === 'mot' && !!(ntfOf(id) || {}).hrt;
+  const rich = own && (String(text).includes('\n') || hrt), on = rich ? !!doc.pin : phraseOn(text);
   return `<div class="phrow ${on ? 'on' : ''} ${own && S.phFresh === id ? 'fresh' : ''}">
     <button class="phchk" ${rich ? `data-act="ntf-where" data-v="${on ? 'mental' : 'home'}" data-id="${esc(id)}"` : `data-act="ph-home" data-t="${esc(text)}"`} aria-pressed="${on}" aria-label="${on ? 'Retirer de l’accueil' : 'Afficher à l’accueil'}">${svg('check')}</button>
-    <p>${from ? `<small class="ph-from">${svg('spark')}${esc(from)}</small>` : ''}${esc(text)}</p>
+    <p>${from ? `<small class="ph-from">${hrt ? hrtHTML('xs') : svg('spark')}${esc(from)}</small>` : ''}${esc(text)}</p>
     ${own ? `<button class="vdel" data-act="ph-del" data-id="${esc(id)}" aria-label="Supprimer cette phrase">${svg('trash')}</button>` : ''}
   </div>`;
 }
@@ -5695,8 +5762,15 @@ Je suis déçue de ma prestation qui n’était pas à la hauteur de mon engagem
 Mais mon mental reste intact : OUI. Il va m’aider à continuer à m’entraîner dur, avec le plaisir de défendre dur et d’attaquer dur.
 “Je nourris l’attaque grâce à ma défense et j’attaque la défense pour nourrir l’équipe.”
 La vie est belle : j’apprends d’hier et je profite d’aujourd’hui pour construire mon rêve de demain.`},
+  // hrt:true = le cœur qui tourne à la place des projecteurs, la phrase en entier sur la carte, puis « Accueil ou Mental ? ».
+  {id:'n3', d:'2026-11-25', hrt:true, text:'Chaque jour est une nouvelle opportunité de changer ta vie et de vivre tes rêves. Je suis meilleure qu’hier et, avec mon énergie, je vais vivre les moments de cette journée avec passion, et je serai meilleure demain, et fière.'},
 ];
 const ntfTitle = n => (n && n.t) || NOTIF_TITLE;
+// Le message d'où vient une phrase gardée (pour retrouver son cœur), et le décor de la carte : cœur ou projecteurs.
+const ntfOf = id => NOTIFS.find(x => phraseId(x.text) === id);
+const ntfDeco = n => n && n.hrt ? hrtHTML('ntf-h') : spotsHTML();
+// Un message à cœur s'affiche en entier, sauf s'il fait plusieurs lignes.
+const ntfLg = (t, n) => n && n.hrt ? String(t).includes('\n') : ntfLong(t);
 // Texte corrigé après coup (YES DAY au féminin, 16 novembre) : une copie déjà gardée dans Mes phrases est remplacée par
 // le nouveau texte, avec ses réglages (épinglée, livre). Clé = l'identifiant de l'ancien texte, valeur = l'id du message.
 const NTF_FIX = {p10p2atd:'n2'};
@@ -5734,11 +5808,11 @@ const ntfLong = t => String(t).includes('\n') || String(t).length > 160;
 const ntfPeek = t => `<span class="ntf-p peek">« ${esc(String(t).split('\n')[0].trim())} …</span>`;
 function ntfHTML(){
   const n = ntfNext(); if(!n) return '';
-  const lg = ntfLong(n.text);
+  const lg = ntfLg(n.text, n);
   return `<section class="ntf-wrap">
-    <button class="ntf ${n.t ? 'big' : ''}" data-act="${lg ? 'ntf-read' : 'ntf-keep'}" data-id="${n.id}" data-n="${n.id}" aria-label="${esc(ntfTitle(n))} : ${esc(lg ? 'touche pour lire le message en plein écran.' : n.text + ' Touche pour le garder dans Mes phrases.')}">
-      ${spotsHTML()}
-      <span class="ntf-app"><img src="icons/icon-192.png" alt="">De l’ombre à la lumière</span>
+    <button class="ntf ${n.t ? 'big' : ''} ${n.hrt ? 'hrt' : ''}" data-act="${lg ? 'ntf-read' : 'ntf-keep'}" data-id="${n.id}" data-n="${n.id}" aria-label="${esc(ntfTitle(n))} : ${esc(lg ? 'touche pour lire le message en plein écran.' : n.text + ' Touche pour le garder dans Mes phrases.')}">
+      ${ntfDeco(n)}
+      <span class="ntf-app"><img src="icons/icon-192.png" alt="">${n.hrt ? 'Message de la semaine' : 'De l’ombre à la lumière'}</span>
       <span class="ntf-t">${esc(ntfTitle(n))}</span>
       ${lg ? ntfPeek(n.text) : ntfBody(n.text)}
       <span class="ntf-foot"><span class="ntf-hint">${svg('spark')}${lg ? 'Touche pour lire' : `Touche pour ${n.t ? 'le' : 'la'} garder`}</span><small>${ntfWhen(n.d)}</small></span>
@@ -5748,12 +5822,12 @@ function ntfHTML(){
 // Le message qu'Alice a choisi de garder sur l'accueil : en haut, jusqu'à ce qu'elle le range dans Mental.
 function ntfPinHTML(){
   const p = phraseDocs().filter(x => x.pin).sort((a, b) => b.pin - a.pin)[0]; if(!p) return '';
-  const n = NOTIFS.find(x => phraseId(x.text) === p.id);
+  const n = ntfOf(p.id);
   return `<section class="ntf-wrap">
-    <article class="ntf pin ${(p.from || '') !== NOTIF_TITLE ? 'big' : ''}">
-      ${spotsHTML()}
+    <article class="ntf pin ${(p.from || '') !== NOTIF_TITLE ? 'big' : ''} ${n && n.hrt ? 'hrt' : ''}">
+      ${ntfDeco(n)}
       <span class="ntf-app"><img src="icons/icon-192.png" alt="">Mon message${n ? ' · ' + esc(frDate(parseISO(n.d), {weekday:'long', day:'numeric', month:'long'})) : ''}</span>
-      ${ntfLong(p.text) ? `<button class="ntf-open" data-act="ntf-read" data-p="${esc(p.id)}" aria-label="Lire le message en plein écran"><span class="ntf-t">${esc(p.from || NOTIF_TITLE)}</span>${ntfPeek(p.text)}<span class="ntf-hint">${svg('spark')}Touche pour lire</span></button>`
+      ${ntfLg(p.text, n) ? `<button class="ntf-open" data-act="ntf-read" data-p="${esc(p.id)}" aria-label="Lire le message en plein écran"><span class="ntf-t">${esc(p.from || NOTIF_TITLE)}</span>${ntfPeek(p.text)}<span class="ntf-hint">${svg('spark')}Touche pour lire</span></button>`
         : `<h2 class="ntf-t">${esc(p.from || NOTIF_TITLE)}</h2>${ntfBody(p.text)}`}
       <span class="ntf-foot"><button class="chip" data-act="ntf-where" data-v="mental" data-id="${esc(p.id)}">${svg('mental')}Le ranger dans Mental</button></span>
     </article>
@@ -5763,8 +5837,8 @@ function ntfPinHTML(){
 function shNtfRead(){
   const n = SH.nid ? NOTIFS.find(x => x.id === SH.nid) : null, p = SH.pid ? S.phrases[SH.pid] : null, text = n ? n.text : p && p.text;
   if(!text) return '<div class="empty">Ce message n’est plus là.</div>';
-  const nn = n || NOTIFS.find(x => phraseId(x.text) === SH.pid), t = n ? ntfTitle(n) : p.from || NOTIF_TITLE;
-  return `<div class="ntf read ${t !== NOTIF_TITLE ? 'big' : ''}">${spotsHTML()}
+  const nn = n || ntfOf(SH.pid), t = n ? ntfTitle(n) : p.from || NOTIF_TITLE;
+  return `<div class="ntf read ${t !== NOTIF_TITLE ? 'big' : ''} ${nn && nn.hrt ? 'hrt' : ''}">${ntfDeco(nn)}
       <span class="ntf-app"><img src="icons/icon-192.png" alt="">De l’ombre à la lumière${nn ? ' · ' + esc(frDate(parseISO(nn.d), {weekday:'long', day:'numeric', month:'long'})) : ''}</span>
       <h2 class="ntf-t">${esc(t)}</h2>${ntfBody(text)}
     </div>
@@ -5837,8 +5911,8 @@ function ntfKeep(el, nid){
     }
     ls.set('oal-notifs', [...new Set([...ntfDone(), n.id])]); ls.set('oal-ph-new', id);
     rerender();
-    // Un message à titre (YES DAY…) demande où il doit rester ; « La pensée » garde son fonctionnement.
-    if(n.t) setTimeout(() => openSheet({type:'ntfask', id}), CALM.matches ? 0 : 250);
+    // Un message à titre (YES DAY…) ou à cœur demande où il doit rester ; « La pensée » garde son fonctionnement.
+    if(n.t || n.hrt) setTimeout(() => openSheet({type:'ntfask', id}), CALM.matches ? 0 : 250);
     else toast('Rangée dans Mes phrases, onglet Mental. Coche-la si tu veux la voir sur ton accueil.');
   };
   if(!el || !p){ commit(); return; }
@@ -5891,7 +5965,13 @@ function souvHTML(){
       ${v.t ? `<div class="souv-meta"><b>${esc(v.t)}</b><small>${esc([v.a, 'YouTube'].filter(Boolean).join(' · '))}</small></div>` : ''}
       <div class="souv-foot">
         <a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer" data-souv="${s.id}">${svg('play')}${vu ? 'La revoir' : 'Regarder la vidéo'}</a>
-        <button class="chip" data-act="souv-range" data-id="${s.id}">${svg('video')}La ranger dans mes vidéos</button>
+      </div>
+      <div class="souv-where">
+        <span class="souv-q">Où veux-tu la garder ?</span>
+        <div class="souv-ch">
+          <button class="chip" data-act="souv-rt" data-id="${s.id}">${svg('list')}Dans ma routine</button>
+          <button class="chip" data-act="souv-range" data-id="${s.id}">${svg('video')}Dans mes vidéos</button>
+        </div>
       </div>
     </article>
   </section>`;
@@ -5903,8 +5983,8 @@ document.addEventListener('click', e => {
   setTimeout(() => { if(S.tab === 'accueil') rerender(); }, 600);
 });
 // La miniature s'envole jusqu'à l'onglet Vidéos, qui s'illumine.
-function souvFly(from){
-  const tab = document.querySelector('.tab[href="#videos"]');
+function souvFly(from, to='videos'){
+  const tab = document.querySelector(`.tab[href="#${to}"]`);
   if(!tab || !from || CALM.matches || !from.animate) return Promise.resolve();
   const a = from.getBoundingClientRect(), b = tab.getBoundingClientRect();
   const f = from.cloneNode(true); f.classList.add('souv-fly'); f.removeAttribute('href'); f.removeAttribute('data-souv');
@@ -5917,24 +5997,25 @@ function souvFly(from){
     {transform:`translate(${dx}px,${dy}px) scale(.05) rotate(6deg)`, opacity:.3},
   ], {duration:950, easing:'cubic-bezier(.45,0,.65,1)', fill:'forwards'}).finished.catch(() => {}).then(() => {
     f.remove();
-    const t = document.querySelector('.tab[href="#videos"]');
+    const t = document.querySelector(`.tab[href="#${to}"]`);
     if(t){ burstAt(t, {n:30, v:.6}); t.classList.add('pop'); setTimeout(() => t.classList.remove('pop'), 700); }
   });
 }
-function souvRange(el){
-  const s = SOUVS.find(x => x.id === el.dataset.id); if(!s) return;
+// La vidéo souvenir quitte l'accueil : vers Vidéos (« Dans mes vidéos »), Routine ou Programme (après la feuille).
+function souvRange(el, to='videos', msg){
+  const s = SOUVS.find(x => x.id === (el.dataset.id || el.dataset.s)); if(!s) return;
   const card = el.closest('.souv'); if(card && card.classList.contains('keep')) return;
   const wrap = card && card.closest('.souv-wrap'), th = card && card.querySelector('.souv-vid');
   const commit = () => {
     ls.set('oal-souv', [...new Set([...souvDone(), s.id])]);
     rerender();
-    toast('Rangée dans Vidéos, avec le cœur (catégorie Dribble). Tu peux aussi la mettre dans ta routine.');
+    toast(msg || 'Rangée dans Vidéos, avec le cœur (catégorie Dribble). Tu peux aussi la mettre dans ta routine.');
   };
   burstAt(el, {n:40, v:.8}); chime([1047, 1319, 1568, 2093], .07, .11); buzz([30, 40, 60]);
   if(!card || !wrap || CALM.matches || !card.animate){ commit(); return; }
   card.classList.add('keep');
   setTimeout(() => {
-    souvFly(th).then(commit);
+    souvFly(th, to).then(commit);
     if(th) th.style.visibility = 'hidden';
     const h = wrap.offsetHeight;
     wrap.style.overflow = 'hidden';
@@ -5944,9 +6025,82 @@ function souvRange(el){
 
 // Bannière « Appli à jour » : une fois par nouvelle version, après l'allumage des projecteurs.
 // À chaque mise en ligne : APP_V = le numéro de sw.js (alice-v22 → 22), et la phrase MAJ_TXT.
-const APP_V = 26;
-const MAJ_TXT = () => souvNext() ? (ntfNext() ? `${ntfTitle(ntfNext())} et une vidéo souvenir t’attendent sur ton accueil.` : 'Une vidéo souvenir t’attend sur ton accueil.')
-  : ntfNext() ? `${ntfTitle(ntfNext())} t’attend sur ton accueil.` : 'Nouveau : tes cours du jour sur l’accueil, ton RPE relié à tes entraînements, et les semaines A et B.';
+const APP_V = 27;
+const ntfLbl = n => n.hrt && !n.t ? 'un nouveau message de la semaine' : ntfTitle(n);
+const NB = ['', 'une', 'deux', 'trois', 'quatre', 'cinq'];
+// Ce qui attend sur l'accueil, mis bout à bout : « A, B et C t'attendent sur ton accueil. »
+const MAJ_TXT = () => {
+  const a = [ntfNext() && [ntfLbl(ntfNext()), 0], souvNext() && ['une vidéo souvenir', 0], nvNext() && (k => [k > 1 ? `${NB[k] || k} nouvelles vidéos` : 'une nouvelle vidéo', k > 1])(VIDS.filter(v => v.nv === nvNext().id).length)].filter(Boolean);
+  if(!a.length) return 'Nouveau : tes cours du jour sur l’accueil, ton RPE relié à tes entraînements, et les semaines A et B.';
+  const s = a.length > 1 ? a.slice(0, -1).map(x => x[0]).join(', ') + ' et ' + a.at(-1)[0] : a[0][0];
+  return s[0].toUpperCase() + s.slice(1) + (a.length > 1 || a[0][1] ? ' t’attendent' : ' t’attend') + ' sur ton accueil.';
+};
+
+// Nouvelles vidéos : une carte sur l'accueil, juste sous le message de la semaine, avec le message et les vidéos (miniatures), qui propose de les
+// mettre dans la routine d'avant-entraînement (une séance du planning), puis « Les ranger dans mes vidéos » : les miniatures
+// s'envolent vers l'onglet Vidéos et la carte s'en va. Pour une autre annonce : un nouvel id (nv2…) et les vidéos dans VIDS
+// avec nv:'nv2', fresh:true. Seule la dernière annonce est proposée.
+const NVIDS = [
+  {id:'nv1', d:'2026-11-25', msg:'Nouvelles vidéos à disposition pour les routines avant et après les entraînements'},
+];
+const nvDone = () => ls.get('oal-nv', []);
+const nvNext = () => { const a = NVIDS.at(-1); return a && !nvDone().includes(a.id) && VIDS.some(v => v.nv === a.id) ? a : null; };
+const ytId = u => (String(u).match(/(?:v=|shorts\/|youtu\.be\/)([\w-]{11})/) || [])[1] || '';
+function nvHTML(){
+  const a = nvNext(); if(!a) return '';
+  const vs = VIDS.filter(v => v.nv === a.id), n = vs.length;
+  // Déjà mises avant une séance à venir ? La carte le dit, et propose une autre séance.
+  const hit = trUpcoming(10).find(({t, d}) => { const A = (S.entrprep[tpKey(d, t.id)] || {}).avant || []; return vs.every(v => A.some(x => x.k === 'vid' && x.u === v.u)); });
+  const wk = vs.every(v => ((rtDoc().tech || {}).vids || []).includes(v.u));
+  return `<section class="nvc-wrap">
+    <article class="nvc" data-nv="${a.id}">
+      <span class="ntf-app"><img src="icons/icon-192.png" alt="">${n > 1 ? `${n} nouvelles vidéos` : 'Nouvelle vidéo'} · ${esc(ntfWhen(a.d))}</span>
+      <h2 class="nvc-msg">${esc(a.msg)}</h2>
+      <div class="nvc-list">${vs.map(v => { const id = ytId(v.u); return `<div class="nvc-v">
+        <a class="souv-vid" href="${esc(v.u)}" target="_blank" rel="noopener noreferrer" aria-label="Regarder « ${esc(v.t)} » sur YouTube">
+          ${id ? `<img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}
+          <span class="souv-play">${svg('play')}</span>${/shorts\//.test(v.u) ? '<span class="souv-dur">Short</span>' : ''}
+        </a>
+        <b>${esc(v.t)}</b><small>${esc([v.a, CATS[v.c]].filter(Boolean).join(' · '))}</small>
+      </div>`; }).join('')}</div>
+      <div class="nvc-tr ${hit || wk ? 'on' : ''}">
+        ${hit || wk ? `${wk ? `<p>${svg('check')}<span>Dans ta <b>routine de la semaine</b> (Technique)</span></p>` : ''}${hit ? `<p>${svg('check')}<span>Dans ta routine avant l’entraînement : <b>${esc(dayWord(hit.d).toLowerCase())} ${hhm(hit.t.s)}</b></span></p>` : ''}
+          <button class="chip" data-act="nv-tr" data-id="${a.id}">${svg('send')}${hit ? 'Une autre séance' : 'Aussi avant un entraînement'}</button>`
+        : `<p>${svg('target')}<span>Tu veux ${n > 1 ? 'en faire ta routine' : 'la mettre dans ta routine'} avant l’entraînement ?</span></p>
+          <button class="btn block" data-act="nv-tr" data-id="${a.id}">${svg('send')}Oui, avant mon entraînement</button>`}
+      </div>
+      <button class="chip nvc-range" data-act="nv-range" data-id="${a.id}">${svg('video')}${n > 1 ? 'Les ranger' : 'La ranger'} dans mes vidéos</button>
+    </article>
+  </section>`;
+}
+// Après la feuille : une vidéo souvenir s'envole vers l'onglet choisi et quitte l'accueil ; sinon, un simple message.
+function trSent(src, tab, msg){
+  const card = src.souv && document.querySelector(`.souv[data-s="${src.souv}"]`);
+  if(!src.souv){ toast(msg); return; }
+  if(!card){ ls.set('oal-souv', [...new Set([...souvDone(), src.souv])]); rerender(); toast(msg); return; }
+  setTimeout(() => souvRange(card, tab, msg + ' Elle reste aussi dans tes vidéos, avec le cœur.'), 160);
+}
+// « Oui, avant mon entraînement » : la feuille des séances à venir, avec toutes les vidéos de l'annonce d'un coup.
+const nvTr = el => openSheet({type:'trsend', src:{k:'vids', us:VIDS.filter(v => v.nv === el.dataset.id).map(v => v.u)}});
+// « Les ranger dans mes vidéos » : les miniatures s'envolent vers l'onglet Vidéos, la carte s'en va.
+function nvRange(el){
+  const id = el.dataset.id, card = el.closest('.nvc'); if(!card || card.classList.contains('keep')) return;
+  const wrap = card.closest('.nvc-wrap'), th = [...card.querySelectorAll('.souv-vid')];
+  const commit = () => {
+    ls.set('oal-nv', [...new Set([...nvDone(), id])]);
+    rerender();
+    toast('Rangées dans Vidéos › Nouvelles. Tu les retrouves aussi dans ta Routine et « Avant un entraînement ».');
+  };
+  burstAt(el, {n:40, v:.8}); chime([1047, 1319, 1568, 2093], .07, .11); buzz([30, 40, 60]);
+  if(!wrap || CALM.matches || !card.animate){ commit(); return; }
+  card.classList.add('keep');
+  setTimeout(() => {
+    Promise.all(th.map((t, i) => new Promise(r => setTimeout(r, i * 140)).then(() => { const p = souvFly(t); t.style.visibility = 'hidden'; return p; }))).then(commit);
+    const h = wrap.offsetHeight;
+    wrap.style.overflow = 'hidden';
+    wrap.animate([{height:h + 'px', opacity:1, marginBottom:'0px'}, {height:'0px', opacity:0, marginBottom:'-28px'}], {duration:650, delay:400, easing:'cubic-bezier(.4,0,.2,1)', fill:'forwards'});
+  }, 280);
+}
 // Quelqu'un qui ouvre l'appli pour la première fois n'a pas besoin de cette bannière.
 const MAJ_OLD = (() => { try{ return localStorage.getItem('oal-intro') != null || Object.values(Local.data).some(c => c && Object.keys(c).length); }catch{ return false; } })();
 function majCheck(){
@@ -6827,6 +6981,9 @@ function setSetting(patchObj){
 const ACT = {
   'ntf-keep': el => ntfKeep(el),
   'souv-range': el => souvRange(el),
+  'souv-rt': el => { const s = SOUVS.find(x => x.id === el.dataset.id); if(s) openSheet({type:'trsend', src:{k:'vid', u:souvVid(s).u || YT(s.yt), souv:s.id}}); },
+  'nv-tr': el => nvTr(el),
+  'nv-range': el => nvRange(el),
   'ntf-where': el => ntfWhere(el),
   'ntf-read': el => openSheet({type:'ntfread', nid:el.dataset.n || null, pid:el.dataset.p || null}),
   'ntf-keepread': el => ntfKeepRead(el),
