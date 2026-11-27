@@ -1058,6 +1058,20 @@ html.theme-wahou .souv::after{content:"";position:absolute;inset:0;z-index:2;bor
 .souv-meta b{display:block;font:600 16px/1.3 var(--f-body);overflow-wrap:anywhere}
 .souv-meta small{display:block;margin-top:3px;font-size:12.5px;color:var(--dust)}
 .souv-foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* Ma prépa d'avant-match : la carte de l'accueil (style de la vidéo souvenir) et les zones à toucher sur l'affiche */
+.prep-wrap{display:block}
+.prep-imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.prep-im{display:flex;flex-direction:column;gap:7px;text-align:left;min-width:0}
+.prep-im img{display:block;width:100%;aspect-ratio:1/1.12;object-fit:cover;object-position:top;border-radius:14px;border:1px solid rgb(255 255 255 / .16);box-shadow:0 10px 24px rgb(0 0 0 / .45)}
+.prep-im b{font:700 13px/1.2 var(--f-num);letter-spacing:.06em;text-transform:uppercase;color:var(--chalk)}
+.prepc .souv-when svg{stroke-width:1.8}
+.zoom.hot{position:relative}
+.lib-hot{position:absolute;display:block;border-radius:12px;-webkit-tap-highlight-color:transparent}
+.lib-hot:active{background:rgb(255 255 255 / .14)}
+.lib-hint{display:flex;align-items:center;gap:8px;color:#ffb3c8}
+.lib-hint svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lib-card{position:relative}
+.lib-card > .hrt3d.sm{position:absolute;top:2px;right:2px;z-index:1;pointer-events:none}
 .souv-foot .btn{flex:1 1 170px}
 .souv-foot .chip{flex:1 1 170px;justify-content:center;min-height:46px;border-radius:12px}
 .souv-foot .chip svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
@@ -2185,6 +2199,7 @@ function vAccueil(){
   const threads = Object.entries(S.threads).filter(([,t]) => t.lastAt).sort((a,b) => b[1].lastAt - a[1].lastAt).slice(0,2);
   const lm = lastMatch();
   return `
+  ${prepHTML()}
   ${ntfHTML() || ntfPinHTML()}
   ${nvHTML()}
   ${souvHTML()}
@@ -6023,15 +6038,68 @@ function souvRange(el, to='videos', msg){
   }, 280);
 }
 
+/* ---------- Ma prépa d'avant-match : une carte sur l'accueil, avec le cœur qui tourne, jusqu'au soir du match ---------- */
+// Les deux affiches sont aussi dans Ma bibliothèque (LIB_IMGS, hrt:true). « La ranger dans ma bibliothèque » : les vignettes
+// s'envolent vers l'onglet Mental et la carte s'en va. Elle part toute seule le lendemain du match (fin).
+// Pour un autre match : un nouvel id (pm2…), les deux images dans LIB_IMGS, et fin = le lendemain du match.
+const PREPAS = [
+  {id:'pm1', fin:'2026-11-29', f:['prepa-match.jpg', 'mots-match.jpg'], quand:'samedi 17 h', titre:'Ma prépa d’avant-match', match:'Canet – SGO · Halle Pierre de Coubertin', maj:'ta prépa d’avant-match pour Canet – SGO'},
+];
+const prepDone = () => ls.get('oal-prep', []);
+const prepNext = () => { const a = PREPAS.at(-1); return a && !prepDone().includes(a.id) && Date.now() < new Date(a.fin + 'T00:00:00').getTime() ? a : null; };
+function prepHTML(){
+  const a = prepNext(); if(!a) return '';
+  const [p, m] = a.f.map(libIdx); if(p < 0 || m < 0) return '';
+  return `<section class="prep-wrap">
+    <article class="souv prepc" data-p="${a.id}">
+      <div class="souv-top">
+        ${hrtHTML()}
+        <div class="souv-txt">
+          <span class="ntf-app"><img src="icons/icon-192.png" alt="">Pour ton match · ${esc(a.quand)}</span>
+          <h2 class="souv-msg">${esc(a.titre)}</h2>
+          <span class="souv-when">${svg('ball')}${esc(a.match)}</span>
+        </div>
+      </div>
+      <div class="prep-imgs">
+        <button class="prep-im" data-act="lib-img" data-i="${p}"><img src="${libThumb(LIB_IMGS[p])}" alt=""><b>Ma journée, heure par heure</b></button>
+        <button class="prep-im" data-act="lib-img" data-i="${m}"><img src="${libThumb(LIB_IMGS[m])}" alt=""><b>Mes mots pour le match</b></button>
+      </div>
+      <div class="souv-foot">
+        <button class="btn" data-act="lib-img" data-i="${p}">${svg('image')}Voir ma prépa</button>
+        <a class="chip" href="#motsjeu">${svg('book')}Les mots du jeu</a>
+      </div>
+      <button class="chip nvc-range" data-act="prep-range" data-id="${a.id}">${svg('list')}La ranger dans ma bibliothèque</button>
+    </article>
+  </section>`;
+}
+function prepRange(el){
+  const id = el.dataset.id, card = el.closest('.prepc'); if(!card || card.classList.contains('keep')) return;
+  const wrap = card.closest('.prep-wrap'), th = [...card.querySelectorAll('.prep-im img')];
+  const commit = () => {
+    ls.set('oal-prep', [...new Set([...prepDone(), id])]);
+    rerender();
+    toast('Rangée dans Mental › Ma bibliothèque, avec le cœur.');
+  };
+  burstAt(el, {n:40, v:.8}); chime([1047, 1319, 1568, 2093], .07, .11); buzz([30, 40, 60]);
+  if(!wrap || CALM.matches || !card.animate){ commit(); return; }
+  card.classList.add('keep');
+  setTimeout(() => {
+    Promise.all(th.map((t, i) => new Promise(r => setTimeout(r, i * 140)).then(() => { const q = souvFly(t, 'mental'); t.style.visibility = 'hidden'; return q; }))).then(commit);
+    const h = wrap.offsetHeight;
+    wrap.style.overflow = 'hidden';
+    wrap.animate([{height:h + 'px', opacity:1, marginBottom:'0px'}, {height:'0px', opacity:0, marginBottom:'-28px'}], {duration:650, delay:400, easing:'cubic-bezier(.4,0,.2,1)', fill:'forwards'});
+  }, 280);
+}
+
 // Bannière « Appli à jour » : une fois par nouvelle version, après l'allumage des projecteurs.
 // À chaque mise en ligne : APP_V = le numéro de sw.js (alice-v22 → 22), et la phrase MAJ_TXT.
-const APP_V = 27;
+const APP_V = 28;
 const ntfLbl = n => n.hrt && !n.t ? 'un nouveau message de la semaine' : ntfTitle(n);
 const NB = ['', 'une', 'deux', 'trois', 'quatre', 'cinq'];
 // Ce qui attend sur l'accueil, mis bout à bout : « A, B et C t'attendent sur ton accueil. »
 const MAJ_TXT = () => {
-  const a = [ntfNext() && [ntfLbl(ntfNext()), 0], souvNext() && ['une vidéo souvenir', 0], nvNext() && (k => [k > 1 ? `${NB[k] || k} nouvelles vidéos` : 'une nouvelle vidéo', k > 1])(VIDS.filter(v => v.nv === nvNext().id).length)].filter(Boolean);
-  if(!a.length) return 'Nouveau : tes cours du jour sur l’accueil, ton RPE relié à tes entraînements, et les semaines A et B.';
+  const a = [prepNext() && [prepNext().maj, 0], ntfNext() && [ntfLbl(ntfNext()), 0], souvNext() && ['une vidéo souvenir', 0], nvNext() && (k => [k > 1 ? `${NB[k] || k} nouvelles vidéos` : 'une nouvelle vidéo', k > 1])(VIDS.filter(v => v.nv === nvNext().id).length)].filter(Boolean);
+  if(!a.length) return 'Nouveau : ta prépa d’avant-match et tes mots pour le match, dans Mental › Ma bibliothèque.';
   const s = a.length > 1 ? a.slice(0, -1).map(x => x[0]).join(', ') + ' et ' + a.at(-1)[0] : a[0][0];
   return s[0].toUpperCase() + s.slice(1) + (a.length > 1 || a[0][1] ? ' t’attendent' : ' t’attend') + ' sur ton accueil.';
 };
@@ -6128,7 +6196,7 @@ function majClose(go){
   if(!go) return;
   if(S.tab !== 'accueil') location.hash = '#accueil';
   setTimeout(() => {
-    const c = (ntfNext() && $('.ntf')) || $('.souv') || $('.ntf'); if(!c) return;
+    const c = $('.prepc') || (ntfNext() && $('.ntf')) || $('.souv') || $('.ntf'); if(!c) return;
     c.scrollIntoView({behavior:CALM.matches ? 'auto' : 'smooth', block:'center'});
     c.classList.add('hey'); setTimeout(() => c.classList.remove('hey'), 1500);
   }, 380);
@@ -6168,6 +6236,9 @@ const LIB_TEXTS = [
   ]},
 ];
 const LIB_IMGS = [
+  // Les deux affiches du match : « hot » = les boutons dessinés sur l'affiche (en % de l'image), qui marchent dans l'appli.
+  {k:'affiche', f:'prepa-match.jpg', t:'Ma prépa d’avant-match', s:'Affiche · Canet – SGO, samedi 28 novembre', hrt:true, hot:[{x:3.33, y:13.5, w:51.33, h:3.66, go:'mots-match.jpg', l:'Mes mots pour le match'}, {x:17.5, y:79.89, w:41.41, h:1.59, go:'mots-match.jpg', l:'Je relis mes mots pour le match'}], alt:'Affiche « Ma prépa d’avant-match » : la journée du match heure par heure, du vendredi soir à l’entre-deux de 17 h'},
+  {k:'affiche', f:'mots-match.jpg', t:'Mes mots pour le match', s:'Affiche · extraits des mots du jeu', hrt:true, hot:[{x:80.38, y:1.27, w:16.95, h:2.26, go:'prepa-match.jpg', l:'Retour à ma prépa'}, {x:2.67, y:93.51, w:94.67, h:4.01, go:'#motsjeu', l:'Tous les mots du jeu'}], alt:'Affiche « Mes mots pour le match » : les mots et les phrases de chaque moment du match'},
   {k:'affiche', f:'mots-du-jeu.jpg', t:'Les mots du jeu', s:'Affiche A3 · les repères du capitaine', alt:'Affiche « Les mots du jeu » : des mots courts et positifs pour chaque moment du match et de l’entraînement'},
   {k:'affiche', f:'reve-peinture.jpg', t:'Je construis mon rêve', s:'Affiche · Peinture, Alice 12', alt:'Affiche peinte à la manière d’un tableau étoilé : Alice de dos, maillot 12, ballon sous le bras, sur un terrain de quartier, entourée de ses phrases positives'},
   {k:'affiche', f:'reve-graffiti-12.jpg', t:'Je construis mon rêve', s:'Affiche · Mur graffiti, Alice 12', alt:'Affiche : mur couvert de graffitis colorés avec ses phrases positives, Alice de dos, maillot 12, ballon sous le bras, devant le panier'},
@@ -6191,7 +6262,10 @@ function biblioTeaser(){
     <div class="row"><a class="btn ghost" href="#biblio">${svg('list')}Ouvrir ma bibliothèque</a></div>
   </section>`;
 }
-const libCard = i => { const m = LIB_IMGS[i]; return `<button class="lib-card${m.wide ? ' wide' : ''}" data-act="lib-img" data-i="${i}"><img src="${libThumb(m)}" alt="" loading="lazy"><b>${esc(m.t)}</b><small>${esc(m.s)}</small></button>`; };
+const libIdx = f => LIB_IMGS.findIndex(m => m.f === f);
+const libHot = m => (m.hot || []).map(h => { const st = `left:${h.x}%;top:${h.y}%;width:${h.w}%;height:${h.h}%`;
+  return h.go[0] === '#' ? `<a class="lib-hot" href="${h.go}" data-act="close" style="${st}" aria-label="${esc(h.l)}"></a>` : `<button class="lib-hot" data-act="lib-to" data-f="${esc(h.go)}" style="${st}" aria-label="${esc(h.l)}"></button>`; }).join('');
+const libCard = i => { const m = LIB_IMGS[i]; return `<button class="lib-card${m.wide ? ' wide' : ''}" data-act="lib-img" data-i="${i}">${m.hrt ? hrtHTML('sm') : ''}<img src="${libThumb(m)}" alt="" loading="lazy"><b>${esc(m.t)}</b><small>${esc(m.s)}</small></button>`; };
 function vBiblio(){
   const idx = k => LIB_IMGS.map((m,i) => m.k === k || (k === 'affiche' && m.k === 'fond') ? i : -1).filter(i => i >= 0);
   return `
@@ -6233,7 +6307,8 @@ function shLibImg(){
   const i = SH.i, m = LIB_IMGS[i], n = LIB_IMGS.length;
   return `<div class="stack">
     <div><span class="eyebrow gold">${esc(m.s)}</span><h2 class="lib-t">${esc(m.t)}</h2></div>
-    <div class="zoom"><img src="${libSrc(m)}" alt="${esc(m.alt)}"></div>
+    ${m.hot ? `<p class="small lib-hint">${svg('target')}Touche les boutons de l’affiche : ils t’emmènent ${m.f === 'prepa-match.jpg' ? 'à tes mots pour le match' : 'à ta prépa ou dans Les mots du jeu'}.</p>` : ''}
+    <div class="zoom${m.hot ? ' hot' : ''}"><img src="${libSrc(m)}" alt="${esc(m.alt)}">${libHot(m)}</div>
     <p class="small muted">Pour l’enregistrer dans tes photos, appuie longuement sur l’image.${m.k === 'fond' ? ' Elle fera un beau fond d’écran.' : ''}</p>
     <div class="row" style="justify-content:space-between">
       <button class="btn ghost" data-act="lib-go" data-d="-1" ${i === 0 ? 'disabled' : ''}>${svg('prev')}Précédent</button>
@@ -6984,6 +7059,8 @@ const ACT = {
   'souv-rt': el => { const s = SOUVS.find(x => x.id === el.dataset.id); if(s) openSheet({type:'trsend', src:{k:'vid', u:souvVid(s).u || YT(s.yt), souv:s.id}}); },
   'nv-tr': el => nvTr(el),
   'nv-range': el => nvRange(el),
+  'prep-range': el => prepRange(el),
+  'lib-to': el => { const i = libIdx(el.dataset.f); if(i < 0 || !SH) return; SH.i = i; renderSheet(); $('#sheet').scrollTo({top:0}); },
   'ntf-where': el => ntfWhere(el),
   'ntf-read': el => openSheet({type:'ntfread', nid:el.dataset.n || null, pid:el.dataset.p || null}),
   'ntf-keepread': el => ntfKeepRead(el),
