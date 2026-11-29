@@ -5779,6 +5779,7 @@ Mais mon mental reste intact : OUI. Il va m’aider à continuer à m’entraîn
 La vie est belle : j’apprends d’hier et je profite d’aujourd’hui pour construire mon rêve de demain.`},
   // hrt:true = le cœur qui tourne à la place des projecteurs, la phrase en entier sur la carte, puis « Accueil ou Mental ? ».
   {id:'n3', d:'2026-11-25', hrt:true, text:'Chaque jour est une nouvelle opportunité de changer ta vie et de vivre tes rêves. Je suis meilleure qu’hier et, avec mon énergie, je vais vivre les moments de cette journée avec passion, et je serai meilleure demain, et fière.'},
+  {id:'n4', d:'2026-11-29', hrt:true, text:'La vie engendre la vie. L’énergie produit l’énergie. C’est en se dépensant soi-même que l’on devient sa meilleure version et que l’on réalise ses rêves.'},
 ];
 const ntfTitle = n => (n && n.t) || NOTIF_TITLE;
 // Le message d'où vient une phrase gardée (pour retrouver son cœur), et le décor de la carte : cœur ou projecteurs.
@@ -6044,6 +6045,7 @@ function souvRange(el, to='videos', msg){
 // Pour un autre match : un nouvel id (pm2…), les deux images dans LIB_IMGS, et fin = le lendemain du match.
 const PREPAS = [
   {id:'pm1', fin:'2026-11-29', f:['prepa-match.jpg', 'mots-match.jpg'], quand:'samedi 17 h', titre:'Ma prépa d’avant-match', match:'Canet – SGO · Halle Pierre de Coubertin', maj:'ta prépa d’avant-match pour Canet – SGO'},
+  {id:'pm2', fin:'2026-12-07', f:['prepa-match-stc.jpg', 'mots-match-stc.jpg'], quand:'dimanche 15 h 30', titre:'Ma prépa d’avant-match', match:'St Chamond – Canet · Halle André Boulloche', maj:'ta prépa d’avant-match pour St Chamond – Canet'},
 ];
 const prepDone = () => ls.get('oal-prep', []);
 const prepNext = () => { const a = PREPAS.at(-1); return a && !prepDone().includes(a.id) && Date.now() < new Date(a.fin + 'T00:00:00').getTime() ? a : null; };
@@ -6093,7 +6095,7 @@ function prepRange(el){
 
 // Bannière « Appli à jour » : une fois par nouvelle version, après l'allumage des projecteurs.
 // À chaque mise en ligne : APP_V = le numéro de sw.js (alice-v22 → 22), et la phrase MAJ_TXT.
-const APP_V = 28;
+const APP_V = 29;
 const ntfLbl = n => n.hrt && !n.t ? 'un nouveau message de la semaine' : ntfTitle(n);
 const NB = ['', 'une', 'deux', 'trois', 'quatre', 'cinq'];
 // Ce qui attend sur l'accueil, mis bout à bout : « A, B et C t'attendent sur ton accueil. »
@@ -6237,8 +6239,10 @@ const LIB_TEXTS = [
 ];
 const LIB_IMGS = [
   // Les deux affiches du match : « hot » = les boutons dessinés sur l'affiche (en % de l'image), qui marchent dans l'appli.
+  {k:'affiche', f:'prepa-match-stc.jpg', t:'Ma prépa d’avant-match', s:'Affiche · St Chamond – Canet, dimanche 6 décembre', hrt:true, hot:[{x:3.33, y:11.72, w:51.33, h:3.18, go:'mots-match-stc.jpg', l:'Mes mots pour le match'}, {x:17.5, y:79.08, w:41.41, h:1.38, go:'mots-match-stc.jpg', l:'Je relis mes mots pour le match'}], alt:'Affiche « Ma prépa d’avant-match » pour St Chamond – Canet : la journée heure par heure, du samedi soir à l’entre-deux de 15 h 30, avec la route'},
+  {k:'affiche', f:'mots-match-stc.jpg', t:'Mes mots pour le match', s:'Affiche · St Chamond – Canet, extraits des mots du jeu', hrt:true, hot:[{x:80.38, y:1.27, w:16.95, h:2.26, go:'prepa-match-stc.jpg', l:'Retour à ma prépa'}, {x:2.67, y:93.51, w:94.67, h:4.01, go:'#motsjeu', l:'Tous les mots du jeu'}], alt:'Affiche « Mes mots pour le match » pour St Chamond – Canet : les mots et les phrases de chaque moment du match'},
   {k:'affiche', f:'prepa-match.jpg', t:'Ma prépa d’avant-match', s:'Affiche · Canet – SGO, samedi 28 novembre', hrt:true, hot:[{x:3.33, y:13.5, w:51.33, h:3.66, go:'mots-match.jpg', l:'Mes mots pour le match'}, {x:17.5, y:79.89, w:41.41, h:1.59, go:'mots-match.jpg', l:'Je relis mes mots pour le match'}], alt:'Affiche « Ma prépa d’avant-match » : la journée du match heure par heure, du vendredi soir à l’entre-deux de 17 h'},
-  {k:'affiche', f:'mots-match.jpg', t:'Mes mots pour le match', s:'Affiche · extraits des mots du jeu', hrt:true, hot:[{x:80.38, y:1.27, w:16.95, h:2.26, go:'prepa-match.jpg', l:'Retour à ma prépa'}, {x:2.67, y:93.51, w:94.67, h:4.01, go:'#motsjeu', l:'Tous les mots du jeu'}], alt:'Affiche « Mes mots pour le match » : les mots et les phrases de chaque moment du match'},
+  {k:'affiche', f:'mots-match.jpg', t:'Mes mots pour le match', s:'Affiche · Canet – SGO, extraits des mots du jeu', hrt:true, hot:[{x:80.38, y:1.27, w:16.95, h:2.26, go:'prepa-match.jpg', l:'Retour à ma prépa'}, {x:2.67, y:93.51, w:94.67, h:4.01, go:'#motsjeu', l:'Tous les mots du jeu'}], alt:'Affiche « Mes mots pour le match » : les mots et les phrases de chaque moment du match'},
   {k:'affiche', f:'mots-du-jeu.jpg', t:'Les mots du jeu', s:'Affiche A3 · les repères du capitaine', alt:'Affiche « Les mots du jeu » : des mots courts et positifs pour chaque moment du match et de l’entraînement'},
   {k:'affiche', f:'reve-peinture.jpg', t:'Je construis mon rêve', s:'Affiche · Peinture, Alice 12', alt:'Affiche peinte à la manière d’un tableau étoilé : Alice de dos, maillot 12, ballon sous le bras, sur un terrain de quartier, entourée de ses phrases positives'},
   {k:'affiche', f:'reve-graffiti-12.jpg', t:'Je construis mon rêve', s:'Affiche · Mur graffiti, Alice 12', alt:'Affiche : mur couvert de graffitis colorés avec ses phrases positives, Alice de dos, maillot 12, ballon sous le bras, devant le panier'},
@@ -6307,7 +6311,7 @@ function shLibImg(){
   const i = SH.i, m = LIB_IMGS[i], n = LIB_IMGS.length;
   return `<div class="stack">
     <div><span class="eyebrow gold">${esc(m.s)}</span><h2 class="lib-t">${esc(m.t)}</h2></div>
-    ${m.hot ? `<p class="small lib-hint">${svg('target')}Touche les boutons de l’affiche : ils t’emmènent ${m.f === 'prepa-match.jpg' ? 'à tes mots pour le match' : 'à ta prépa ou dans Les mots du jeu'}.</p>` : ''}
+    ${m.hot ? `<p class="small lib-hint">${svg('target')}Touche les boutons de l’affiche : ils t’emmènent ${m.f.startsWith('prepa-') ? 'à tes mots pour le match' : 'à ta prépa ou dans Les mots du jeu'}.</p>` : ''}
     <div class="zoom${m.hot ? ' hot' : ''}"><img src="${libSrc(m)}" alt="${esc(m.alt)}">${libHot(m)}</div>
     <p class="small muted">Pour l’enregistrer dans tes photos, appuie longuement sur l’image.${m.k === 'fond' ? ' Elle fera un beau fond d’écran.' : ''}</p>
     <div class="row" style="justify-content:space-between">
