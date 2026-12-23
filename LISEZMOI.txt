@@ -206,3 +206,10 @@ Version 30 (23/12/2026)
   (28 critères notés de 1 à 10, moyennes par partie). Tout s'enregistre en tapant. « Envoyer » (partage du
   téléphone ou WhatsApp), « Copier », « PDF » (impression propre, sans le décor de l'appli).
 
+
+Version 31 (23/12/2026)
+- Message de la semaine avec le cœur (NOTIFS n5) : « J’apprends. Je progresse. Je grandis. Mes pensées guident mes mots.
+  Mes mots nourrissent mes actions. »
+- Bannière « Appli à jour » : « Ton appli est prête. Bonne prépa et bonnes fêtes ! », puis le message qui attend sur
+  l'accueil. Si la v30 n'a pas encore été ouverte sur le téléphone, la bannière annonce aussi ses nouveautés
+  (2e phase, Prépa Hiver Canet, entretien de mi-saison) : MAJ_PREV garde la dernière version vue.

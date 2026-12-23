@@ -6363,6 +6363,7 @@ La vie est belle : j’apprends d’hier et je profite d’aujourd’hui pour co
   // hrt:true = le cœur qui tourne à la place des projecteurs, la phrase en entier sur la carte, puis « Accueil ou Mental ? ».
   {id:'n3', d:'2026-11-25', hrt:true, text:'Chaque jour est une nouvelle opportunité de changer ta vie et de vivre tes rêves. Je suis meilleure qu’hier et, avec mon énergie, je vais vivre les moments de cette journée avec passion, et je serai meilleure demain, et fière.'},
   {id:'n4', d:'2026-11-29', hrt:true, text:'La vie engendre la vie. L’énergie produit l’énergie. C’est en se dépensant soi-même que l’on devient sa meilleure version et que l’on réalise ses rêves.'},
+  {id:'n5', d:'2026-12-23', hrt:true, text:'J’apprends. Je progresse. Je grandis. Mes pensées guident mes mots. Mes mots nourrissent mes actions.'},
 ];
 const ntfTitle = n => (n && n.t) || NOTIF_TITLE;
 // Le message d'où vient une phrase gardée (pour retrouver son cœur), et le décor de la carte : cœur ou projecteurs.
@@ -6678,16 +6679,18 @@ function prepRange(el){
 
 // Bannière « Appli à jour » : une fois par nouvelle version, après l'allumage des projecteurs.
 // À chaque mise en ligne : APP_V = le numéro de sw.js (alice-v22 → 22), et la phrase MAJ_TXT.
-const APP_V = 30;
+const APP_V = 31;
 const ntfLbl = n => n.hrt && !n.t ? 'un nouveau message de la semaine' : ntfTitle(n);
 const NB = ['', 'une', 'deux', 'trois', 'quatre', 'cinq'];
 // Ce qui attend sur l'accueil, mis bout à bout : « A, B et C t'attendent sur ton accueil. »
+const MAJ_PREV = ls.get('oal-maj', 0);   // la dernière version vue, lue avant que la bannière ne la remplace
 const MAJ_TXT = () => {
   const a = [prepNext() && [prepNext().maj, 0], ntfNext() && [ntfLbl(ntfNext()), 0], souvNext() && ['une vidéo souvenir', 0], nvNext() && (k => [k > 1 ? `${NB[k] || k} nouvelles vidéos` : 'une nouvelle vidéo', k > 1])(VIDS.filter(v => v.nv === nvNext().id).length)].filter(Boolean);
   const NEW = 'Nouveau : la 2e phase dans Bilan, ta Prépa Hiver Canet dans Programme et ton entretien de mi-saison dans Mental.';
-  if(!a.length) return NEW;
+  const pre = 'Ton appli est prête. Bonne prépa et bonnes fêtes ! ' + (MAJ_PREV < 30 ? NEW + ' ' : '');
+  if(!a.length) return pre.trim();
   const s = a.length > 1 ? a.slice(0, -1).map(x => x[0]).join(', ') + ' et ' + a.at(-1)[0] : a[0][0];
-  return NEW + ' ' + s[0].toUpperCase() + s.slice(1) + (a.length > 1 || a[0][1] ? ' t’attendent' : ' t’attend') + ' sur ton accueil.';
+  return pre + s[0].toUpperCase() + s.slice(1) + (a.length > 1 || a[0][1] ? ' t’attendent' : ' t’attend') + ' sur ton accueil.';
 };
 
 // Nouvelles vidéos : une carte sur l'accueil, juste sous le message de la semaine, avec le message et les vidéos (miniatures), qui propose de les
