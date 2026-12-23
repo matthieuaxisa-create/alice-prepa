@@ -5,7 +5,7 @@ Contenu
 - index.html : la page de l'appli (textes, séances, code d'accès)
 - img/ : affiche, image d'accueil et schémas de terrain (lun-1 … sam-6)
 - icons/ : icône de l'appli sur le téléphone
-- ffbb.json : derniers résultats et classement de la poule A
+- ffbb.json : derniers résultats et classement de la poule A (2e phase depuis le 23/12/2026)
 - ffbb_update.py : relit le site FFBB et refabrique ffbb.json (lancé par le Mac, voir plus bas)
 - manifest.webmanifest, sw.js : installation sur l'écran d'accueil + mode hors ligne
 
@@ -187,3 +187,22 @@ Version 25 (16/11/2026)
   Pour corriger le texte d'un message déjà envoyé : changer le texte dans NOTIFS, et ajouter à NTF_FIX
   l'identifiant de l'ancien texte (phraseId) : une copie déjà gardée dans Mes phrases est remplacée,
   en gardant ses réglages (épinglée sur l'accueil, livre).
+
+Version 30 (23/12/2026)
+- Championnat, 2e phase (janvier – mai) : nouvelle poule A à 6 (Toulouse Métropole Basket, BLMA Lattes-Montpellier,
+  BC La Tronche Meylan, Monaco, La Seyne, Canet), 10 journées, le classement repart de zéro.
+  Bilan > Matchs : bascule « 2e phase | 1re phase ». La 1re phase garde son classement final (Canet 4e, 16 pts).
+  L'accueil annonce le prochain match avec « 2e phase · J1 ».
+- ffbb_update.py : la FFBB a mis les deux phases sur la même page. Le script reconnaît chaque phase par l'identifiant
+  de sa poule (POULES en haut du fichier), garde les 60 matchs et ne publie que le classement de la 2e phase.
+  Une 3e phase un jour : ajouter son identifiant à POULES, ses équipes à TEAMS, et passer PHASE / PH_CUR à 3.
+- Programme > « Prépa Hiver Canet » (du lundi 28 décembre au samedi 9 janvier, 19 séances) :
+  les 2 séances de maintien du club (Séance 1 : 3 × 10 × 15"/15" ; Séance 2 : 10 × 15"/15", 10 × 30"/30", 5 × 1'/1',
+  entre 70 et 80 % de la VMA), le footing de récupération de 35 à 40 min entre les deux, une séance de sprint,
+  une séance basket (appuis, prise de balle, accélération) et la souplesse en 9 postures (pictogrammes dessinés,
+  chrono posture par posture). Le 1er janvier est au repos. Chaque séance se valide (effort, sensations),
+  et apparaît dans « Aujourd'hui », « Demain » et le Planning entraînements.
+- Mental > « Mon entretien de mi-saison » : le questionnaire du club (8 parties, 21 questions) et l'auto-évaluation
+  (28 critères notés de 1 à 10, moyennes par partie). Tout s'enregistre en tapant. « Envoyer » (partage du
+  téléphone ou WhatsApp), « Copier », « PDF » (impression propre, sans le décor de l'appli).
+

@@ -1542,6 +1542,108 @@ html.theme-wahou .sys-card{background:rgb(24 18 56 / .8);-webkit-backdrop-filter
 .pj-sys b{font:800 16px/1.05 var(--f-display);text-transform:uppercase;padding:0 2px}
 .pj-sys small{font-size:11.5px;color:var(--dust);padding:0 2px}
 .pj-empty{display:grid;place-items:center;min-height:90px;border-radius:12px;border:1px dashed var(--rule);font-size:13px;color:var(--dim)}
+/* v30 : 2e phase (choix de la phase dans Bilan), Prépa Hiver Canet, entretien de mi-saison */
+.seg2 button small{display:block;margin-top:4px;font:600 11px/1 var(--f-num);letter-spacing:.04em;text-transform:none;color:var(--dim)}
+.seg2 button[aria-pressed="true"] small{color:var(--chalk)}
+.seg2.ph-seg button,.seg2.ent-seg button{min-height:50px;padding:6px 4px}
+.ph-card.c-hiver{--a:#7fd6ff;--a2:#3d7bff;--tint:rgb(127 214 255 / .2)}
+/* Prépa Hiver */
+.hv-flake{width:46px;height:46px;flex:none;fill:none;stroke:#7fd6ff;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgb(127 214 255 / .55))}
+.hv-home{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px;border-radius:var(--r);text-decoration:none;color:inherit;border:1px solid rgb(127 214 255 / .38);background:radial-gradient(90% 120% at 0% 0%,rgb(127 214 255 / .18),transparent 60%),var(--deck)}
+.hv-home > svg:last-child{width:20px;height:20px;fill:none;stroke:var(--dust);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.hv-home-t{display:flex;flex-direction:column;gap:4px;min-width:0}
+.hv-home-t b{font:900 24px/1 var(--f-display);text-transform:uppercase;color:#bfeaff}
+html.theme-wahou .hv-home{-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);background:radial-gradient(90% 120% at 0% 0%,rgb(127 214 255 / .2),transparent 60%),rgb(24 18 56 / .78)}
+.hv-head .coach-t em{color:#7fd6ff;text-shadow:0 0 26px rgb(127 214 255 / .45)}
+html.theme-wahou .hv-head .coach-t em{background:linear-gradient(90deg,#e8f8ff 5%,#7fd6ff 50%,#3d7bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hv-prog{position:relative;display:flex;align-items:baseline;gap:10px;padding:12px 14px 18px;border-radius:14px;background:var(--deck);border:1px solid var(--rule)}
+.hv-prog b{font:900 34px/1 var(--f-display);color:#bfeaff}
+.hv-prog b small{font-size:18px;color:var(--dim)}
+.hv-prog span{color:var(--dust);font-size:14px}
+.hv-prog i{position:absolute;left:14px;right:14px;bottom:8px;height:4px;border-radius:2px;background:linear-gradient(90deg,#7fd6ff,#3d7bff) 0 0/var(--p) 100% no-repeat,rgb(255 255 255 / .08)}
+.note.hv-club{border-color:#ff3d7f;background:rgb(255 61 127 / .1)}
+.note.hv-club b{color:#ff7aa6}
+.hv-note{font-size:13px;color:var(--dust);margin:2px 2px 0}
+.ses.hv{border-color:rgb(127 214 255 / .28)}
+.tr-it.prog.hv{--c:#7fd6ff}
+.hv-pr .tag{margin-right:2px}
+.hv-pic{display:block;color:#bfeaff}
+.hv-pic svg{display:block;width:100%;height:auto;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.hv-pic svg .l{stroke-width:6}
+.hv-pic svg .t{stroke-width:9}
+.hv-pic svg circle{fill:currentColor;stroke:none}
+.hv-pic svg .g{stroke-width:1.6;opacity:.35}
+.hv-strip{display:grid;grid-template-columns:repeat(9,1fr);gap:4px}
+.hv-poses{display:flex;flex-direction:column;gap:10px}
+.hv-pose{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--deck);border:1px solid var(--rule)}
+.hv-pose b{display:flex;justify-content:space-between;gap:8px;font:700 15.5px/1.25 var(--f-body)}
+.hv-pose b em{font:700 14px/1.2 var(--f-num);font-style:normal;color:#7fd6ff;white-space:nowrap}
+.hv-pose small{display:block;margin-top:3px;font-size:13.5px;line-height:1.4;color:var(--dust)}
+.tm-pic{width:min(250px,66vw);margin:-6px auto -8px}
+.tm.soft{gap:10px}
+.tm.soft .ring{width:min(176px,48vw)}
+.tm.soft .ring-c b{font-size:min(64px,17vw)}
+/* Entretien de mi-saison */
+.ent-teaser{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px;border-radius:var(--r);text-decoration:none;color:inherit;border:1px solid rgb(61 123 255 / .4);background:radial-gradient(90% 120% at 0% 0%,rgb(61 123 255 / .2),transparent 60%),var(--deck)}
+html.theme-wahou .ent-teaser{-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);background:radial-gradient(90% 120% at 0% 0%,rgb(61 123 255 / .24),transparent 60%),rgb(24 18 56 / .78)}
+.ent-teaser > svg:last-child{width:20px;height:20px;fill:none;stroke:var(--dust);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ent-ic{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#3d7bff,#2fd9b9);box-shadow:0 0 18px rgb(61 123 255 / .45)}
+.ent-ic svg{width:26px;height:26px;fill:none;stroke:#06122a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ent-tt{display:flex;flex-direction:column;gap:4px;min-width:0}
+.ent-tt b{font:900 22px/1.02 var(--f-display);text-transform:uppercase}
+.ent-count{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--dust)}
+.ent-count b{font:900 22px/1 var(--f-display);color:var(--chalk);margin-right:2px}
+.ent-intro{display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.5;color:var(--chalk)}
+.ent-intro.ent-end{padding:14px 16px;border-radius:var(--r);background:var(--blue-soft);border-left:3px solid var(--blue)}
+.ent-nom input{width:100%}
+.ent-sec{display:flex;flex-direction:column;gap:14px}
+.ent-sh{display:flex;align-items:center;gap:10px}
+.ent-sh i{display:grid;place-items:center;width:28px;height:28px;flex:none;border-radius:50%;background:#3d7bff;color:#fff;font:800 15px/1 var(--f-num);font-style:normal;box-shadow:0 0 12px rgb(61 123 255 / .6)}
+.ent-sh h2{flex:1;font:800 20px/1.1 var(--f-display);text-transform:uppercase}
+html.theme-wahou .ent-sh h2{background:linear-gradient(90deg,#fff6ea 10%,#7fd6ff 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ent-avg{font:900 20px/1 var(--f-display);font-style:normal;color:var(--c)}
+.ent-q{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:var(--r);background:var(--deck);border:1px solid var(--rule);border-left:3px solid var(--rule)}
+.ent-q.ok{border-left-color:var(--ok)}
+html.theme-wahou .ent-q,html.theme-wahou .ent-c{background:rgb(24 18 56 / .8);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.ent-ql{display:block;font:600 15px/1.45 var(--f-body);color:var(--chalk);text-transform:none;letter-spacing:0;margin:0}
+.ent-ql b{color:#7fd6ff;font-weight:800}
+.ent-q textarea{width:100%;font-size:16px}
+.ent-3{display:flex;flex-direction:column;gap:6px}
+.ent-3t{font:700 12px/1.2 var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.ent-3 input{width:100%;font-size:16px}
+.ent-scale{display:flex;flex-wrap:wrap;gap:6px}
+.ent-scale span{display:inline-flex;gap:6px;align-items:baseline;padding:5px 9px;border-radius:8px;font-size:12.5px;color:var(--chalk);background:rgb(255 255 255 / .05);box-shadow:inset 3px 0 0 var(--c)}
+.ent-scale b{font:800 13px/1 var(--f-num);color:var(--c)}
+.ent-c{display:flex;flex-direction:column;gap:8px;padding:12px 12px 10px;border-radius:12px;background:var(--deck);border:1px solid var(--rule)}
+.ent-cl{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:15px;line-height:1.35}
+.ent-cl b{font:900 22px/1 var(--f-display);color:var(--c);white-space:nowrap}
+.ent-cl b small{font-size:13px;color:var(--dim);margin-left:1px}
+.ent-nums{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.ent-nums button{min-height:34px;padding:0;border-radius:8px;font:700 14px/1 var(--f-num);color:var(--dust);background:rgb(255 255 255 / .05);box-shadow:inset 0 -3px 0 color-mix(in srgb,var(--c) 55%,transparent)}
+.ent-nums button[aria-pressed="true"]{background:var(--c);color:#1a1033;box-shadow:0 0 12px color-mix(in srgb,var(--c) 70%,transparent)}
+.ent-sl{font:700 12px/1 var(--f-num);letter-spacing:.08em;text-transform:uppercase}
+.ent-bar{display:grid;grid-template-columns:1fr 40% 34px;gap:10px;align-items:center;font-size:13.5px;color:var(--dust)}
+.ent-bar i{height:8px;border-radius:4px;background:rgb(255 255 255 / .07);overflow:hidden}
+.ent-bar u{display:block;height:100%;border-radius:4px}
+.ent-bar b{font:800 15px/1 var(--f-num);color:var(--chalk);text-align:right}
+#print-doc{display:none}
+@media print{
+  body.printing > *:not(#print-doc){display:none !important}
+  body.printing{background:#fff !important}
+  body.printing #print-doc{display:block;color:#111;background:#fff;font:11pt/1.45 Georgia,'Times New Roman',serif;padding:0 4mm}
+  #print-doc h1{font:700 16pt/1.2 Helvetica,Arial,sans-serif;text-transform:uppercase;margin:0 0 2pt}
+  #print-doc h1.pd-break{break-before:page;margin-top:0}
+  #print-doc h2{font:700 11.5pt/1.3 Helvetica,Arial,sans-serif;text-transform:uppercase;color:#1d4fd8;margin:14pt 0 6pt;border-bottom:1px solid #cdd7f5;padding-bottom:2pt}
+  #print-doc .pd-sub{color:#555;margin:0 0 10pt}
+  #print-doc .pd-i{color:#333;font-style:italic;margin:4pt 0}
+  #print-doc .pd-q{break-inside:avoid;margin:0 0 8pt}
+  #print-doc .pd-qq{margin:0 0 3pt}
+  #print-doc .pd-r{margin:0 0 0 10pt;padding:4pt 8pt;border-left:2px solid #1d4fd8;min-height:14pt}
+  #print-doc ol{margin:2pt 0 4pt 20pt}
+  #print-doc table{width:100%;border-collapse:collapse}
+  #print-doc td{padding:3pt 4pt;border-bottom:1px solid #e3e3e3}
+  #print-doc td.pd-n{width:60pt;text-align:right;font-weight:700}
+}
 </style>
 
 <div class="glow" aria-hidden="true"></div>
@@ -1748,6 +1850,120 @@ const SES = {
    tip:'Utiliser les 7 schémas en rotation. Si la vitesse ou la posture chute, augmenter la récupération ou arrêter.'},
 };
 
+/* ================= Prépa Hiver Canet (du lundi 28 décembre au samedi 9 janvier) ================= */
+// Les deux séances physiques et le footing de récupération viennent du club (cahier « Séances de maintien vacances de Noël »,
+// « À faire, IMPORTANT » : chaque semaine, Séance 1, footing de récup de 35/40 min allure lente, puis Séance 2, sur les 2 semaines).
+// La séance de sprint, la séance basket (appuis, prise de balle, accélération) et la routine souplesse (9 postures) complètent la prépa.
+// Une séance faite = S.progress['H-<date>-<id>'] (même collection que l'intersaison, avec le préfixe H).
+const HV = {start:'2026-12-28', end:'2027-01-09'};
+const HV_WEEKS = [
+  {n:1, from:'2026-12-28', name:'Garder le rythme', sub:'Vacances de Noël', pts:['Séance 1, footing, Séance 2', 'Sprint et appuis', 'La souplesse presque chaque jour']},
+  {n:2, from:'2027-01-04', name:'Vitesse et fraîcheur', sub:'Reprise des cours', pts:['Séance 1, footing, Séance 2', 'Plus court, plus vif', 'Arriver fraîche à Toulouse']},
+];
+const HV_CAL = {
+  '2026-12-28':['hv-s1','hv-soupl'], '2026-12-29':['hv-basket'], '2026-12-30':['hv-foot','hv-soupl'], '2026-12-31':['hv-s2'],
+  '2027-01-01':[], '2027-01-02':['hv-sprint','hv-soupl'], '2027-01-03':['hv-basket','hv-soupl'],
+  '2027-01-04':['hv-s1','hv-soupl'], '2027-01-05':['hv-sprint'], '2027-01-06':['hv-foot','hv-soupl'], '2027-01-07':['hv-s2'],
+  '2027-01-08':['hv-basket','hv-soupl'], '2027-01-09':['hv-soupl'],
+};
+const HV_DAYNOTE = {'2026-12-31':'Le matin, avant le réveillon.', '2027-01-01':'Repos. Bonne année !', '2027-01-04':'Reprise des cours.', '2027-01-08':'Version courte : de la qualité, pas de fatigue.', '2027-01-09':'Veille de match : souplesse, respiration et repos.'};
+const HV_CLUB = 'Séances de maintien des vacances de Noël. Chaque semaine : la Séance 1, puis un footing de récupération de 35 à 40 minutes à allure lente, puis la Séance 2. Sur les deux semaines.';
+const HV_POSES = [
+  {k:'chat', t:'Posture du chat', s:45, c:'À quatre pattes, mains sous les épaules, genoux sous les hanches. Arrondis le dos vers le plafond, menton vers la poitrine, en soufflant.'},
+  {k:'vache', t:'Posture de la vache', s:45, c:'À quatre pattes. Creuse le dos, poitrine en avant, regard vers le haut, en inspirant.'},
+  {k:'chien3', t:'Chien à trois pattes', s:45, c:'Depuis le chien tête en bas, lève une jambe tendue dans le prolongement du dos, bassin à plat. Change de jambe à la moitié.'},
+  {k:'chameau', t:'Posture du chameau', s:30, c:'À genoux, mains sur les talons ou dans le bas du dos. Pousse les hanches vers l’avant et ouvre la poitrine.'},
+  {k:'pince', t:'Pince debout', s:30, c:'Debout, penche-toi en avant et laisse pendre le buste, mains vers le sol. Genoux légèrement fléchis si besoin.'},
+  {k:'enfant', t:'Posture de l’enfant', s:30, c:'Assise sur les talons, front au sol, bras allongés devant toi. Respire dans le dos.'},
+  {k:'pincea', t:'Pince assise', s:30, c:'Assise, jambes tendues devant toi. Allonge le dos et descends vers tes pieds, sans forcer.'},
+  {k:'cobra', t:'Chien tête en haut', s:45, c:'À plat ventre, mains sous les épaules. Pousse sur les bras pour lever le buste, épaules basses, regard vers le haut.'},
+  {k:'chien', t:'Chien tête en bas', s:30, c:'Mains et pieds au sol, bassin vers le plafond, comme un V à l’envers. Pousse les talons vers le sol.'},
+];
+// Les postures en pictogramme (tête, tronc épais, membres) : viewBox 120 × 80, sol à y = 74.
+const HV_PIC = {
+  chat:{h:[27,55], t:'M38 47Q57 24 77 47', l:'M37 48 35 72M78 48 80 71 101 72M37 48 31 52'},
+  vache:{h:[26,31], t:'M38 43Q57 58 77 43', l:'M37 44 35 72M78 44 80 71 101 72M37 44 30 36'},
+  chien3:{h:[37,60], t:'M35 49 62 23', l:'M20 72 35 49M62 23 86 72M62 23 105 9M35 49 37 54'},
+  chameau:{h:[69,38], t:'M41 47Q36 20 59 28', l:'M48 72 41 47M48 72H74M59 28 74 70M59 28 64 34'},
+  pince:{h:[42,56], t:'M63 27Q54 28 47 46', l:'M61 72 63 27M61 72H68M47 46 49 71'},
+  enfant:{h:[45,67], t:'M88 58Q72 47 55 62', l:'M88 58 67 70H94M55 62 19 67'},
+  pincea:{h:[73,55], t:'M35 67Q38 48 63 51', l:'M35 70H101M63 51 98 66M63 51 68 53'},
+  cobra:{h:[35,28], t:'M66 66Q50 64 42 39', l:'M106 72 66 66M42 39 44 72M42 39 38 34'},
+  chien:{h:[37,60], t:'M35 49 62 22', l:'M20 72 35 49M62 22 98 72M35 49 37 54'},
+};
+const hvPic = k => { const p = HV_PIC[k]; return p ? `<svg viewBox="0 0 120 80" aria-hidden="true"><path class="g" d="M6 74H114"/><path class="l" d="${p.l}"/><path class="t" d="${p.t}"/><circle cx="${p.h[0]}" cy="${p.h[1]}" r="5.5"/></svg>` : ''; };
+const HV_SES = {
+  'hv-s1':{club:true, short:'Séance 1', title:'Séance 1 · Fractionné court', tag:['Club','vma'], dur:'≈ 1 h 15',
+    obj:['Garder le foncier et la VMA pendant les vacances.','Courir vite sans t’épuiser : 70 à 80 % de ta VMA.','Finir par le renforcement : gainage, abdos, pompes.'],
+    blocks:[
+      {t:'Footing « échauffement lent »', v:'20 min', c:'Course lente, en aisance : tu peux parler en courant.'},
+      {t:'Éducatifs de course', v:'10 à 15 min', c:'Sur 20 à 30 m, retour en marchant : montées de genoux, talons-fesses, jambes tendues, pas chassés, pas croisés, cloche-pied alternés.'},
+      {t:'Fractionné court', v:'3 séries de 10 × 15 s / 15 s', c:'15 s de course à 70–80 % de ta VMA, puis 15 s de récupération. Dix fois, puis la série suivante.', r:'2 à 3 min en marchant entre les séries', k:'La même distance à chaque répétition'},
+      {t:'Footing de récupération', v:'10 min', c:'Lent.'},
+      {t:'Gainage · abdos · pompes', v:'3 tours', c:'Par exemple : gainage face 45 s, gainage sur le côté 30 s de chaque côté, 15 abdos, 10 pompes (sur les genoux si besoin).'}],
+    dist:[15], chrono:'hv-s1',
+    tip:'70 à 80 %, ce n’est pas un sprint : tu dois tenir la même distance du premier au dernier 15 s.'},
+  'hv-foot':{club:true, short:'Footing', title:'Footing de récupération', tag:['Récup','adr'], dur:'35 à 40 min',
+    obj:['Récupérer entre les deux séances de travail.','Allure lente et régulière : tu peux parler en courant.','Entretenir le foncier sans ajouter de fatigue.'],
+    blocks:[
+      {t:'Footing', v:'35 à 40 min', c:'Allure lente, régulière, en aisance respiratoire. Sur du plat si possible.', k:'Finir en ayant envie de continuer'},
+      {t:'Retour au calme', v:'5 min', c:'Marche, puis la routine souplesse si tu en as envie.'}],
+    pace:true,
+    tip:'Entre la Séance 1 et la Séance 2 de la semaine. Lent, c’est vraiment lent : c’est la récupération qui te fait progresser.'},
+  'hv-s2':{club:true, short:'Séance 2', title:'Séance 2 · 15/15, 30/30, 1/1', tag:['Club','vma'], dur:'≈ 1 h 20',
+    obj:['Allonger les efforts : 15 s, puis 30 s, puis 1 min.','Rester entre 70 et 80 % de ta VMA.','Finir par le renforcement : gainage, abdos, pompes.'],
+    blocks:[
+      {t:'Échauffement', v:'30 min', c:'Comme la Séance 1 : footing lent, puis les éducatifs de course sur 20 à 30 m, retour en marchant.'},
+      {t:'10 × 15 s / 15 s', v:'5 min', c:'15 s de course à 70–80 % de ta VMA, 15 s de récupération.', r:'2 min en marchant avant le bloc suivant'},
+      {t:'10 × 30 s / 30 s', v:'10 min', c:'30 s de course à 70–80 %, 30 s de récupération.', r:'2 min en marchant avant le bloc suivant'},
+      {t:'5 × 1 min / 1 min', v:'10 min', c:'1 min de course à 70–80 %, 1 min de récupération.'},
+      {t:'Footing de récupération', v:'10 min', c:'Lent.'},
+      {t:'Gainage · abdos · pompes', v:'3 tours', c:'Comme la Séance 1.'}],
+    dist:[15, 30, 60], chrono:'hv-s2',
+    tip:'Plus l’effort est long, plus tu soignes ta régularité : la même allure sur la première et sur la dernière minute.'},
+  'hv-sprint':{short:'Sprint', title:'Sprint · départs et vitesse', tag:['Vitesse','vit'], dur:'≈ 55 min',
+    obj:['Garder ta vitesse et ton explosivité.','Démarrer comme en match : de 5 à 20 m.','Chaque sprint à fond, avec une récupération complète.'],
+    blocks:[
+      {t:'Échauffement', v:'15 min', c:'8 min de footing lent, les éducatifs de course (montées de genoux, talons-fesses, pas chassés, pas croisés), puis 3 accélérations progressives sur 30 m.', k:'Corps chaud, appuis réactifs'},
+      {t:'Départs 5 m', v:'6 répétitions', c:'Un départ différent à chaque fois : debout, de dos (demi-tour), en position défensive, au signal (un clap).', r:'45 s', k:'Trois premiers appuis courts et rapides'},
+      {t:'Sprint 10 m', v:'6 répétitions', c:'Départ bas, poussée forte, buste penché, bras actifs. Freinage contrôlé après la ligne.', r:'1 min', k:'Accélération franche'},
+      {t:'Sprint 20 m', v:'5 répétitions', c:'Vitesse maximale, relâchée, retour en marchant.', r:'1 min 30', k:'Rester relâchée à pleine vitesse'},
+      {t:'Navette 5-10-5', v:'4 répétitions', c:'5 m d’un côté, 10 m de l’autre, puis 5 m pour revenir au centre. Touche la ligne à chaque demi-tour.', r:'1 min 30', k:'Freinage bas, poussée sur l’appui extérieur'},
+      {t:'Retour au calme', v:'8 min', c:'5 min de footing lent, puis la routine souplesse.'}],
+    chrono:'hv-sprint',
+    coach:['Chaque sprint à 100 %, sinon la récupération est trop courte.','Le premier pas est le plus important.','Bras actifs, regard devant.'],
+    tip:'Séance de qualité, pas de fatigue : si la vitesse baisse ou que les appuis se dégradent, allonge la récupération ou arrête le bloc.'},
+  'hv-basket':{short:'Basket', title:'Basket · appuis, prise de balle, accélération', tag:['Basket','tec'], dur:'≈ 1 h 10',
+    obj:['Des appuis rapides et propres, en position basse.','Une prise de balle sûre, déjà tournée vers le panier.','Accélérer dès le premier pas, ballon protégé.'],
+    blocks:[
+      {t:'Échauffement', v:'10 min', c:'Mobilité des chevilles et des hanches, puis la routine ballon : navette, serpent, chaise, main faible.'},
+      {t:'Appuis sans ballon', v:'10 min', c:'4 × 20 s de chaque : pieds rapides sur place puis départ sur 3 m · pas chassés défensifs sur 4 m, aller-retour · pivots avant et arrière, 4 de chaque côté · 3 pas de course puis arrêt en 1 temps, puis en 2 temps.', r:'40 s', k:'Appuis bas, poids sur l’avant du pied'},
+      {t:'Prise de balle', v:'10 min', c:'Contre un mur ou avec une partenaire : passe, réception à deux mains, mains ouvertes en cible, pieds déjà placés. Réception en arrêt 1 temps puis 2 temps, en triple menace, regard vers le panier. 4 × 10 réceptions, en changeant de côté.', k:'Les mains prêtes avant que la balle arrive'},
+      {t:'Prise de balle + accélération', v:'15 min', c:'Depuis l’aile : réception, pied de pivot, départ direct puis départ croisé, 2 dribbles d’accélération et finition en lay-up, main droite et main gauche. 3 séries de 5 de chaque côté.', r:'30 s entre les passages', k:'Premier pas long et rasant, épaule devant'},
+      {t:'Récupérer et partir', v:'10 min', c:'Lance la balle contre la planche, prends le rebond à deux mains, ballon protégé, regard devant, puis 3 dribbles d’accélération, arrêt en 2 temps et tir mi-distance. 3 × 5.', k:'Prise de balle forte, sortie rapide'},
+      {t:'Lancers francs + retour au calme', v:'10 min', c:'4 × 5 lancers francs, puis la routine souplesse.'}],
+    tools:['lf'],
+    coach:['Appuis bas, poids sur l’avant du pied.','Les mains prêtes avant que la balle arrive.','Accélère, puis contrôle : vitesse et précision ensemble.','Main faible aussi souvent que main forte.'],
+    tip:'La vitesse vient des appuis : d’abord propre, puis vite. Si le geste se dégrade, ralentis un peu et retrouve la qualité.'},
+  'hv-soupl':{short:'Souplesse', title:'Souplesse · 9 postures', tag:['Souplesse','adr'], dur:'≈ 7 min par tour',
+    obj:['Améliorer ta souplesse en un mois : un peu, mais souvent.','Respirer lentement dans chaque posture.','Jamais jusqu’à la douleur : tu étires, tu ne forces pas.'],
+    poses:true, chrono:'hv-soupl',
+    tip:'Le soir, ou après une séance. Une posture à la fois, sans à-coups : à chaque expiration, tu te relâches un peu plus.'},
+};
+const sesOf = sid => SES[sid] || HV_SES[sid];
+const sidOfKey = k => k.startsWith('H-') ? k.slice(13) : k.replace(/^S\d-/, '');
+const hvKey = (d, sid) => `H-${d}-${sid}`;
+const hvDone = (d, sid) => !!S.progress[hvKey(d, sid)]?.done;
+const hvAll = () => Object.entries(HV_CAL).flatMap(([d, L]) => L.map(sid => [d, sid]));
+const hvCount = () => hvAll().filter(([d, sid]) => hvDone(d, sid)).length;
+const hvState = () => { const t = todayISO(); return t < HV.start ? 'avant' : t > HV.end ? 'fini' : 'en cours'; };
+const hvOrder = sid => sid === 'hv-soupl' ? 1260 : 660;
+// Une séance ouverte hors du calendrier compte pour le jour prévu : aujourd'hui, sinon le dernier jour prévu pas encore fait.
+function hvPickDate(sid){
+  const t = todayISO(), ds = Object.keys(HV_CAL).filter(d => HV_CAL[d].includes(sid));
+  return ds.find(d => d === t) || ds.filter(d => d <= t && !hvDone(d, sid)).at(-1) || t;
+}
+
 const CATS = {dribble:'Dribble','1c1':'1c1 & départs',shoot:'Shoot',appuis:'Appuis & footwork',physique:'Mobilité & physique',mental:'Mental & inspiration',autre:'Autres'};
 const YT = id => 'https://www.youtube.com/watch?v=' + id;
 const FB = id => 'https://www.facebook.com/reel/' + id;
@@ -1757,7 +1973,7 @@ const VIDS = [
   {u:YT('Dk65Bq24OyQ'),t:'Get Your Handle Right · dribble à la maison',a:'Phil Handy',c:'dribble',s:['lun-pm','mar-pm','sam-am']},
   {u:YT('h6MJrnLunHE'),t:'Master your handle in 9 minutes',a:'HoopStudy',c:'dribble',s:['mar-pm','sam-am']},
   {u:YT('98-t-sHa7Hk'),t:'Dribble intense et contre-moves avec Juju Watkins',a:'Phil Handy',c:'dribble',s:['mar-pm','sam-am']},
-  {u:'https://www.youtube.com/shorts/By6Qv2PlTSQ',t:'4 exercices pour maîtriser ses appuis',a:'Rhodes Basketball · Short',c:'appuis',s:['mar-pm','sam-am']},
+  {u:'https://www.youtube.com/shorts/By6Qv2PlTSQ',t:'4 exercices pour maîtriser ses appuis',a:'Rhodes Basketball · Short',c:'appuis',s:['mar-pm','sam-am','hv-basket']},
   {u:YT('gGtWMKJXWJ0'),t:'15 min de dribble explosif',a:'Tyler Relph · Hoop Dynamic',c:'dribble',s:['lun-pm']},
   {u:YT('64Xug2A5i9Q'),t:'Dribble statique',a:'HoopStudy · DJ Sackmann',c:'dribble',s:['ven-am']},
   {u:FB('790746209221790'),t:'Reel dribble analytique 1',a:'Facebook',c:'dribble',s:['lun-pm']},
@@ -1789,10 +2005,10 @@ const VIDS = [
   {u:FB('1088373685780901'),t:'Attaque à 45° · 4',a:'Facebook',c:'1c1',s:['jeu-pm']},
   {u:FB('396051383364191'),t:'Attaque à 45° · 5',a:'Facebook',c:'1c1',s:['jeu-pm']},
   // nv:'nv1' = annoncées sur l'accueil par la carte « Nouvelles vidéos » (NVIDS).
-  {u:'https://www.youtube.com/shorts/HIwKYHJD5wE',t:'Se séparer de la défense : le jeu de pieds',a:'HoopStudy · Short',c:'appuis',s:[],fresh:true,nv:'nv1'},
+  {u:'https://www.youtube.com/shorts/HIwKYHJD5wE',t:'Se séparer de la défense : le jeu de pieds',a:'HoopStudy · Short',c:'appuis',s:['hv-basket'],fresh:true,nv:'nv1'},
   {u:YT('pv48sXW2Fa4'),t:'Les 5 meilleurs exercices de dribble · avec Isaiah Thomas',a:'Phil Handy',c:'dribble',s:[],fresh:true,nv:'nv1'},
   {u:YT('FTB-sUXtp-k'),t:'Dribble et finitions : la séance complète de Jewell Loyd',a:'Phil Handy',c:'dribble',s:[],fresh:true,souv:'s1'},
-  {u:'https://www.youtube.com/shorts/8JNX9DDJrUM',t:'10 appuis que toute joueuse doit maîtriser',a:'Danny Cooper · Short',c:'appuis',s:[],fresh:true},
+  {u:'https://www.youtube.com/shorts/8JNX9DDJrUM',t:'10 appuis que toute joueuse doit maîtriser',a:'Danny Cooper · Short',c:'appuis',s:['hv-basket'],fresh:true},
   {u:'https://www.youtube.com/shorts/SJ6VXQ-PewQ',t:'Hip swivel contre la prise à deux, puis pull-up à 3 pts',a:'Danny Cooper · Short',c:'1c1',s:[],fresh:true},
 ];
 
@@ -1809,43 +2025,81 @@ const FICHES = [
 /* Championnat U18 Nationale féminine Élite, groupe B, poule A : calendrier officiel FFBB (relevé le 30/10/2026) */
 const FFBB_URL = 'https://competitions.ffbb.com/competitions/nfu18-elite-b';
 const US = 'CRB';
-const TEAMS = {LSB:['La Seyne','La Seyne Basket'], BEA:['Beaumont','US ASM Beaumont'], STC:['St Chamond','St Chamond BVG'], CRB:['Canet RBC','Canet RBC'], MON:['Monaco','Monaco Basket Asso.'], SGO:['St Genis','St Genis Oullins Ste Foy']};
+const TEAMS = {LSB:['La Seyne','La Seyne Basket'], BEA:['Beaumont','US ASM Beaumont'], STC:['St Chamond','St Chamond BVG'], CRB:['Canet RBC','Canet RBC'], MON:['Monaco','Monaco Basket Asso.'], SGO:['St Genis','St Genis Oullins Ste Foy'], TMB:['Toulouse','Toulouse Métropole Basket'], BLM:['BLMA','BLMA Lattes-Montpellier'], LTM:['La Tronche-Meylan','BC La Tronche Meylan']};
 // [id FFBB, journée, date, domicile, extérieur, score dom., score ext., salle, ville, note]
-const POULE = [
-  ["200000014603050",1,"2026-09-12T18:00","STC","SGO",62,58,"Halle André Boulloche","Saint-Chamond"],
-  ["200000014603048",1,"2026-09-13T13:30","BEA","MON",67,47,"Complexe Gauthière 1","Clermont-Ferrand"],
-  ["200000014603049",1,"2026-09-13T15:30","LSB","CRB",0,0,"ESAJ","La Seyne-sur-Mer","Résultat administratif (pénalité)"],
-  ["200000014603060",2,"2026-09-19T17:00","CRB","BEA",80,57,"Halle Pierre de Coubertin","Canet-en-Roussillon"],
-  ["200000014603062",2,"2026-09-19T18:00","SGO","LSB",59,72,"Gymnase Jean Giono","Saint-Genis-Laval"],
-  ["200000014603061",2,"2026-09-20T15:30","MON","STC",58,65,"Gymnase de l’Annonciade","Monte-Carlo"],
-  ["200000014603072",3,"2026-09-26T16:00","LSB","STC",67,77,"Salle Maurice Baquet","La Seyne-sur-Mer"],
-  ["200000014603073",3,"2026-09-26T18:00","BEA","SGO",76,69,"Complexe Gauthière 1","Clermont-Ferrand"],
-  ["200000014603074",3,"2026-09-27T15:30","CRB","MON",79,52,"Halle Pierre de Coubertin","Canet-en-Roussillon"],
-  ["200000014603084",4,"2026-10-03T17:30","STC","BEA",56,75,"Halle André Boulloche","Saint-Chamond"],
-  ["200000014603085",4,"2026-10-03T18:00","MON","LSB",38,64,"Gymnase de l’Annonciade","Monte-Carlo"],
-  ["200000014603086",4,"2026-10-04T15:30","SGO","CRB",59,67,"Gymnase Jean Giono","Saint-Genis-Laval"],
-  ["200000014603097",5,"2026-10-10T16:00","MON","SGO",75,62,"Salle Gaston Médecin","Monaco"],
-  ["200000014603098",5,"2026-10-10T17:00","CRB","STC",68,74,"Halle Pierre de Coubertin","Canet-en-Roussillon"],
-  ["200000014603096",5,"2026-10-10T17:00","BEA","LSB",71,53,"Halle de la Mourette","Beaumont"],
-  ["200000014603109",6,"2026-10-18T15:30","CRB","LSB",70,73,"Halle Pierre de Coubertin","Canet-en-Roussillon"],
-  ["200000014603110",6,"2026-10-31T17:15","SGO","STC",null,null,"Halle Paul Bert – La Canopée","Oullins-Pierre-Bénite"],
-  ["200000014603108",6,"2026-11-01T13:30","MON","BEA",null,null,"Gymnase de l’Annonciade","Monte-Carlo"],
-  ["200000014603122",7,"2026-11-07T18:00","LSB","SGO",null,null,"Salle Maurice Baquet","La Seyne-sur-Mer"],
-  ["200000014603120",7,"2026-11-08T15:30","BEA","CRB",null,null,"Complexe Gauthière 1","Clermont-Ferrand"],
-  ["200000014603121",7,"2026-11-08T15:30","STC","MON",null,null,"Halle André Boulloche","Saint-Chamond"],
-  ["200000014603132",8,"2026-11-14T17:30","STC","LSB",null,null,"Halle André Boulloche","Saint-Chamond"],
-  ["200000014603133",8,"2026-11-15T15:30","SGO","BEA",null,null,"Gymnase Jean Giono","Saint-Genis-Laval"],
-  ["200000014603134",8,"2026-11-15T15:30","MON","CRB",null,null,"Gymnase de l’Annonciade","Monte-Carlo"],
-  ["200000014603146",9,"2026-11-28T17:00","CRB","SGO",null,null,"Halle Pierre de Coubertin","Canet-en-Roussillon"],
-  ["200000014603144",9,"2026-11-28T18:00","BEA","STC",null,null,"Complexe Gauthière 1","Clermont-Ferrand"],
-  ["200000014603145",9,"2026-11-29T15:30","LSB","MON",null,null,"Salle Maurice Baquet","La Seyne-sur-Mer"],
-  ["200000014603156",10,"2026-12-06T11:00","LSB","BEA",null,null,"Salle Maurice Baquet","La Seyne-sur-Mer"],
-  ["200000014603158",10,"2026-12-06T15:30","STC","CRB",null,null,"Halle André Boulloche","Saint-Chamond"],
-  ["200000014603157",10,"2026-12-06T15:30","SGO","MON",null,null,"Gymnase Jean Giono","Saint-Genis-Laval"],
-].map(([id,j,date,h,a,sh,sa,salle,ville,note]) => ({id,j,date,h,a,sh,sa,salle,ville,note}));
+// 1re phase : poule A de septembre à décembre 2026 (terminée le 6 décembre). 2e phase : nouvelle poule A, de janvier à mai 2027.
+const POULE_P1 = [
+  ["200000014603050", 1, "2026-09-12T18:00", "STC", "SGO", 62, 58, "Halle André Boulloche", "Saint-Chamond"],
+  ["200000014603048", 1, "2026-09-13T13:30", "BEA", "MON", 67, 47, "Complexe Gauthière 1", "Clermont-Ferrand"],
+  ["200000014603049", 1, "2026-09-13T15:30", "LSB", "CRB", 0, 0, "ESAJ", "La Seyne-sur-Mer", "Résultat administratif (pénalité)"],
+  ["200000014603060", 2, "2026-09-19T17:00", "CRB", "BEA", 80, 57, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014603062", 2, "2026-09-19T18:00", "SGO", "LSB", 59, 72, "Gymnase Jean Giono", "Saint-Genis-Laval"],
+  ["200000014603061", 2, "2026-09-20T15:30", "MON", "STC", 58, 65, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014603072", 3, "2026-09-26T16:00", "LSB", "STC", 67, 77, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014603073", 3, "2026-09-26T18:00", "BEA", "SGO", 76, 69, "Complexe Gauthière 1", "Clermont-Ferrand"],
+  ["200000014603074", 3, "2026-09-27T15:30", "CRB", "MON", 79, 52, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014603084", 4, "2026-10-03T17:30", "STC", "BEA", 56, 75, "Halle André Boulloche", "Saint-Chamond"],
+  ["200000014603085", 4, "2026-10-03T18:00", "MON", "LSB", 38, 64, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014603086", 4, "2026-10-04T15:30", "SGO", "CRB", 59, 67, "Gymnase Jean Giono", "Saint-Genis-Laval"],
+  ["200000014603097", 5, "2026-10-10T16:00", "MON", "SGO", 75, 62, "Salle Gaston Médecin", "Monaco"],
+  ["200000014603098", 5, "2026-10-10T17:00", "CRB", "STC", 68, 74, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014603096", 5, "2026-10-10T17:00", "BEA", "LSB", 71, 53, "Halle de la Mourette", "Beaumont"],
+  ["200000014603109", 6, "2026-10-18T15:30", "CRB", "LSB", 70, 73, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014603110", 6, "2026-10-31T17:15", "SGO", "STC", 56, 63, "Halle Paul Bert – La Canopée", "Oullins-Pierre-Bénite"],
+  ["200000014603108", 6, "2026-11-01T13:30", "MON", "BEA", 45, 62, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014603122", 7, "2026-11-07T18:00", "LSB", "SGO", 63, 56, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014603120", 7, "2026-11-08T15:30", "BEA", "CRB", 66, 69, "Complexe Gauthière 1", "Clermont-Ferrand"],
+  ["200000014603121", 7, "2026-11-08T15:30", "STC", "MON", 59, 64, "Halle André Boulloche", "Saint-Chamond"],
+  ["200000014603132", 8, "2026-11-14T17:30", "STC", "LSB", 46, 41, "Halle André Boulloche", "Saint-Chamond"],
+  ["200000014603133", 8, "2026-11-15T15:30", "SGO", "BEA", 56, 66, "Gymnase Jean Giono", "Saint-Genis-Laval"],
+  ["200000014603134", 8, "2026-11-15T15:30", "MON", "CRB", 52, 71, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014603146", 9, "2026-11-28T17:00", "CRB", "SGO", 61, 44, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014603144", 9, "2026-11-28T18:00", "BEA", "STC", 61, 65, "Complexe Gauthière 1", "Clermont-Ferrand"],
+  ["200000014603145", 9, "2026-11-29T15:30", "LSB", "MON", 54, 49, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014603156", 10, "2026-12-06T11:00", "LSB", "BEA", 67, 68, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014603158", 10, "2026-12-06T15:30", "STC", "CRB", 60, 65, "Halle André Boulloche", "Saint-Chamond"],
+  ["200000014603157", 10, "2026-12-06T15:30", "SGO", "MON", 83, 80, "Gymnase Jean Giono", "Saint-Genis-Laval"],
+];
+const POULE_P2 = [
+  ["200000014975938", 1, "2027-01-09T13:30", "LTM", "LSB", null, null, "Gymnase Charlaix Maupertuis", "Meylan"],
+  ["200000014975939", 1, "2027-01-10T15:30", "BLM", "MON", null, null, "Palais des sports", "Lattes"],
+  ["200000014975940", 1, "2027-01-10T15:30", "TMB", "CRB", null, null, "Salle René Lavergne (CREPS)", "Toulouse"],
+  ["200000014975952", 2, "2027-01-17T13:00", "CRB", "BLM", null, null, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014975950", 2, "2027-01-17T15:30", "MON", "LTM", null, null, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014975951", 2, "2027-01-17T15:30", "LSB", "TMB", null, null, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014975964", 3, "2027-01-24T11:00", "MON", "LSB", null, null, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014975962", 3, "2027-01-24T15:30", "BLM", "TMB", null, null, "Palais des sports", "Lattes"],
+  ["200000014975963", 3, "2027-01-24T15:30", "LTM", "CRB", null, null, "Gymnase Charlaix Maupertuis", "Meylan"],
+  ["200000014975976", 4, "2027-01-30T15:00", "CRB", "MON", null, null, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014975975", 4, "2027-01-31T13:00", "LSB", "BLM", null, null, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014975974", 4, "2027-01-31T15:30", "TMB", "LTM", null, null, "Salle René Lavergne (CREPS)", "Toulouse"],
+  ["200000014975986", 5, "2027-02-07T15:30", "LTM", "BLM", null, null, "Gymnase Charlaix Maupertuis", "Meylan"],
+  ["200000014975988", 5, "2027-02-07T15:30", "MON", "TMB", null, null, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014975987", 5, "2027-02-21T15:30", "LSB", "CRB", null, null, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014975998", 6, "2027-03-07T15:30", "LSB", "LTM", null, null, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014975999", 6, "2027-03-07T15:30", "MON", "BLM", null, null, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014976000", 6, "2027-03-07T15:30", "CRB", "TMB", null, null, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014976010", 7, "2027-03-14T13:00", "LTM", "MON", null, null, "Gymnase Charlaix Maupertuis", "Meylan"],
+  ["200000014976012", 7, "2027-03-14T13:00", "BLM", "CRB", null, null, "Halle des sports du collège G. Brassens", "Lattes"],
+  ["200000014976011", 7, "2027-03-14T15:30", "TMB", "LSB", null, null, "Gymnase Compans-Caffarelli", "Toulouse"],
+  ["200000014976024", 8, "2027-03-28T13:00", "LSB", "MON", null, null, "Salle Maurice Baquet", "La Seyne-sur-Mer"],
+  ["200000014976022", 8, "2027-03-28T15:30", "TMB", "BLM", null, null, "Salle René Lavergne (CREPS)", "Toulouse"],
+  ["200000014976023", 8, "2027-03-28T15:30", "CRB", "LTM", null, null, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014976034", 9, "2027-04-04T15:30", "LTM", "TMB", null, null, "Gymnase Charlaix Maupertuis", "Meylan"],
+  ["200000014976035", 9, "2027-04-04T15:30", "BLM", "LSB", null, null, "Palais des sports", "Lattes"],
+  ["200000014976036", 9, "2027-04-04T15:30", "MON", "CRB", null, null, "Gymnase de l’Annonciade", "Monte-Carlo"],
+  ["200000014976046", 10, "2027-05-16T15:30", "BLM", "LTM", null, null, "Palais des sports", "Lattes"],
+  ["200000014976047", 10, "2027-05-16T15:30", "CRB", "LSB", null, null, "Halle Pierre de Coubertin", "Canet-en-Roussillon"],
+  ["200000014976048", 10, "2027-05-16T15:30", "TMB", "MON", null, null, "Gymnase Compans-Caffarelli", "Toulouse"],
+];
+const POULE = [[POULE_P1, 1], [POULE_P2, 2]].flatMap(([L, ph]) => L.map(([id,j,date,h,a,sh,sa,salle,ville,note]) => ({id,j,date,h,a,sh,sa,salle,ville,note,ph})));
 // [équipe, points, joués, gagnés, perdus, marqués, encaissés]
-const STANDINGS = {asOf:'2026-10-30', rows:[['LSB',10,6,4,2,329,315],['BEA',9,5,4,1,346,305],['STC',9,5,4,1,334,326],['CRB',8,6,3,2,364,315],['MON',6,5,1,4,270,337],['SGO',5,5,0,5,307,352]]};
-// Résultats rafraîchis le dimanche (18 h et 20 h) par une tâche planifiée qui écrit ffbb/pouleA dans la base partagée.
+// Classement final de la 1re phase, dans l'ordre de la FFBB (à égalité de points, le match particulier départage).
+const STANDINGS1 = {asOf:'2026-12-06', rows:[['BEA',17,10,7,3,669,607],['STC',17,10,7,3,627,613],['LSB',16,10,6,4,554,534],['CRB',16,10,7,2,630,537],['MON',12,10,2,8,560,666],['SGO',11,10,1,9,602,685]]};
+// La phase en cours (la 2e) : rafraîchie par ffbb.json, que le Mac publie le dimanche soir et le lundi matin.
+const PH_CUR = 2;
+const STANDINGS = {asOf:'2026-12-23', rows:[['LTM',0,0,0,0,0,0],['LSB',0,0,0,0,0,0],['BLM',0,0,0,0,0,0],['MON',0,0,0,0,0,0],['TMB',0,0,0,0,0,0],['CRB',0,0,0,0,0,0]]};
+const stOf = ph => ph === 1 ? STANDINGS1 : STANDINGS;
 function applyFfbb(doc){
   if(!doc || typeof doc !== 'object') return;
   const t = typeof doc.asOf === 'string' ? new Date(doc.asOf).getTime() : NaN;
@@ -1857,12 +2111,12 @@ function applyFfbb(doc){
     if(Number.isFinite(x.sh) && Number.isFinite(x.sa)){ m.sh = x.sh; m.sa = x.sa; }
   });
   const rows = doc.standings;
-  if(Array.isArray(rows) && rows.length === 6 && rows.every(r => r && TEAMS[r.t] && [r.pts,r.j,r.v,r.d,r.pm,r.pe].every(Number.isFinite)))
+  if(doc.phase === PH_CUR && Array.isArray(rows) && rows.length === 6 && rows.every(r => r && TEAMS[r.t] && [r.pts,r.j,r.v,r.d,r.pm,r.pe].every(Number.isFinite)))
     STANDINGS.rows = rows.map(r => [r.t, r.pts, r.j, r.v, r.d, r.pm, r.pe]);
   if(typeof doc.asOf === 'string' && !isNaN(new Date(doc.asOf))) STANDINGS.asOf = doc.asOf;
 }
 // Le même relevé est publié à côté de la page (ffbb.json) : lisible aussi sans compte Claude.
-const FFBB_EMBED = {"asOf":"2026-10-30T16:16:29+00:00","source":"https://competitions.ffbb.com/competitions/nfu18-elite-b","matches":{"200000014603050":{"d":"2026-09-12T18:00","sh":62,"sa":58},"200000014603048":{"d":"2026-09-13T13:30","sh":67,"sa":47},"200000014603049":{"d":"2026-09-13T15:30","sh":0,"sa":0},"200000014603060":{"d":"2026-09-19T17:00","sh":80,"sa":57},"200000014603062":{"d":"2026-09-19T18:00","sh":59,"sa":72},"200000014603061":{"d":"2026-09-20T15:30","sh":58,"sa":65},"200000014603072":{"d":"2026-09-26T16:00","sh":67,"sa":77},"200000014603073":{"d":"2026-09-26T18:00","sh":76,"sa":69},"200000014603074":{"d":"2026-09-27T15:30","sh":79,"sa":52},"200000014603084":{"d":"2026-10-03T17:30","sh":56,"sa":75},"200000014603085":{"d":"2026-10-03T18:00","sh":38,"sa":64},"200000014603086":{"d":"2026-10-04T15:30","sh":59,"sa":67},"200000014603097":{"d":"2026-10-10T16:00","sh":75,"sa":62},"200000014603098":{"d":"2026-10-10T17:00","sh":68,"sa":74},"200000014603096":{"d":"2026-10-10T17:00","sh":71,"sa":53},"200000014603109":{"d":"2026-10-18T15:30","sh":70,"sa":73},"200000014603110":{"d":"2026-10-31T17:15","sh":null,"sa":null},"200000014603108":{"d":"2026-11-01T13:30","sh":null,"sa":null},"200000014603122":{"d":"2026-11-07T18:00","sh":null,"sa":null},"200000014603120":{"d":"2026-11-08T15:30","sh":null,"sa":null},"200000014603121":{"d":"2026-11-08T15:30","sh":null,"sa":null},"200000014603132":{"d":"2026-11-14T17:30","sh":null,"sa":null},"200000014603133":{"d":"2026-11-15T15:30","sh":null,"sa":null},"200000014603134":{"d":"2026-11-15T15:30","sh":null,"sa":null},"200000014603146":{"d":"2026-11-28T17:00","sh":null,"sa":null},"200000014603144":{"d":"2026-11-28T18:00","sh":null,"sa":null},"200000014603145":{"d":"2026-11-29T15:30","sh":null,"sa":null},"200000014603156":{"d":"2026-12-06T11:00","sh":null,"sa":null},"200000014603158":{"d":"2026-12-06T15:30","sh":null,"sa":null},"200000014603157":{"d":"2026-12-06T15:30","sh":null,"sa":null}},"standings":[{"t":"LSB","pts":10,"j":6,"v":4,"d":2,"pm":329,"pe":315},{"t":"BEA","pts":9,"j":5,"v":4,"d":1,"pm":346,"pe":305},{"t":"STC","pts":9,"j":5,"v":4,"d":1,"pm":334,"pe":326},{"t":"CRB","pts":8,"j":6,"v":3,"d":2,"pm":364,"pe":315},{"t":"MON","pts":6,"j":5,"v":1,"d":4,"pm":270,"pe":337},{"t":"SGO","pts":5,"j":5,"v":0,"d":5,"pm":307,"pe":352}]};
+const FFBB_EMBED = {"asOf":"2026-12-23T15:16:41+00:00","source":"https://competitions.ffbb.com/competitions/nfu18-elite-b","phase":2,"matches":{"200000014603050":{"d":"2026-09-12T18:00","sh":62,"sa":58},"200000014603048":{"d":"2026-09-13T13:30","sh":67,"sa":47},"200000014603049":{"d":"2026-09-13T15:30","sh":0,"sa":0},"200000014603060":{"d":"2026-09-19T17:00","sh":80,"sa":57},"200000014603062":{"d":"2026-09-19T18:00","sh":59,"sa":72},"200000014603061":{"d":"2026-09-20T15:30","sh":58,"sa":65},"200000014603072":{"d":"2026-09-26T16:00","sh":67,"sa":77},"200000014603073":{"d":"2026-09-26T18:00","sh":76,"sa":69},"200000014603074":{"d":"2026-09-27T15:30","sh":79,"sa":52},"200000014603084":{"d":"2026-10-03T17:30","sh":56,"sa":75},"200000014603085":{"d":"2026-10-03T18:00","sh":38,"sa":64},"200000014603086":{"d":"2026-10-04T15:30","sh":59,"sa":67},"200000014603097":{"d":"2026-10-10T16:00","sh":75,"sa":62},"200000014603096":{"d":"2026-10-10T17:00","sh":71,"sa":53},"200000014603098":{"d":"2026-10-10T17:00","sh":68,"sa":74},"200000014603109":{"d":"2026-10-18T15:30","sh":70,"sa":73},"200000014603110":{"d":"2026-10-31T17:15","sh":56,"sa":63},"200000014603108":{"d":"2026-11-01T13:30","sh":45,"sa":62},"200000014603122":{"d":"2026-11-07T18:00","sh":63,"sa":56},"200000014603120":{"d":"2026-11-08T15:30","sh":66,"sa":69},"200000014603121":{"d":"2026-11-08T15:30","sh":59,"sa":64},"200000014603132":{"d":"2026-11-14T17:30","sh":46,"sa":41},"200000014603134":{"d":"2026-11-15T15:30","sh":52,"sa":71},"200000014603133":{"d":"2026-11-15T15:30","sh":56,"sa":66},"200000014603146":{"d":"2026-11-28T17:00","sh":61,"sa":44},"200000014603144":{"d":"2026-11-28T18:00","sh":61,"sa":65},"200000014603145":{"d":"2026-11-29T15:30","sh":54,"sa":49},"200000014603156":{"d":"2026-12-06T11:00","sh":67,"sa":68},"200000014603157":{"d":"2026-12-06T15:30","sh":83,"sa":80},"200000014603158":{"d":"2026-12-06T15:30","sh":60,"sa":65},"200000014975938":{"d":"2027-01-09T13:30","sh":null,"sa":null},"200000014975939":{"d":"2027-01-10T15:30","sh":null,"sa":null},"200000014975940":{"d":"2027-01-10T15:30","sh":null,"sa":null},"200000014975952":{"d":"2027-01-17T13:00","sh":null,"sa":null},"200000014975950":{"d":"2027-01-17T15:30","sh":null,"sa":null},"200000014975951":{"d":"2027-01-17T15:30","sh":null,"sa":null},"200000014975964":{"d":"2027-01-24T11:00","sh":null,"sa":null},"200000014975962":{"d":"2027-01-24T15:30","sh":null,"sa":null},"200000014975963":{"d":"2027-01-24T15:30","sh":null,"sa":null},"200000014975976":{"d":"2027-01-30T15:00","sh":null,"sa":null},"200000014975975":{"d":"2027-01-31T13:00","sh":null,"sa":null},"200000014975974":{"d":"2027-01-31T15:30","sh":null,"sa":null},"200000014975986":{"d":"2027-02-07T15:30","sh":null,"sa":null},"200000014975988":{"d":"2027-02-07T15:30","sh":null,"sa":null},"200000014975987":{"d":"2027-02-21T15:30","sh":null,"sa":null},"200000014975999":{"d":"2027-03-07T15:30","sh":null,"sa":null},"200000014975998":{"d":"2027-03-07T15:30","sh":null,"sa":null},"200000014976000":{"d":"2027-03-07T15:30","sh":null,"sa":null},"200000014976012":{"d":"2027-03-14T13:00","sh":null,"sa":null},"200000014976010":{"d":"2027-03-14T13:00","sh":null,"sa":null},"200000014976011":{"d":"2027-03-14T15:30","sh":null,"sa":null},"200000014976024":{"d":"2027-03-28T13:00","sh":null,"sa":null},"200000014976022":{"d":"2027-03-28T15:30","sh":null,"sa":null},"200000014976023":{"d":"2027-03-28T15:30","sh":null,"sa":null},"200000014976035":{"d":"2027-04-04T15:30","sh":null,"sa":null},"200000014976034":{"d":"2027-04-04T15:30","sh":null,"sa":null},"200000014976036":{"d":"2027-04-04T15:30","sh":null,"sa":null},"200000014976048":{"d":"2027-05-16T15:30","sh":null,"sa":null},"200000014976047":{"d":"2027-05-16T15:30","sh":null,"sa":null},"200000014976046":{"d":"2027-05-16T15:30","sh":null,"sa":null}},"standings":[{"t":"LTM","pts":0,"j":0,"v":0,"d":0,"pm":0,"pe":0},{"t":"LSB","pts":0,"j":0,"v":0,"d":0,"pm":0,"pe":0},{"t":"BLM","pts":0,"j":0,"v":0,"d":0,"pm":0,"pe":0},{"t":"MON","pts":0,"j":0,"v":0,"d":0,"pm":0,"pe":0},{"t":"TMB","pts":0,"j":0,"v":0,"d":0,"pm":0,"pe":0},{"t":"CRB","pts":0,"j":0,"v":0,"d":0,"pm":0,"pe":0}]};
 // La bannière « Appli à jour » attend les derniers résultats : une victoire de Canet passe avant elle.
 let FFBB_DONE = false;
 async function loadFfbbFile(){
@@ -2011,7 +2265,7 @@ function platform(u){
 const S = {
   tab:'accueil', mode:'local', uid:null, isOwner:false, user:null, cwKnown:false,
   settings:{vma:14, start:DEFAULT_START, name:'Alice'},
-  progress:{}, checkins:{}, shots:{}, threads:{}, videos:{}, msgs:{}, matchs:{}, victoires:{}, mots:{}, motEdit:false, routines:{}, rtEdit:null, rtVidCat:'all', objectifs:{}, goalsWon:false, phrases:{}, phWarn:false, stats:{}, muscu:{}, exos:{}, rpe:{}, ecole:{}, planning:{}, entrprep:{}, systemes:{},
+  progress:{}, checkins:{}, shots:{}, threads:{}, videos:{}, msgs:{}, matchs:{}, victoires:{}, mots:{}, motEdit:false, routines:{}, rtEdit:null, rtVidCat:'all', objectifs:{}, goalsWon:false, phrases:{}, phWarn:false, stats:{}, muscu:{}, exos:{}, rpe:{}, ecole:{}, planning:{}, entrprep:{}, systemes:{}, entretien:{},
   vCat:'seance', vFilter:'all', vDismissed:ls.get('oal-vdis',{}),
   sample:null, mSeg:'avant', jSel:null, ai:{},
   names:{}, drafts:{},
@@ -2091,7 +2345,7 @@ function subscribeAll(){
   unsubs.forEach(u => { try{ u(); }catch{} }); unsubs = [];
   unsubs.push(Store.watch('config', m => { if(m.main) S.settings = {...S.settings, ...m.main}; rerender(); }));
   unsubs.push(Store.watch('ffbb', m => { if(m.pouleA) applyFfbb(m.pouleA); rerender(); }));
-  for(const k of ['progress','checkins','shots','threads','videos','matchs','victoires','mots','routines','objectifs','phrases','stats','muscu','exos','rpe','ecole','planning','entrprep','systemes']){
+  for(const k of ['progress','checkins','shots','threads','videos','matchs','victoires','mots','routines','objectifs','phrases','stats','muscu','exos','rpe','ecole','planning','entrprep','systemes','entretien']){
     unsubs.push(Store.watch(k, m => { S[k] = m; rerender(); }));
   }
 }
@@ -2126,7 +2380,7 @@ function weekInfo(){
 }
 const pKey = (w, sid) => `S${w+1}-${sid}`;
 const isDone = (w, sid) => !!S.progress[pKey(w, sid)]?.done;
-const doneCount = () => Object.values(S.progress).filter(p => p && p.done).length;
+const doneCount = () => Object.entries(S.progress).filter(([k, p]) => p && p.done && /^S\d-/.test(k)).length;   // l'intersaison seule (la Prépa Hiver : préfixe H)
 const weekDone = w => DAYS.reduce((n,d) => n + d.ses.filter(s => isDone(w,s)).length, 0);
 function lightFrac(){ return Math.min(1, doneCount() / TOTAL); }
 
@@ -2158,7 +2412,7 @@ function renderAll(){
   document.documentElement.style.setProperty('--light', (0.07 + 0.38 * lightFrac()).toFixed(3));
   patch($('#top'), vTop());
   patch($('#tabs'), vTabs());
-  const V = {accueil:vAccueil, programme:vProgHub, inter:vProgramme, ecole:vEcole, entrainements:vEntr, systemes:vSystemes, motsjeu:vMotsJeu, chrono:vChrono, bilan:vBilan, videos:vVideos, mental:vMental, victoires:vVictoires, pensees:vPensees, routine:vRoutine, adresse:vAdresse, profil:vProfil, coach:vCoach, phrases:vPhrases, biblio:vBiblio, stats:vStats, muscu:vMuscu, rpe:vRpe}[S.tab] || vAccueil;
+  const V = {accueil:vAccueil, programme:vProgHub, inter:vProgramme, ecole:vEcole, entrainements:vEntr, systemes:vSystemes, motsjeu:vMotsJeu, hiver:vHiver, entretien:vEntretien, chrono:vChrono, bilan:vBilan, videos:vVideos, mental:vMental, victoires:vVictoires, pensees:vPensees, routine:vRoutine, adresse:vAdresse, profil:vProfil, coach:vCoach, phrases:vPhrases, biblio:vBiblio, stats:vStats, muscu:vMuscu, rpe:vRpe}[S.tab] || vAccueil;
   patch($('#view'), V() + hubFoot());
   if(S.tab === 'muscu'){ mu3dMount(MU.intro); MU.intro = false; }
   RP.anim = false; RP.foldAnim = false;
@@ -2180,7 +2434,7 @@ function unreadCount(){
 function vTabs(){
   const T = [['accueil','home','Accueil'],['routine','list','Routine'],['bilan','ball','Bilan'],['mental','mental','Mental'],['programme','prog','Programme'],['stats','stats','Statistique'],['videos','video','Vidéos']];
   const un = unreadCount(), lm = lastMatch(), todo = lm && !hasBilan(lm.id) && Date.now() - matchTime(lm) < 14 * 864e5;
-  const cur = ['victoires','pensees','coach','phrases','biblio','motsjeu'].includes(S.tab) ? 'mental' : PROG_SUB.includes(S.tab) ? 'programme' : S.tab === 'rpe' ? 'bilan' : S.tab;
+  const cur = ['victoires','pensees','coach','phrases','biblio','motsjeu','entretien'].includes(S.tab) ? 'mental' : PROG_SUB.includes(S.tab) ? 'programme' : S.tab === 'rpe' ? 'bilan' : S.tab;
   return T.map(([k,i,l]) => `<a class="tab" href="#${k}" ${cur===k?'aria-current="page"':''}>${svg(i)}<span>${l}</span>${k==='mental'&&un?'<i class="badge" aria-label="Nouveaux messages"></i>':k==='mental'&&ls.get('oal-ph-new','')?'<i class="badge" aria-label="Nouvelle phrase"></i>':''}${k==='bilan'&&todo?'<i class="badge" aria-label="Bilan à faire"></i>':''}${k==='accueil'&&rpeTodo()?'<i class="badge" aria-label="RPE du jour à noter"></i>':''}${k==='programme'&&TM.plan&&!TM.done?'<i class="badge run" aria-label="Chrono en cours"></i>':''}${k==='stats'&&ST.live?'<i class="badge run" aria-label="Séance de stats en cours"></i>':''}</a>`).join('');
 }
 
@@ -2205,6 +2459,7 @@ function vAccueil(){
   ${souvHTML()}
   ${bookHTML()}
   ${rpeHomeHTML()}
+  ${hvHomeHTML()}
   ${matchCard(nextMatch())}
   ${trHomeHTML()}
   ${lm && !hasBilan(lm.id) && Date.now() - matchTime(lm) < 14 * 864e5 ? `<section><div class="h-sec"><h2>Dernier match</h2><span class="eyebrow">Ton bilan</span></div><button class="mrow" data-act="match" data-mid="${lm.id}" data-seg="apres">${mRowInner(lm)}</button></section>` : ''}
@@ -2242,9 +2497,12 @@ function todayHTML(){
   if(cs.length) items.push({k:tmin(cs[0].s), h:tdCoursHTML(cs, nm)});
   trs.forEach(t => items.push({k:tmin(t.s), h:trItHTML(t, t0, tmin(t.e) <= nm ? 'past' : tmin(t.s) <= nm ? 'now' : '')}));
   ms.forEach(m => { const mt = new Date(m.date); items.push({k:mt.getHours() * 60 + mt.getMinutes(), h:matchItHTML(m)}); });
-  day.ses.forEach(sid => { const s = SES[sid]; items.push({k:s.slot === 'Matin' ? 600 : s.slot === 'Après-midi' ? 900 : 720, h:sesRow(sid, wi.w)}); });
+  // Pendant la Prépa Hiver, ses séances remplacent celles de l'intersaison.
+  const hvd = HV_CAL[t0];
+  if(hvd) hvd.forEach(sid => items.push({k:hvOrder(sid), h:hvRow(t0, sid)}));
+  else day.ses.forEach(sid => { const s = SES[sid]; items.push({k:s.slot === 'Matin' ? 600 : s.slot === 'Après-midi' ? 900 : 720, h:sesRow(sid, wi.w)}); });
   items.sort((a, b) => a.k - b.k);
-  const ends = [...cs, ...trs].map(x => tmin(x.e)), eb = [day.name, w ? 'Semaine ' + w : '', wi.before && day.ses.length ? 'Aperçu S1' : ''].filter(Boolean).join(' · ');
+  const ends = [...cs, ...trs].map(x => tmin(x.e)), eb = [day.name, w ? 'Semaine ' + w : '', hvd ? 'Prépa Hiver' : wi.before && day.ses.length ? 'Aperçu S1' : ''].filter(Boolean).join(' · ');
   return `<section class="td">
     <div class="h-sec"><h2>Aujourd’hui</h2><span class="eyebrow">${esc(eb)}</span></div>
     <div class="stack">${items.length ? items.map(x => x.h).join('') : `<div class="rest"><b style="color:var(--chalk)">Repos.</b> Récupère, hydrate-toi, dors bien. Une séance de respiration ou un mot dans « Mental » si tu en as envie.</div>`}</div>
@@ -2267,6 +2525,7 @@ function tdTomorrowHTML(){
   if(cs.length) parts.push(`cours de ${hhm(cs[0].s)} à ${hhm(cs[cs.length - 1].e)}`);
   trs.forEach(t => parts.push(`${trTitle(t).toLowerCase()} à ${hhm(t.s)}`));
   ms.forEach(m => parts.push(`match ${home(m) ? 'contre' : 'à'} ${TEAMS[opp(m)][0]} à ${hm(new Date(m.date))}`));
+  const hv = HV_CAL[t1] || []; if(hv.length) parts.push('prépa hiver : ' + hv.map(s => HV_SES[s].short.toLowerCase()).join(', '));
   return `<a class="td-next" href="#entrainements"><span class="eyebrow gold">Demain${w ? ' · semaine ' + w : ''}</span><span>${parts.length ? esc(cap(parts.join(' · '))) : 'Rien de prévu : journée libre.'}</span>${svg('next')}</a>`;
 }
 // Mon mot de la semaine : une phrase par semaine (du lundi au dimanche), affichée en grand à l'accueil.
@@ -3056,7 +3315,7 @@ function rpeAll(){
   const docs = Object.entries(S.rpe).map(([id, r]) => ({id, ...r})).filter(r => r && /^\d{4}-\d{2}-\d{2}$/.test(r.d || ''));
   const bySrc = new Set(docs.filter(r => r.src).map(r => r.src));
   const prog = Object.entries(S.progress).filter(([k, p]) => p && p.done && p.rpe && !bySrc.has(k)).map(([k, p]) => {
-    const s = SES[k.replace(/^S\d-/, '')];
+    const s = sesOf(sidOfKey(k));
     return s && {id:'p' + k, src:k, virt:true, d:iso(new Date(p.at || Date.now())), rpe:p.rpe, min:sesMin(s), type:s.tag[0] === 'Muscu' ? 'muscu' : 'prepa', at:p.at, t:s.title};
   }).filter(Boolean);
   return [...docs.filter(r => !r.del), ...prog].sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : (a.at || 0) - (b.at || 0));
@@ -3303,8 +3562,12 @@ const ourMatches = () => POULE.filter(m => m.h === US || m.a === US);
 const findMatch = id => POULE.find(m => m.id === id);
 const opp = m => m.h === US ? m.a : m.h;
 const home = m => m.h === US;
-const posOf = k => STANDINGS.rows.findIndex(r => r[0] === k) + 1;
-const ptsOf = k => (STANDINGS.rows.find(r => r[0] === k) || [])[1];
+const posOf = (k, ph=PH_CUR) => stOf(ph).rows.findIndex(r => r[0] === k) + 1;
+const ptsOf = (k, ph=PH_CUR) => (stOf(ph).rows.find(r => r[0] === k) || [])[1];
+const stStarted = ph => stOf(ph).rows.some(r => r[2] > 0);
+const phName = ph => ph === 1 ? '1re phase' : '2e phase';
+// Le classement sous un match : celui de sa phase ; avant la 1re journée, il part de zéro.
+const stLine = m => stStarted(m.ph) ? `${esc(TEAMS[opp(m)][0])} ${posOf(opp(m), m.ph)}e (${ptsOf(opp(m), m.ph)} pts) · Canet ${posOf(US, m.ph)}e (${ptsOf(US, m.ph)} pts)` : `${phName(m.ph)} · 1re journée, le classement part de zéro`;
 const ended = m => matchTime(m) + 2 * 3600e3 <= Date.now();
 function scoreOf(m){
   if(m.sh != null && m.sa != null) return {us: home(m) ? m.sh : m.sa, them: home(m) ? m.sa : m.sh, off:true};
@@ -3314,6 +3577,7 @@ function scoreOf(m){
 }
 const nextMatch = () => ourMatches().find(m => !ended(m) && !scoreOf(m));
 const lastMatch = () => ourMatches().filter(m => ended(m) && !m.note).at(-1);
+const curPh = () => (nextMatch() || ourMatches().filter(ended).at(-1) || {ph:PH_CUR}).ph;
 const objCount = mid => OBJ.filter(f => String(dv(mid, 'obj.' + f.k)).trim()).length;
 function hasBilan(mid){
   const d = S.matchs[mid]; if(!d) return false;
@@ -3321,12 +3585,12 @@ function hasBilan(mid){
 }
 function matchContext(m){
   const o = opp(m);
-  const prev = ourMatches().find(x => x.id !== m.id && opp(x) === o && !x.note && scoreOf(x));
+  const prev = ourMatches().find(x => x.id !== m.id && x.ph === m.ph && opp(x) === o && !x.note && scoreOf(x));
   const ps = prev && scoreOf(prev);
   const before = ourMatches().filter(x => matchTime(x) < matchTime(m) && !x.note && scoreOf(x)).at(-1);
   const bs = before && scoreOf(before);
   return [
-    `J${m.j} ${home(m) ? 'à domicile' : 'à l’extérieur'} contre ${TEAMS[o][1]} (${posOf(o)}e, ${ptsOf(o)} pts). Canet est ${posOf(US)}e (${ptsOf(US)} pts).`,
+    `${m.ph === 2 ? '2e phase, ' : ''}J${m.j} ${home(m) ? 'à domicile' : 'à l’extérieur'} contre ${TEAMS[o][1]}` + (stStarted(m.ph) ? ` (${posOf(o, m.ph)}e, ${ptsOf(o, m.ph)} pts). Canet est ${posOf(US, m.ph)}e (${ptsOf(US, m.ph)} pts).` : '. Le classement de la phase part de zéro.'),
     ps ? `${matchTime(prev) < matchTime(m) ? 'Match aller' : 'Match retour'} : ${ps.us > ps.them ? 'victoire' : 'défaite'} ${ps.us}–${ps.them}.` : '',
     bs && (!prev || before.id !== prev.id) ? `Match précédent : ${bs.us > bs.them ? 'victoire' : 'défaite'} ${bs.us}–${bs.them} contre ${TEAMS[opp(before)][0]}.` : '',
   ].filter(Boolean).join(' ');
@@ -3337,10 +3601,10 @@ function matchCard(m){
   const cd = days <= 0 ? 'Aujourd’hui' : days === 1 ? 'Demain' : `J−${days}`;
   const n = objCount(m.id), o = opp(m);
   return `<section class="mc">
-    <div class="mc-top"><span class="eyebrow gold">Prochain match · J${m.j}</span><span class="mc-cd">${cd}</span></div>
+    <div class="mc-top"><span class="eyebrow gold">Prochain match · ${m.ph === 2 ? '2e phase · ' : ''}J${m.j}</span><span class="mc-cd">${cd}</span></div>
     <div class="mc-teams"><b class="${m.h===US?'us':''}">${esc(TEAMS[m.h][0])}</b><span>VS</span><b class="${m.a===US?'us':''}">${esc(TEAMS[m.a][0])}</b></div>
     <p class="mc-info"><b>${esc(cap(frDate(dt)))} · ${hm(dt)}</b><br>${esc(m.salle)}, ${esc(m.ville)} · ${home(m) ? 'à domicile' : 'à l’extérieur'}</p>
-    <p class="mc-info">${esc(TEAMS[o][0])} ${posOf(o)}e (${ptsOf(o)} pts) · Canet ${posOf(US)}e (${ptsOf(US)} pts)</p>
+    <p class="mc-info">${stLine(m)}</p>
     <div class="mc-cta"><button class="btn" data-act="match" data-mid="${m.id}" data-seg="avant">${svg('target')}Préparer mon match</button>${days <= 0 ? `<button class="btn ghost" data-act="match" data-mid="${m.id}" data-seg="pendant">Temps mort</button>` : `<span class="flag ${n===5?'on':''}">Objectifs ${n}/5</span>`}</div>
   </section>`;
 }
@@ -3359,32 +3623,34 @@ function mRowInner(m){
     <span class="mm"><b>${home(m) ? '' : '@ '}${esc(TEAMS[o][1])}</b><small>${esc(frDate(dt,{weekday:'short',day:'numeric',month:'short'}))} · ${hm(dt)}${m.note ? ' · ' + esc(m.note) : ''}</small>${flags.length ? `<span class="flags">${flags.join('')}</span>` : ''}</span>
     <span class="res">${sc ? `<i class="${res}">${m.note ? 'Pénalité' : res === 'v' ? 'Victoire' : 'Défaite'}</i>${sc.us}–${sc.them}` : '<i>À venir</i>'}${xe && xe.eff ? `<b class="mr-ev">Éval ${xe.eff.v}</b>` : ''}</span>`;
 }
+// Bilan › Matchs : la phase en cours par défaut (la 2e), la 1re phase d'un toucher. Matchs, classement et résultats suivent la phase choisie.
 function vBilan(){
-  const nm = nextMatch(), ms = ourMatches();
-  const played = POULE.filter(m => m.sh != null), jMax = played.length ? Math.max(...played.map(m => m.j)) : 1, js = S.jSel ?? jMax;
+  const nm = nextMatch(), ph = S.phSel || curPh(), ms = ourMatches().filter(m => m.ph === ph), PM = POULE.filter(m => m.ph === ph), ST = stOf(ph);
+  const played = PM.filter(m => m.sh != null), jMax = played.length ? Math.max(...played.map(m => m.j)) : 1, js = S.jSel ?? jMax;
   const v = ms.filter(m => { const s = scoreOf(m); return s && !m.note && s.us > s.them; }).length;
   const l = ms.filter(m => { const s = scoreOf(m); return s && (m.note || s.us < s.them); }).length;
-  const E = matchEntries();
+  const E = matchEntries(), go = stStarted(ph);
   return `
   ${bilanNav('bilan')}
   ${evalHTML(E)}
   ${E.length ? evCarousel(E) : ''}
   ${matchCard(nm)}
   <section>
-    <div class="h-sec"><h2>Mes matchs</h2><span class="eyebrow">${v} V · ${l} D</span></div>
+    <div class="h-sec"><h2>Mes matchs</h2><span class="eyebrow">${phName(ph)} · ${v} V · ${l} D</span></div>
+    <div class="seg2 ph-seg" role="group" aria-label="Phase">${[[2, '2e phase', 'janvier – mai'], [1, '1re phase', 'septembre – décembre']].map(([p, t, d]) => `<button data-act="phsel" data-p="${p}" aria-pressed="${ph === p}">${t}<small>${d}</small></button>`).join('')}</div>
     <p class="muted small" style="margin-bottom:12px">Avant chaque match : tes objectifs. Après : ton ressenti, puis l’analyse et les conseils pour la suite.</p>
     <div class="stack">${ms.map(m => `<button class="mrow ${nm && m.id === nm.id ? 'next' : ''}" data-act="match" data-mid="${m.id}">${mRowInner(m)}</button>`).join('')}</div>
   </section>
   <section>
-    <div class="h-sec"><h2>Poule A</h2><span class="eyebrow">${esc(asOfLabel())}</span></div>
+    <div class="h-sec"><h2>Poule A · ${phName(ph)}</h2><span class="eyebrow">${ph === 1 ? 'Classement final' : go ? esc(asOfLabel()) : 'Départ le 9 janvier'}</span></div>
     <div class="tbl-wrap"><table><thead><tr><th class="n">#</th><th>Équipe</th><th class="n">Pts</th><th class="n">J</th><th class="n">V</th><th class="n">D</th><th class="n">+/−</th></tr></thead>
-    <tbody>${STANDINGS.rows.map((r,i) => `<tr class="${r[0]===US?'us':''}"><td class="n">${i+1}</td><td>${esc(TEAMS[r[0]][1])}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]-r[6] > 0 ? '+' : ''}${r[5]-r[6]}</td></tr>`).join('')}</tbody></table></div>
-    <p class="small muted" style="margin-top:8px">U18 Nationale féminine Élite, groupe B. Résultats mis à jour automatiquement le dimanche à 18 h et 20 h. <a href="${FFBB_URL}" target="_blank" rel="noopener noreferrer" style="color:var(--gold)">Classement en direct sur le site de la FFBB</a></p>
+    <tbody>${ST.rows.map((r,i) => `<tr class="${r[0]===US?'us':''}"><td class="n">${go ? i+1 : '–'}</td><td>${esc(TEAMS[r[0]][1])}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]-r[6] > 0 ? '+' : ''}${r[5]-r[6]}</td></tr>`).join('')}</tbody></table></div>
+    <p class="small muted" style="margin-top:8px">U18 Nationale féminine Élite, groupe B. ${ph === 1 ? 'Phase terminée le 6 décembre.' : go ? 'Résultats mis à jour automatiquement le dimanche soir et le lundi matin.' : 'Le classement part de zéro : premiers matchs le week-end du 9 et 10 janvier. Il se mettra à jour tout seul le dimanche soir et le lundi matin.'} <a href="${FFBB_URL}" target="_blank" rel="noopener noreferrer" style="color:var(--gold)">Classement en direct sur le site de la FFBB</a></p>
   </section>
   <section>
-    <div class="h-sec"><h2>Résultats</h2><span class="eyebrow">Journée ${js}</span></div>
+    <div class="h-sec"><h2>Résultats</h2><span class="eyebrow">${phName(ph)} · journée ${js}</span></div>
     <div class="chips" role="group" aria-label="Journée">${Array.from({length:10}, (_,i) => i + 1).map(j => `<button class="chip ${j===js?'on':''}" data-act="jsel" data-j="${j}">J${j}</button>`).join('')}</div>
-    <div class="tbl-wrap" style="margin-top:10px"><table><tbody>${POULE.filter(m => m.j === js).map(m => {
+    <div class="tbl-wrap" style="margin-top:10px"><table><tbody>${PM.filter(m => m.j === js).map(m => {
       const dt = new Date(m.date), p = m.sh != null, us = m.h === US || m.a === US;
       return `<tr class="${us ? 'us' : ''}"><td>${esc(TEAMS[m.h][1])}<br>${esc(TEAMS[m.a][1])}</td><td class="n">${p ? `<span style="opacity:${m.sh >= m.sa ? 1 : .55}">${m.sh}</span><br><span style="opacity:${m.sa >= m.sh ? 1 : .55}">${m.sa}</span>` : '—'}</td><td class="n" style="color:var(--dust)">${esc(frDate(dt,{day:'numeric',month:'short'}))}<br>${hm(dt)}</td></tr>`;
     }).join('')}</tbody></table></div>
@@ -3565,8 +3831,8 @@ function bilanText(m){
   return L.join('\n');
 }
 function sessionText(sid, w, p){
-  const s = SES[sid], f = FEELS.find(x => x[0] === p.feel);
-  return [`Séance faite · ${s.day} ${s.slot.toLowerCase()} · S${w+1}`, s.title, [p.rpe ? `Effort ${p.rpe}/10` : '', f ? f[1] : ''].filter(Boolean).join(' · '), p.note || ''].filter(Boolean).join('\n');
+  const s = sesOf(sid), f = FEELS.find(x => x[0] === p.feel);
+  return [w == null ? `Séance faite · Prépa Hiver Canet${SH && SH.d ? ' · ' + frDate(parseISO(SH.d), {weekday:'long', day:'numeric', month:'long'}) : ''}` : `Séance faite · ${s.day} ${s.slot.toLowerCase()} · S${w+1}`, s.title, [p.rpe ? `Effort ${p.rpe}/10` : '', f ? f[1] : ''].filter(Boolean).join(' · '), p.note || ''].filter(Boolean).join('\n');
 }
 function victoriesText(){
   const all = victoryList(), week = all.filter(v => Date.now() - (v.at || 0) < 7 * 864e5);
@@ -3687,7 +3953,8 @@ function victorySuggestions(){
   const prog = Object.entries(S.progress).filter(([,p]) => p && p.done);
   if(prog.length) add('first', 'Première séance de la prépa validée', 'seance', Math.min(...prog.map(([,p]) => p.at || 0)));
   WEEKS.forEach((W,w) => { if(weekDone(w) === 9) add('week-' + W.n, `Semaine ${W.n} complète : 9 séances sur 9`, 'seance', Math.max(...prog.filter(([k]) => k.startsWith(`S${W.n}-`)).map(([,p]) => p.at || 0))); });
-  prog.forEach(([k,p]) => { if(p.rpe >= 8){ const sid = k.replace(/^S\d-/, ''); if(SES[sid]) add('hard-' + k, `Séance dure terminée : ${SES[sid].title.toLowerCase()} (effort ${p.rpe}/10)`, 'seance', p.at); } });
+  prog.forEach(([k,p]) => { if(p.rpe >= 8){ const s = sesOf(sidOfKey(k)); if(s) add('hard-' + k, `Séance dure terminée : ${s.title.toLowerCase()} (effort ${p.rpe}/10)`, 'seance', p.at); } });
+  if(hvCount() === hvAll().length) add('hv-all', `Prépa Hiver Canet complète : ${hvAll().length} séances sur ${hvAll().length}`, 'seance', Math.max(...hvAll().map(([d, s]) => S.progress[hvKey(d, s)].at || 0)));
   Object.entries(S.objectifs).forEach(([id,g]) => { if(g && g.done && g.text) add('goal-' + id, `Objectif atteint : ${String(g.text).slice(0,140)}`, 'mental', g.done); });
   return out.sort((a,b) => (b.at || 0) - (a.at || 0));
 }
@@ -3743,6 +4010,11 @@ function shVictoire(){
 
 /* ---------- Chrono ---------- */
 const PRESETS = [
+  {k:'hv-s1',t:'Prépa Hiver · Séance 1',d:'3 séries de 10 × 15 s / 15 s, à 70–80 % de ta VMA',sid:'hv-s1'},
+  {k:'hv-s2',t:'Prépa Hiver · Séance 2',d:'10 × 15/15, 10 × 30/30, 5 × 1 min / 1 min, à 70–80 %',sid:'hv-s2'},
+  {k:'hv-sprint',t:'Prépa Hiver · Sprint',d:'Départs 5 m, sprints 10 et 20 m, navettes 5-10-5',sid:'hv-sprint'},
+  {k:'hv-soupl',t:'Souplesse · 9 postures',d:'Un tour, posture par posture',sid:'hv-soupl'},
+  {k:'hv-soupl2',t:'Souplesse · 2 tours',d:'Les 9 postures, deux fois',sid:'hv-soupl'},
   {k:'sam-sb',t:'VMA type match · sans ballon',d:'Samedi · 6 passages × 3 séries, distances à ta VMA',sid:'sam-am'},
   {k:'mardi',t:'VMA courte · rotation',d:'',sid:'mar-pm'},
   {k:'vitesse',t:'Vitesse 5 / 10 / 20 m',d:'Jeudi · sprints et récupérations longues',sid:'jeu-pm'},
@@ -3791,6 +4063,28 @@ function buildPlan(k){
       });
       if(s < 3) L(rests[s-1], k === 'seq' ? 'Récup entre séries' : 'Récup entre passages');
     }
+  } else if(k === 'hv-s1'){
+    for(let s = 1; s <= 3; s++){
+      for(let i = 1; i <= 10; i++){ W(15, 'Course · 70 à 80 % de ta VMA', {pct:70, pct2:80, serie:s, series:3, n:i, of:10}); if(i < 10) R(15, 'Récup', {serie:s, series:3}); }
+      if(s < 3) L(150, 'Entre les séries · marche');
+    }
+  } else if(k === 'hv-s2'){
+    [[15,10],[30,10],[60,5]].forEach(([w, n], b) => {
+      for(let i = 1; i <= n; i++){ W(w, `${fmtS(w)} · 70 à 80 % de ta VMA`, {pct:70, pct2:80, serie:b+1, series:3, n:i, of:n}); if(i < n) R(w, 'Récup', {serie:b+1, series:3}); }
+      if(b < 2) L(120, 'Marche · ensuite ' + (b === 0 ? '10 × 30 s / 30 s' : '5 × 1 min / 1 min'));
+    });
+  } else if(k === 'hv-sprint'){
+    [[6,4,45,'Départ 5 m · à fond'],[6,4,60,'Sprint 10 m · à fond'],[5,5,90,'Sprint 20 m · à fond'],[4,7,90,'Navette 5-10-5 · à fond']].forEach(([n,w,r,t],b) => {
+      for(let i = 1; i <= n; i++){ W(w, t, {n:i, of:n}); if(i < n) R(r, 'Retour marché'); }
+      if(b < 3) L(120, 'Pause · change d’exercice');
+    });
+  } else if(k === 'hv-soupl' || k === 'hv-soupl2'){
+    const T = k === 'hv-soupl2' ? 2 : 1, N = HV_POSES.length;
+    for(let s = 1; s <= T; s++) HV_POSES.forEach((p, j) => {
+      W(p.s, p.t, {pic:p.k, soft:true, serie:T > 1 ? s : 0, series:T, n:j+1, of:N});
+      const q = HV_POSES[j + 1] || (s < T ? HV_POSES[0] : null);
+      if(q) R(8, 'Ensuite : ' + q.t, {pic:q.k, soft:true, serie:T > 1 ? s : 0, series:T});
+    });
   } else if(k === 'custom'){
     const c = S.custom;
     for(let s = 1; s <= c.s; s++){
@@ -3798,7 +4092,7 @@ function buildPlan(k){
       if(s < c.s && c.sr) L(c.sr, 'Récup entre séries');
     }
   }
-  P.forEach(p => { if(p.pct) p.dist = dist(vma, p.dur, p.pct); });
+  P.forEach(p => { if(p.pct) p.dist = dist(vma, p.dur, p.pct); if(p.pct2) p.dist2 = dist(vma, p.dur, p.pct2); });
   return P;
 }
 const planTotal = P => P.reduce((a,p) => a + p.dur, 0);
@@ -4067,7 +4361,7 @@ function stStart(kind, mid='', opp=''){
 const stPush = e => { ST.live.ev.push(e); ST.pend = null; ST.serie = null; stSaveLive(); renderSheet(); };
 
 /* ================= Onglet Programme : Planning école · Programme intersaison · Planning entraînements ================= */
-const PROG_SUB = ['inter','muscu','chrono','ecole','entrainements','systemes'];
+const PROG_SUB = ['inter','muscu','chrono','ecole','entrainements','systemes','hiver'];
 const crumb = (h, l) => `<a class="crumb" href="#${h}">${svg('prev')}${l}</a>`;
 const tmin = t => { const [h, m] = String(t || '0:0').split(':').map(Number); return (h || 0) * 60 + (m || 0); };
 const hhm = t => { const [h, m] = String(t || '0:0').split(':').map(Number); return `${h || 0} h${m ? ' ' + pad(m) : ''}`; };
@@ -4083,6 +4377,7 @@ const blurField = () => { const a = document.activeElement; if(a && /^(INPUT|TEX
 const nowMin = () => { const n = new Date(); return n.getHours() * 60 + n.getMinutes(); };
 
 const PH_ICON = {
+  hiver:'<path d="M32 6v52M9.5 19l45 26M9.5 45l45-26"/><path d="M25 10l7 6 7-6M25 54l7-6 7 6M8.5 27.5l9.5-.5-4-8.5M55.5 36.5l-9.5.5 4 8.5M8.5 36.5l9.5.5-4 8.5M55.5 27.5l-9.5-.5 4-8.5"/>',
   ecole:'<path d="M6 25 32 13l26 12-26 12z"/><path d="M17 30v11c0 4.5 6.7 8 15 8s15-3.5 15-8V30"/><path d="M58 25v14"/><circle cx="58" cy="42.5" r="2.6"/>',
   entr:'<circle cx="32" cy="32" r="21"/><path d="M11 32h42M32 11v42M17.5 17c6.5 6 6.5 24 0 30M46.5 17c-6.5 6-6.5 24 0 30"/>',
   sys:'<circle cx="17" cy="46" r="6"/><path d="M41 15l10 10M51 15 41 25"/><path d="M22 41c6-8 12-14 22-15"/><path d="M38 23l7 3-4 6"/><path d="M15 20h12M27 20v-6"/><circle cx="47" cy="47" r="3.5"/>',
@@ -4103,6 +4398,12 @@ function vProgHub(){
     <h1 class="coach-t">Ma semaine<em>en main</em></h1>
   </section>
   <div class="ph-hub">
+  ${(() => { const st = hvState(), t0 = todayISO(), L = HV_CAL[t0] || []; return card({c:'c-hiver', h:'hiver', logo:`<svg viewBox="0 0 64 64" aria-hidden="true">${PH_ICON.hiver}</svg>`, t:'Prépa Hiver Canet',
+    p:'Deux semaines pendant les fêtes : les séances du club, le sprint, les appuis et la souplesse, pour arriver prête à la 2e phase.',
+    chips:[['hiver','Calendrier'],['hiver','Séances du club'],['hiver','Souplesse']],
+    f1:`${hvCount()}/${hvAll().length} séances`,
+    f2: st === 'avant' ? 'Départ lun. 28 déc.' : st === 'fini' ? 'Prépa terminée' : L.length ? esc('Aujourd’hui : ' + L.map(s => HV_SES[s].short).join(' + ')) : 'Repos aujourd’hui',
+    cta:'Voir ma prépa'}); })()}
   ${card({c:'c-ecole', h:'ecole', logo:`<svg viewBox="0 0 64 64" aria-hidden="true">${PH_ICON.ecole}</svg>`, t:'Planning école',
     p:'Mon emploi du temps de la semaine, pour caler les cours, le sport et le repos.',
     chips:[['ecole','Emploi du temps']],
@@ -4128,6 +4429,95 @@ function vProgHub(){
     f2: (() => { const nm = nextMatch(), P = nm && (S.matchs[nm.id] || {}).plan, k = P ? (P.off || []).length + (P.def || []).length : 0; return nm ? (k ? `Plan J${nm.j} : ${k} système${k > 1 ? 's' : ''}` : `Plan J${nm.j} à préparer`) : 'À compléter'; })(),
     cta:'Voir nos systèmes'})}
   </div>`;
+}
+
+/* ---------- Prépa Hiver Canet : le calendrier des deux semaines, les séances, la souplesse guidée ---------- */
+function hvRow(d, sid, showDay){
+  const s = HV_SES[sid], p = S.progress[hvKey(d, sid)], dn = !!(p && p.done);
+  return `<button class="ses hv ${dn ? 'done' : ''}" data-act="hv-open" data-sid="${sid}" data-d="${d}">
+    <span class="ses-slot">${showDay ? esc(frDate(parseISO(d), {weekday:'short'})) : s.club ? 'Club' : 'Hiver'}</span>
+    <span class="ses-main"><b>${esc(s.title)}</b><small><span class="tag ${s.tag[1]}">${s.tag[0]}</span>${esc(s.dur)}${p && p.rpe ? ` · effort ${p.rpe}/10` : ''}</small></span>
+    <span class="check ${dn ? 'on' : ''}" aria-label="${dn ? 'Séance faite' : 'À faire'}">${svg('check')}</span></button>`;
+}
+const hvFlake = () => `<svg class="hv-flake" viewBox="0 0 64 64" aria-hidden="true">${PH_ICON.hiver}</svg>`;
+// Sur l'accueil, avant le départ : une carte qui annonce la prépa (ensuite, les séances sont dans « Aujourd'hui »).
+function hvHomeHTML(){
+  if(hvState() !== 'avant') return '';
+  const n = Math.round((parseISO(HV.start) - today0()) / 864e5);
+  return `<a class="hv-home" href="#hiver">${hvFlake()}<span class="hv-home-t"><small class="eyebrow">Ma prépa · départ ${n <= 1 ? 'demain' : `dans ${n} jours`}</small><b>Prépa Hiver Canet</b><span class="small muted">Du lundi 28 décembre au samedi 9 janvier : les séances du club, le sprint, les appuis et la souplesse, pour arriver prête à Toulouse.</span></span>${svg('next')}</a>`;
+}
+function vHiver(){
+  const t0 = todayISO(), all = hvAll(), n = hvCount();
+  const j1 = ourMatches().find(m => m.ph === 2);
+  const days = W => Array.from({length:7}, (_, i) => isoAdd(W.from, i));
+  const dayHTML = d => {
+    const L = HV_CAL[d] || [], ms = ourMatches().filter(m => iso(new Date(m.date)) === d), note = HV_DAYNOTE[d];
+    const items = [...L.map(sid => hvRow(d, sid)), ...ms.map(matchItHTML)];
+    return `<div class="tr-day ${d === t0 ? 'today' : ''} ${d < t0 ? 'past' : ''}"><div class="tr-dh"><b>${esc(cap(frDate(parseISO(d), {weekday:'long'})))}</b><span>${esc(frDate(parseISO(d), {day:'numeric', month:'short'}))}${d === t0 ? ' · aujourd’hui' : ''}</span></div>
+      <div class="stack">${items.length ? items.join('') + (note ? `<p class="hv-note">${esc(note)}</p>` : '') : `<div class="rest">${esc(note || 'Repos')}</div>`}</div></div>`;
+  };
+  return `
+  ${crumb('programme', 'Programme')}
+  <section class="vw-head hv-head">
+    <span class="eyebrow gold">Programme · hiver 26</span>
+    <h1 class="coach-t">Prépa Hiver<em>Canet</em></h1>
+    <p class="muted">Du lundi 28 décembre au samedi 9 janvier. Deux semaines pour garder le rythme pendant les fêtes et arriver prête pour la 2e phase${j1 ? ` : ${esc(TEAMS[j1.h][0])} – ${esc(TEAMS[j1.a][0])}, ${esc(frDate(new Date(j1.date), {weekday:'long', day:'numeric', month:'long'}))} à ${hm(new Date(j1.date))}` : ''}.</p>
+    <div class="hv-prog"><b>${n}<small>/${all.length}</small></b><span>séances faites</span><i style="--p:${(n / all.length * 100).toFixed(1)}%"></i></div>
+  </section>
+  <div class="note hv-club"><b>Du club · à faire, important</b>${esc(HV_CLUB)}</div>
+  ${HV_WEEKS.map(W => `<section class="hv-wk">
+    <div class="h-sec"><h2>Semaine ${W.n} · ${esc(W.name)}</h2><span class="eyebrow">${esc(W.sub)}</span></div>
+    <p class="small muted" style="margin:-4px 0 12px">${W.pts.map(esc).join(' · ')}</p>
+    <div class="tr-days">${days(W).map(dayHTML).join('')}</div>
+  </section>`).join('')}
+  <section>
+    <div class="h-sec"><h2>Les séances</h2><span class="eyebrow">À ouvrir quand tu veux</span></div>
+    <div class="stack">${Object.entries(HV_SES).map(([sid, s]) => `<button class="prompt hv-pr" data-act="hv-open" data-sid="${sid}"><b>${esc(s.title)}</b><span><span class="tag ${s.tag[1]}">${s.tag[0]}</span> ${esc(s.dur)}${s.club ? ' · du club' : ''}</span></button>`).join('')}</div>
+  </section>
+  <section class="card stack hv-sp">
+    <div class="h-sec" style="margin:0"><h2>Ma souplesse</h2><span class="eyebrow">9 postures</span></div>
+    <div class="hv-strip">${HV_POSES.map(p => `<span class="hv-pic" title="${esc(p.t)}">${hvPic(p.k)}</span>`).join('')}</div>
+    <p class="small muted">Posture par posture, avec le temps de chacune et un signal pour passer à la suivante.</p>
+    <div class="row"><button class="btn" data-act="tm-start" data-k="hv-soupl">${svg('play')}1 tour · 7 min</button><button class="btn ghost" data-act="tm-start" data-k="hv-soupl2">2 tours · 13 min</button></div>
+  </section>`;
+}
+function hvDistHTML(list, vma){
+  return `<section><div class="h-sec"><h2>Mes distances</h2><span class="eyebrow">VMA ${String(vma).replace('.', ',')}</span></div>
+    <div class="tbl-wrap"><table><thead><tr><th>Effort</th><th class="n">à 70 %</th><th class="n">à 80 %</th></tr></thead>
+    <tbody>${list.map(s => `<tr><td><b>${fmtS(s)}</b></td><td class="n">${dist(vma, s, 70)} m</td><td class="n hi">${dist(vma, s, 80)} m</td></tr>`).join('')}</tbody></table></div>
+    <p class="small muted" style="margin-top:8px">Calculées avec ta VMA (Réglages, en bas de l’accueil). Vise entre les deux.</p></section>`;
+}
+function hvPaceHTML(vma){
+  const k = p => String(Math.round(vma * p * 10) / 10).replace('.', ',');
+  const mk = p => { const s = Math.round(3600 / (vma * p)); return `${Math.floor(s / 60)} min ${pad(s % 60)}`; };
+  return `<div class="note blue"><b>Repère d’allure</b>Lent, c’est environ 60 à 65 % de ta VMA : de ${k(.6)} à ${k(.65)} km/h, soit ${mk(.65)} à ${mk(.6)} au kilomètre.</div>`;
+}
+function hvPosesHTML(){
+  const tot = HV_POSES.reduce((a, p) => a + p.s, 0);
+  return `<section><div class="h-sec"><h2>Les 9 postures</h2><span class="eyebrow">${fmtS(tot)} par tour</span></div>
+    <div class="hv-poses">${HV_POSES.map((p, i) => `<div class="hv-pose"><span class="hv-pic">${hvPic(p.k)}</span><div><b>${i + 1}. ${esc(p.t)}<em>${p.s} s</em></b><small>${esc(p.c)}</small></div></div>`).join('')}</div></section>`;
+}
+function shHiver(sid, d){
+  const s = HV_SES[sid]; if(!s) return '<div class="empty">Séance introuvable.</div>';
+  const vma = S.settings.vma, p = S.progress[hvKey(d, sid)], hv = `${sid}|${d}`;
+  const vids = VIDS.filter(v => v.s.includes(sid)), tools = [];
+  if(s.poses) tools.push(`<button class="btn" data-act="tm-start" data-k="hv-soupl" data-hv="${hv}">${svg('play')}1 tour · 7 min</button><button class="btn ghost" data-act="tm-start" data-k="hv-soupl2" data-hv="${hv}">2 tours</button>`);
+  else if(s.chrono) tools.push(`<button class="btn" data-act="tm-start" data-k="${s.chrono}" data-hv="${hv}">${svg('chrono')}Lancer le chrono</button>`);
+  if(s.tools && s.tools.includes('lf')) tools.push(`<a class="btn ghost" href="#adresse" data-act="close">${svg('target')}Noter mes LF</a>`);
+  const inCal = (HV_CAL[d] || []).includes(sid);
+  return `
+  <div class="sh-title"><span class="tag ${s.tag[1]}">${s.tag[0]}</span><h2>${esc(s.title)}</h2><p>${esc(s.dur)} · ${inCal ? esc(cap(frDate(parseISO(d), {weekday:'long', day:'numeric', month:'long'}))) : 'Prépa Hiver Canet'}</p></div>
+  ${s.club ? `<div class="note hv-club"><b>Du club · à faire, important</b>${esc(HV_CLUB)}</div>` : ''}
+  ${tools.length ? `<div class="row">${tools.join('')}</div>` : ''}
+  <section><div class="h-sec"><h2>Objectif</h2></div><ul class="ul">${s.obj.map(o => `<li>${esc(o)}</li>`).join('')}</ul></section>
+  ${s.poses ? hvPosesHTML() : ''}
+  ${s.blocks ? `<section><div class="h-sec"><h2>Déroulé</h2></div><div class="blocks">${s.blocks.map((b, i) => `<div class="blk"><span class="blk-i">${i + 1}</span><div><h4>${esc(b.t)}${b.v ? `<span>${esc(b.v)}</span>` : ''}</h4><p>${esc(b.c)}</p>${b.r || b.k ? `<div class="meta">${b.r ? `<span>Récup : ${esc(b.r)}</span>` : ''}${b.k ? `<span>Réussite : ${esc(b.k)}</span>` : ''}</div>` : ''}</div></div>`).join('')}</div></section>` : ''}
+  ${s.dist ? hvDistHTML(s.dist, vma) : ''}
+  ${s.pace ? hvPaceHTML(vma) : ''}
+  ${s.coach ? `<section><div class="h-sec"><h2>Points de coaching</h2></div><ul class="ul">${s.coach.map(c => `<li>${esc(c)}</li>`).join('')}</ul></section>` : ''}
+  <div class="note"><b>Repère</b>${esc(s.tip)}</div>
+  ${vids.length ? `<section><div class="h-sec"><h2>Vidéos</h2><span class="eyebrow">${vids.length}</span></div><div class="stack">${vids.map(vidCard).join('')}</div></section>` : ''}
+  <section class="card stack-lg" id="valid">${validHTML(sid, null, p)}</section>`;
 }
 
 /* ---------- Planning école : l'emploi du temps ---------- */
@@ -4406,6 +4796,7 @@ function trDayHTML(d, t0){
       items.push({k:s.slot === 'Matin' ? 600 : s.slot === 'Après-midi' ? 900 : 720, h:`<button class="tr-it prog ${dn ? 'done' : ''}" data-act="open" data-sid="${sid}" data-w="${w}" style="--c:var(--gold)"><span class="tr-time"><b>${s.slot === 'Séance courte' ? 'Court' : s.slot === 'Après-midi' ? 'Aprèm' : 'Matin'}</b><small>S${w + 1}</small></span><i></i><span class="tr-main"><b>${esc(s.title)}</b><small>Intersaison · ${esc(s.dur)}</small></span><span class="check ${dn ? 'on' : ''}">${svg('check')}</span></button>`});
     });
   }
+  (HV_CAL[d] || []).forEach(sid => { const s = HV_SES[sid], dn = hvDone(d, sid); items.push({k:hvOrder(sid), h:`<button class="tr-it prog hv ${dn ? 'done' : ''}" data-act="hv-open" data-sid="${sid}" data-d="${d}" style="--c:#7fd6ff"><span class="tr-time"><b>Hiver</b><small>${esc(s.short)}</small></span><i></i><span class="tr-main"><b>${esc(s.title)}</b><small>Prépa Hiver Canet · ${esc(s.dur)}</small></span><span class="check ${dn ? 'on' : ''}">${svg('check')}</span></button>`}); });
   ourMatches().filter(m => iso(new Date(m.date)) === d).forEach(m => { const mt = new Date(m.date); items.push({k:mt.getHours() * 60 + mt.getMinutes(), h:matchItHTML(m)}); });
   items.sort((a, b) => a.k - b.k);
   return `<div class="tr-day ${d === t0 ? 'today' : ''} ${d < t0 ? 'past' : ''}"><div class="tr-dh"><b>${esc(cap(frDate(dt, {weekday:'long'})))}</b><span>${esc(frDate(dt, {day:'numeric', month:'short'}))}${d === t0 ? ' · aujourd’hui' : ''}</span></div>
@@ -5567,6 +5958,7 @@ function vMental(){
   <section class="affiche stack">
     <button data-act="zoom" data-src="img/affiche.jpg" aria-label="Agrandir mon affiche"><img src="img/affiche.jpg" alt="Affiche De l’ombre à la lumière : départ, fondations, construction, progression, performance, arrivée dans la lumière"></button>
   </section>
+  ${entTeaser()}
   ${coachTeaser()}
   ${phrasesTeaser()}
   ${mjTeaser()}
@@ -5601,6 +5993,197 @@ function vMental(){
     <div class="h-sec"><h2>Citations</h2></div>
     <div class="stack">${QUOTES.map(q => `<div class="note"><b>${esc(q[1])}</b>« ${esc(q[0])} »</div>`).join('')}</div>
   </section>`;
+}
+
+/* ---------- Mental › Mon entretien de mi-saison : le questionnaire du club et l'auto-évaluation ---------- */
+// Textes du club recopiés tels quels (Reference/Entretien mi-saison). Les réponses : collection `entretien`, document ENT_ID
+// {nom, r:{1…21}, forts:{0,1,2}, axes:{0,1,2}, n:{critère: 1…10}, com}. Enregistrées pendant la saisie, gardées sur le téléphone.
+const ENT_ID = 'mi-2026';
+const ENT_INTRO = [
+  'L’objectif de ce questionnaire est de dresser un bilan de ta première partie de saison, de comprendre ton ressenti et de mieux t’accompagner dans ton parcours de formation, que ce soit au sein de ton équipe U18 Élite ou auprès du groupe NF1.',
+  'Il n’y a pas de bonne ou de mauvaise réponse. Nous souhaitons que tu sois sincère, objective et constructive. Ton ressenti est important, qu’il soit positif ou négatif.',
+  'N’hésite pas à développer tes réponses et à donner des exemples concrets.',
+];
+const ENT_END = ['Tu es libre de ne pas aborder les sujets relevant de ta vie privée.', 'L’objectif du centre d’entraînement est de te permettre de grandir, de progresser, de prendre confiance et de t’épanouir dans ton parcours sportif.'];
+const ENT_Q = [
+  {s:'Environnement du club et bien-être', q:[
+    [1, 'Comment te sens-tu au sein du club et du centre d’entraînement depuis le début de saison ? Cela correspond-il à tes attentes initiales ?'],
+    [2, 'Arrives-tu à trouver un bon équilibre entre ta scolarité, ta vie personnelle, tes entraînements et tes matchs ? Comment te sens-tu physiquement et mentalement ?'],
+    [3, 'Que penses-tu de l’organisation du centre d’entraînement et de l’accompagnement proposé par le club ? Quels sont les points positifs et les aspects à améliorer ?']]},
+  {s:'Équipe U18 Élite – entraînements et vie de groupe', q:[
+    [4, 'Comment te sens-tu au sein de ton équipe U18 Élite ? Te sens-tu intégrée, respectée et épanouie auprès de tes coéquipières ?'],
+    [5, 'Que penses-tu de l’organisation et du contenu des entraînements U18 Élite (intensité, exigence, travail technique et tactique, préparation des matchs) ? Estimes-tu qu’ils te permettent de progresser ?'],
+    [6, 'Quel bilan fais-tu de cette première partie de saison avec ton équipe U18 Élite ? Quels sont les principaux points forts et axes d’amélioration du collectif, humainement et sportivement ?'],
+    [7, 'Comment perçois-tu ton rôle dans cette équipe ? Es-tu satisfaite de tes responsabilités, de ton temps de jeu et de la confiance qui t’est accordée ?']]},
+  {s:'Encadrement sportif U18 Élite', q:[
+    [8, 'Comment ressens-tu l’accompagnement de ton entraîneur U18 Élite (communication, pédagogie, corrections, encouragements, disponibilité et coaching en match) ?'],
+    [9, 'Te sens-tu écoutée, respectée et suffisamment en confiance avec ton entraîneur pour poser des questions, prendre des initiatives et jouer sans appréhension de commettre des erreurs ?'],
+    [10, 'Qu’apprécies-tu dans le fonctionnement de ton entraîneur U18 Élite et qu’aimerais-tu voir évoluer pour la deuxième partie de saison ?']]},
+  {s:'Entraînements et intégration au groupe NF1', q:[
+    [11, 'Comment vis-tu les entraînements avec le groupe NF1 ? Que penses-tu du niveau d’exigence, de l’intensité, du contenu et de la fréquence des séances ?'],
+    [12, 'Qu’est-ce que les entraînements avec la NF1 t’apportent dans ta progression ? Arrives-tu à réutiliser ce que tu apprends dans les matchs de ton équipe U18 Élite ?'],
+    [13, 'Comment te sens-tu auprès des joueuses de NF1 ? Te sens-tu intégrée, respectée et encouragée ? Oses-tu pleinement t’exprimer sur le terrain ?'],
+    [14, 'Si tu as déjà intégré le groupe lors d’un match NF1, comment as-tu vécu cette expérience, que tu sois entrée en jeu ou non ? Qu’en as-tu retenu ?', 'Si tu n’as pas encore vécu cette expérience, quelles sont tes attentes ou tes éventuelles appréhensions ?']]},
+  {s:'Encadrement sportif NF1 et suivi de ta formation', q:[
+    [15, 'Comment ressens-tu l’accompagnement du staff NF1 (communication, corrections, encouragements, confiance, disponibilité) ? Qu’apprécies-tu et qu’aimerais-tu voir évoluer ?'],
+    [16, 'Trouves-tu que le travail et les attentes des entraîneurs U18 Élite et NF1 sont complémentaires ? Ressens-tu une cohérence dans ton accompagnement et ton suivi individuel, ou rencontres-tu certaines difficultés ?']]},
+  {s:'Bilan sportif individuel', q:[
+    [17, 'Es-tu satisfaite de ta première partie de saison, de tes performances, de ton investissement et de ta progression, aussi bien en U18 Élite qu’auprès du groupe NF1 ? Pourquoi ?'],
+    [18, 'Quels sont aujourd’hui tes trois principaux points forts et tes trois principaux axes de progression ?']]},
+  {s:'Ambitions et objectifs', q:[
+    [19, 'Quelles sont tes ambitions dans le basket à court et à long terme ? Comment imagines-tu la suite de ton parcours sportif ?'],
+    [20, 'Quels sont tes objectifs pour la deuxième partie de saison, en U18 Élite et auprès du groupe NF1 ? Quels efforts es-tu prête à fournir et de quel accompagnement as-tu besoin pour les atteindre ?']]},
+  {s:'Expression libre', q:[
+    [21, 'Y a-t-il un sujet, une difficulté, une inquiétude, une frustration ou une suggestion que tu souhaites partager et que tu n’as pas encore eu l’occasion d’exprimer ?']]},
+];
+const ENT_AE = [
+  {s:'Bien-être et épanouissement', c:[['bc', 'Bien-être au sein du club'], ['eq', 'Équilibre entre scolarité, basket et vie personnelle'], ['fat', 'Gestion de la fatigue et récupération']]},
+  {s:'Équipe U18 Élite', c:[['u_ep', 'Épanouissement au sein de l’équipe'], ['u_conf', 'Confiance en soi sur le terrain'], ['u_ent', 'Relation avec ton entraîneur'], ['u_inv', 'Investissement aux entraînements'], ['u_role', 'Satisfaction concernant ton rôle et ton temps de jeu'], ['u_off', 'Performance offensive'], ['u_def', 'Performance défensive'], ['u_reg', 'Régularité des performances'], ['u_com', 'Communication et esprit collectif']]},
+  {s:'Intégration au groupe NF1', c:[['n_int', 'Intégration auprès des joueuses seniors'], ['n_conf', 'Confiance en soi sur le terrain'], ['n_staff', 'Relation avec le staff NF1'], ['n_inv', 'Investissement aux entraînements'], ['n_adap', 'Capacité d’adaptation au niveau NF1'], ['n_init', 'Capacité à prendre des initiatives'], ['n_cons', 'Compréhension des consignes et des attentes du staff']]},
+  {s:'Progression et développement individuel', c:[['p_tech', 'Progression technique'], ['p_tac', 'Progression tactique'], ['p_phy', 'Progression physique'], ['p_conc', 'Concentration et écoute'], ['p_auto', 'Autonomie et maturité sportive']]},
+  {s:'Bilan général', c:[['b_u18', 'Satisfaction de ta première partie de saison en U18 Élite'], ['b_nf1', 'Satisfaction de ton expérience auprès du groupe NF1'], ['b_glob', 'Satisfaction globale de ton parcours au centre d’entraînement'], ['b_mot', 'Motivation pour la deuxième partie de saison']]},
+];
+const ENT_SCALE = [[1, 3, 'Très insuffisant', '#e8573a'], [4, 5, 'Insuffisant', '#ff8a3d'], [6, 7, 'Satisfaisant', '#ffd23f'], [8, 9, 'Très satisfaisant', '#2fd9b9'], [10, 10, 'Excellent', '#5b95ff']];
+const entScale = v => ENT_SCALE.find(([a, b]) => v >= a && v <= b) || ENT_SCALE[0];
+const ENT_NQ = 21, ENT_NC = ENT_AE.reduce((a, g) => a + g.c.length, 0);
+const entDoc = () => S.entretien[ENT_ID] || {};
+const entTxt = v => String(v == null ? '' : v).trim();
+const entAnswered = d => ENT_Q.flatMap(g => g.q).filter(([n]) => n === 18 ? [0, 1, 2].some(i => entTxt((d.forts || {})[i]) || entTxt((d.axes || {})[i])) : entTxt((d.r || {})[n])).length;
+const entNoted = d => Object.values(d.n || {}).filter(v => Number.isFinite(v)).length;
+const entAvg = (d, g) => { const v = g.c.map(([k]) => (d.n || {})[k]).filter(Number.isFinite); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+const entFmt = v => String(Math.round(v * 10) / 10).replace('.', ',');
+const entRows = v => Math.min(16, Math.max(3, String(v || '').split('\n').reduce((a, l) => a + Math.ceil((l.length + 1) / 40), 0) + 1));
+const entCountHTML = d => `<span><b>${entAnswered(d)}</b>/${ENT_NQ} réponses</span><span><b>${entNoted(d)}</b>/${ENT_NC} notes</span>`;
+const ENT = {seg: 'q'};
+function entTeaser(){
+  const d = entDoc(), a = entAnswered(d), n = entNoted(d), done = a === ENT_NQ && n === ENT_NC;
+  return `<a class="ent-teaser" href="#entretien"><span class="ent-ic">${svg('mental')}</span><span class="ent-tt"><small class="eyebrow">${done ? 'Prêt pour l’entretien' : 'Nouveau · entretien individuel'}</small><b>Mon entretien de mi-saison</b><span class="small muted">Le questionnaire du club et mon auto-évaluation · ${a}/${ENT_NQ} réponses · ${n}/${ENT_NC} notes</span></span>${svg('next')}</a>`;
+}
+function entQItem([n, q, q2], d){
+  if(n === 18){
+    const L = (k, t) => `<div class="ent-3"><span class="ent-3t">${t}</span>${[0, 1, 2].map(i => `<input type="text" maxlength="160" data-ent="${k}.${i}" value="${esc((d[k] || {})[i] || '')}" placeholder="${i + 1}." aria-label="${t} ${i + 1}">`).join('')}</div>`;
+    const ok = [0, 1, 2].some(i => entTxt((d.forts || {})[i]) || entTxt((d.axes || {})[i]));
+    return `<div class="ent-q ${ok ? 'ok' : ''}"><p class="ent-ql"><b>${n}.</b> ${esc(q)}</p>${L('forts', 'Points forts')}${L('axes', 'Axes de progression')}</div>`;
+  }
+  const v = (d.r || {})[n] || '';
+  return `<div class="ent-q ${entTxt(v) ? 'ok' : ''}"><label class="ent-ql" for="ent-r${n}"><b>${n}.</b> ${esc(q)}</label>${q2 ? `<p class="ent-ql">${esc(q2)}</p>` : ''}
+    <textarea id="ent-r${n}" rows="${entRows(v)}" maxlength="4000" data-ent="r.${n}" placeholder="Ta réponse…">${esc(v)}</textarea></div>`;
+}
+function entQHTML(d){
+  return `<section class="ent-intro">${ENT_INTRO.map(p => `<p>${esc(p)}</p>`).join('')}${dictHint}</section>
+  <div class="ent-nom"><label for="ent-nom">Nom et prénom</label><input id="ent-nom" type="text" maxlength="60" data-ent="nom" value="${esc(d.nom || '')}" autocomplete="name"></div>
+  ${ENT_Q.map((g, i) => `<section class="ent-sec"><div class="ent-sh"><i>${i + 1}</i><h2>${esc(g.s)}</h2></div>${g.q.map(q => entQItem(q, d)).join('')}</section>`).join('')}
+  <section class="ent-intro ent-end">${ENT_END.map(p => `<p>${esc(p)}</p>`).join('')}</section>`;
+}
+function entCrit(k, l, d){
+  const v = (d.n || {})[k], sc = Number.isFinite(v) ? entScale(v) : null;
+  return `<div class="ent-c ${sc ? 'ok' : ''}"><div class="ent-cl"><span>${esc(l)}</span><b style="--c:${sc ? sc[3] : 'var(--dim)'}">${sc ? v : '…'}<small>/10</small></b></div>
+    <div class="ent-nums" role="group" aria-label="${esc(l)}">${Array.from({length:10}, (_, i) => i + 1).map(x => `<button data-act="ent-n" data-k="${k}" data-v="${x}" aria-pressed="${v === x}" aria-label="${x} sur 10" style="--c:${entScale(x)[3]}">${x}</button>`).join('')}</div>
+    ${sc ? `<small class="ent-sl" style="color:${sc[3]}">${sc[2]}</small>` : ''}</div>`;
+}
+function entAeHTML(d){
+  const any = entNoted(d) > 0;
+  return `<section class="ent-intro"><p>Pour chaque critère, attribue-toi une note de 1 à 10 en étant la plus sincère et objective possible.</p>
+    <div class="ent-scale">${ENT_SCALE.map(([a, b, l, c]) => `<span style="--c:${c}"><b>${a === b ? a : `${a} à ${b}`}</b>${l}</span>`).join('')}</div></section>
+  ${ENT_AE.map((g, i) => { const av = entAvg(d, g); return `<section class="ent-sec"><div class="ent-sh"><i>${i + 1}</i><h2>${esc(g.s)}</h2>${av != null ? `<em class="ent-avg" style="--c:${entScale(Math.round(av))[3]}">${entFmt(av)}</em>` : ''}</div>${g.c.map(([k, l]) => entCrit(k, l, d)).join('')}</section>`; }).join('')}
+  <div class="ent-q ${entTxt(d.com) ? 'ok' : ''}"><label class="ent-ql" for="ent-com">Commentaire complémentaire (facultatif)</label><textarea id="ent-com" rows="${entRows(d.com)}" maxlength="4000" data-ent="com" placeholder="Ce que tu veux ajouter…">${esc(d.com || '')}</textarea></div>
+  ${any ? `<section class="card stack ent-sum"><div class="h-sec" style="margin:0"><h2>Mes moyennes</h2><span class="eyebrow">sur 10</span></div>
+    ${ENT_AE.map(g => { const av = entAvg(d, g); return `<div class="ent-bar"><span>${esc(g.s)}</span><i><u style="width:${av != null ? av * 10 : 0}%;background:${av != null ? entScale(Math.round(av))[3] : 'transparent'}"></u></i><b>${av != null ? entFmt(av) : '—'}</b></div>`; }).join('')}</section>` : ''}`;
+}
+function vEntretien(){
+  const d = entDoc(), a = entAnswered(d), n = entNoted(d);
+  return `
+  ${crumb('mental', 'Mental')}
+  <section class="vw-head ent-head">
+    <span class="eyebrow gold">Mental · entretien individuel</span>
+    <h1 class="coach-t">Mon entretien<em>de mi-saison</em></h1>
+    <p class="muted">Saison 2026/2027 · U18 Élite et groupe NF1. Tes réponses s’enregistrent toutes seules, sur ton téléphone.</p>
+    <div class="ent-count" id="ent-count">${entCountHTML(d)}</div>
+  </section>
+  <div class="seg2 ent-seg" role="group" aria-label="Partie">${[['q', 'Le questionnaire', `${a}/${ENT_NQ}`], ['ae', 'Mon auto-évaluation', `${n}/${ENT_NC}`]].map(([k, l, c]) => `<button data-act="ent-seg" data-k="${k}" aria-pressed="${ENT.seg === k}">${l}<small>${c}</small></button>`).join('')}</div>
+  ${ENT.seg === 'ae' ? entAeHTML(d) : entQHTML(d)}
+  ${ENT.seg === 'q' ? `<button class="btn block" data-act="ent-seg" data-k="ae" data-top="1">${svg('next')}Passer à mon auto-évaluation</button>` : ''}
+  <section class="card stack ent-send">
+    <div class="h-sec" style="margin:0"><h2>Pour mon entretien</h2><span class="eyebrow">${a}/${ENT_NQ} · ${n}/${ENT_NC}</span></div>
+    <p class="small muted">Quand tu es prête : envoie tes réponses, copie-les, ou garde-les en PDF (dans la fenêtre d’impression, choisis « Enregistrer en PDF »).</p>
+    <div class="row"><button class="btn" data-act="ent-share">${svg('send')}Envoyer</button><button class="btn ghost" data-act="ent-copy">${svg('list')}Copier</button><button class="btn ghost" data-act="ent-print">${svg('book')}PDF</button></div>
+  </section>`;
+}
+// Le texte complet, dans la forme du club (pour WhatsApp, un e-mail, les notes).
+function entText(d){
+  const L = ['ENTRETIEN INDIVIDUEL DE MI-SAISON', 'Saison 2026/2027', '', `Nom et prénom : ${entTxt(d.nom)}`, ''];
+  ENT_Q.forEach((g, i) => {
+    L.push(`🔵 ${i + 1}. ${g.s.toUpperCase()}`, '');
+    g.q.forEach(([n, q, q2]) => {
+      L.push(`${n}. ${q}`); if(q2) L.push(q2);
+      if(n === 18){
+        L.push('Points forts :', ...[0, 1, 2].map(k => `• ${entTxt((d.forts || {})[k])}`), 'Axes de progression :', ...[0, 1, 2].map(k => `• ${entTxt((d.axes || {})[k])}`), '');
+      } else L.push(`Réponse : ${entTxt((d.r || {})[n])}`, '');
+    });
+  });
+  L.push('', 'AUTO-ÉVALUATION INDIVIDUELLE DE MI-SAISON', 'Saison 2026/2027', '');
+  ENT_AE.forEach(g => {
+    L.push(`🔵 ${g.s.toUpperCase()}`);
+    g.c.forEach(([k, l]) => { const v = (d.n || {})[k]; L.push(`▪️ ${l} : ${Number.isFinite(v) ? v : '…'}/10`); });
+    L.push('');
+  });
+  L.push(`💬 Commentaire complémentaire : ${entTxt(d.com)}`);
+  return L.join('\n').trim();
+}
+// La version à imprimer (ou à enregistrer en PDF) : noir sur blanc, comme le document du club.
+function entPrintHTML(d){
+  const P = t => esc(t).replace(/\n/g, '<br>');
+  return `<h1>Entretien individuel de mi-saison</h1><p class="pd-sub">Saison 2026/2027</p><p><b>Nom et prénom :</b> ${esc(entTxt(d.nom))}</p>
+    ${ENT_INTRO.map(p => `<p class="pd-i">${esc(p)}</p>`).join('')}
+    ${ENT_Q.map((g, i) => `<h2>${i + 1}. ${esc(g.s)}</h2>${g.q.map(([n, q, q2]) => `<div class="pd-q"><p class="pd-qq"><b>${n}.</b> ${esc(q)}${q2 ? `<br>${esc(q2)}` : ''}</p>${n === 18
+      ? `<p><b>Points forts :</b></p><ol>${[0, 1, 2].map(k => `<li>${esc(entTxt((d.forts || {})[k]))}</li>`).join('')}</ol><p><b>Axes de progression :</b></p><ol>${[0, 1, 2].map(k => `<li>${esc(entTxt((d.axes || {})[k]))}</li>`).join('')}</ol>`
+      : `<p class="pd-r">${P(entTxt((d.r || {})[n])) || '&nbsp;'}</p>`}</div>`).join('')}`).join('')}
+    ${ENT_END.map(p => `<p class="pd-i">${esc(p)}</p>`).join('')}
+    <h1 class="pd-break">Auto-évaluation individuelle de mi-saison</h1><p class="pd-sub">Saison 2026/2027 · notes de 1 à 10</p>
+    <p class="pd-i">${ENT_SCALE.map(([a, b, l]) => `${a === b ? a : `${a} à ${b}`} : ${l}`).join(' · ')}</p>
+    ${ENT_AE.map(g => `<h2>${esc(g.s)}</h2><table>${g.c.map(([k, l]) => { const v = (d.n || {})[k]; return `<tr><td>${esc(l)}</td><td class="pd-n">${Number.isFinite(v) ? v : '…'}/10</td></tr>`; }).join('')}</table>`).join('')}
+    <h2>Commentaire complémentaire</h2><p class="pd-r">${P(entTxt(d.com)) || '&nbsp;'}</p>`;
+}
+function entInput(el){
+  if(!canWrite()) return;
+  const d = JSON.parse(JSON.stringify(entDoc()));
+  setPath(d, el.dataset.ent, String(el.value).slice(0, 4000));
+  d.at = Date.now(); d.by = meId();
+  S.entretien = {...S.entretien, [ENT_ID]:d};
+  setLater('entretien', ENT_ID, d, 700);
+  const c = $('#ent-count'); if(c) c.innerHTML = entCountHTML(d);
+  const q = el.closest('.ent-q'); if(q) q.classList.toggle('ok', [...q.querySelectorAll('textarea,input')].some(x => x.value.trim()));
+  if(el.tagName === 'TEXTAREA' && el.scrollHeight > el.clientHeight + 2) el.rows = Math.min(16, el.rows + 1);
+}
+function entNote(el){
+  if(!guard()) return;
+  const k = el.dataset.k, v = +el.dataset.v, d = JSON.parse(JSON.stringify(entDoc()));
+  d.n = {...(d.n || {})};
+  if(d.n[k] === v) delete d.n[k]; else d.n[k] = v;
+  d.at = Date.now(); d.by = meId();
+  S.entretien = {...S.entretien, [ENT_ID]:d};
+  rerender(); save('entretien', ENT_ID, d);
+  if(entNoted(d) === ENT_NC && d.n[k] === v){ audioInit(); burstAt(el, {n:46, v:1}); chime([1047, 1319, 1568, 2093]); toast('Auto-évaluation complète. Bravo pour ta sincérité.'); }
+}
+async function entShare(){
+  const t = entText(entDoc());
+  if(navigator.share){ try{ await navigator.share({title:'Mon entretien de mi-saison', text:t}); return; }catch(e){ if(e && e.name === 'AbortError') return; } }
+  location.href = 'https://wa.me/?text=' + encodeURIComponent(t);
+}
+function entCopy(){
+  const t = entText(entDoc());
+  const done = () => toast('Tes réponses sont copiées. Colle-les dans un message ou un e-mail.');
+  const no = () => toast('Copie impossible ici : utilise « Envoyer ».');
+  try{ navigator.clipboard.writeText(t).then(done, no); }catch{ no(); }
+}
+// Le document à imprimer reste caché à l'écran ; à l'impression, il remplace la page (règles @media print, body.printing).
+function entPrint(){
+  let el = $('#print-doc');
+  if(!el){ el = document.createElement('div'); el.id = 'print-doc'; document.body.appendChild(el); }
+  el.innerHTML = entPrintHTML(entDoc());
+  document.body.classList.add('printing');
+  addEventListener('afterprint', () => document.body.classList.remove('printing'), {once:true});
+  setTimeout(() => { try{ window.print(); }catch{ toast('Impression impossible ici : utilise « Envoyer ».'); } }, 60);
 }
 
 /* ---------- Mes phrases : au positif, sans négation ---------- */
@@ -6095,15 +6678,16 @@ function prepRange(el){
 
 // Bannière « Appli à jour » : une fois par nouvelle version, après l'allumage des projecteurs.
 // À chaque mise en ligne : APP_V = le numéro de sw.js (alice-v22 → 22), et la phrase MAJ_TXT.
-const APP_V = 29;
+const APP_V = 30;
 const ntfLbl = n => n.hrt && !n.t ? 'un nouveau message de la semaine' : ntfTitle(n);
 const NB = ['', 'une', 'deux', 'trois', 'quatre', 'cinq'];
 // Ce qui attend sur l'accueil, mis bout à bout : « A, B et C t'attendent sur ton accueil. »
 const MAJ_TXT = () => {
   const a = [prepNext() && [prepNext().maj, 0], ntfNext() && [ntfLbl(ntfNext()), 0], souvNext() && ['une vidéo souvenir', 0], nvNext() && (k => [k > 1 ? `${NB[k] || k} nouvelles vidéos` : 'une nouvelle vidéo', k > 1])(VIDS.filter(v => v.nv === nvNext().id).length)].filter(Boolean);
-  if(!a.length) return 'Nouveau : ta prépa d’avant-match et tes mots pour le match, dans Mental › Ma bibliothèque.';
+  const NEW = 'Nouveau : la 2e phase dans Bilan, ta Prépa Hiver Canet dans Programme et ton entretien de mi-saison dans Mental.';
+  if(!a.length) return NEW;
   const s = a.length > 1 ? a.slice(0, -1).map(x => x[0]).join(', ') + ' et ' + a.at(-1)[0] : a[0][0];
-  return s[0].toUpperCase() + s.slice(1) + (a.length > 1 || a[0][1] ? ' t’attendent' : ' t’attend') + ' sur ton accueil.';
+  return NEW + ' ' + s[0].toUpperCase() + s.slice(1) + (a.length > 1 || a[0][1] ? ' t’attendent' : ' t’attend') + ' sur ton accueil.';
 };
 
 // Nouvelles vidéos : une carte sur l'accueil, juste sous le message de la semaine, avec le message et les vidéos (miniatures), qui propose de les
@@ -6659,6 +7243,7 @@ function renderSheet(){
   if(!SH) return;
   let eb = '', html = '';
   if(SH.type === 'session'){ const s = SES[SH.sid]; eb = `${s.day} · ${s.slot} · S${SH.w+1}`; html = shSession(SH.sid, SH.w); }
+  else if(SH.type === 'hv'){ eb = 'Prépa Hiver Canet'; html = shHiver(SH.sid, SH.d); }
   else if(SH.type === 'thread'){ eb = 'Discussion'; html = shThread(); }
   else if(SH.type === 'match'){ eb = S.mSeg === 'avant' ? 'Préparation du match' : S.mSeg === 'pendant' ? 'Pendant le match' : 'Bilan du match'; html = shMatch(SH.mid); }
   else if(SH.type === 'prompts'){ eb = 'Nouvelle discussion'; html = shPrompts(); }
@@ -6817,16 +7402,18 @@ function timerHTML(){
   const p = TM.plan[TM.i], nx = TM.plan.slice(TM.i+1).find(x => x.kind === 'work');
   const C = 2 * Math.PI * 120;
   const workIdx = TM.plan.slice(0, TM.i+1).filter(x => x.kind === 'work').length, workTot = TM.plan.filter(x => x.kind === 'work').length;
-  const phaseName = {work:'Effort', rest:'Récup', long:'Récup longue', prep:'Prêt ?'}[p.kind];
+  const phaseName = p.soft ? (p.kind === 'work' ? 'Posture' : 'On change') : {work:'Effort', rest:'Récup', long:'Récup longue', prep:'Prêt ?'}[p.kind];
+  const pic = p.pic || (p.kind === 'prep' && TM.plan[1] && TM.plan[1].pic), dTxt = q => `${q.dist}${q.dist2 ? '–' + q.dist2 : ''}`;
   const left = Math.ceil(TM.left);
-  return `<section class="tm" data-kind="${p.kind}">
+  return `<section class="tm ${p.soft ? 'soft' : ''}" data-kind="${p.kind}">
     <div class="row" style="justify-content:space-between;width:100%"><span class="eyebrow">${esc(meta.t)}</span><button class="rbtn" style="width:40px;height:40px" data-act="tm-mute" aria-label="${S.mute?'Activer':'Couper'} le son">${svg(S.mute?'mute':'sound')}</button></div>
     <div class="tm-phase">${phaseName}</div>
     <div class="ring"><svg viewBox="0 0 260 260"><circle class="bg" cx="130" cy="130" r="120"/><circle class="fg" id="tm-ring" cx="130" cy="130" r="120" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${(C * (1 - TM.left / p.dur)).toFixed(1)}"/></svg>
-      <div class="ring-c"><b id="tm-sec">${left >= 60 ? fmtClock(left) : left}</b><span>${p.serie ? `Série ${p.serie}/${p.series}` : ''}${p.n ? ` · ${p.n}/${p.of}` : ''}</span></div></div>
+      <div class="ring-c"><b id="tm-sec">${left >= 60 ? fmtClock(left) : left}</b><span>${[p.serie ? `${p.soft ? 'Tour' : 'Série'} ${p.serie}/${p.series}` : '', p.n ? `${p.n}/${p.of}` : ''].filter(Boolean).join(' · ')}</span></div></div>
+    ${pic ? `<span class="hv-pic tm-pic">${hvPic(pic)}</span>` : ''}
     <p class="tm-label">${esc(p.kind === 'prep' ? (TM.plan[1]?.label || '') : p.label)}</p>
-    ${p.dist || (p.kind === 'prep' && TM.plan[1]?.dist) ? (() => { const q = p.dist ? p : TM.plan[1]; return `<div class="tm-dist"><span>Cible ${q.dist} m</span>${q.loop ? `<span class="b">${tours(q.dist, q.loop)}</span>` : ''}</div>`; })() : ''}
-    <p class="tm-next">Effort ${Math.min(workIdx, workTot)}/${workTot}${nx && p.kind !== 'prep' ? ` · ensuite : ${esc(nx.label)}${nx.dist ? ` (${nx.dist} m)` : ''}` : ''}</p>
+    ${p.dist || (p.kind === 'prep' && TM.plan[1]?.dist) ? (() => { const q = p.dist ? p : TM.plan[1]; return `<div class="tm-dist"><span>Cible ${dTxt(q)} m</span>${q.loop ? `<span class="b">${tours(q.dist, q.loop)}</span>` : ''}</div>`; })() : ''}
+    <p class="tm-next">${p.soft ? 'Posture' : 'Effort'} ${Math.min(workIdx, workTot)}/${workTot}${nx && p.kind !== 'prep' && !p.soft ? ` · ensuite : ${esc(nx.label)}${nx.dist ? ` (${dTxt(nx)} m)` : ''}` : ''}</p>
     <div class="tm-ctl">
       <button class="rbtn" data-act="tm-prev" aria-label="Étape précédente">${svg('prev')}</button>
       <button class="rbtn big" data-act="tm-pause" aria-label="${TM.paused?'Reprendre':'Pause'}">${svg(TM.paused?'play':'pause')}</button>
@@ -7070,6 +7657,13 @@ const ACT = {
   'ntf-keepread': el => ntfKeepRead(el),
   'maj-go': el => { if(el.dataset.swiped) return; majClose(true); },
   open: el => openSheet({type:'session', sid:el.dataset.sid, w:+el.dataset.w}),
+  'hv-open': el => openSheet({type:'hv', sid:el.dataset.sid, d:el.dataset.d || hvPickDate(el.dataset.sid)}),
+  phsel: el => { S.phSel = +el.dataset.p; S.jSel = null; rerender(); },
+  'ent-seg': el => { ENT.seg = el.dataset.k; rerender(); if(el.dataset.top) setTimeout(() => $('.ent-seg')?.scrollIntoView({behavior:CALM.matches ? 'auto' : 'smooth', block:'start'}), 60); },
+  'ent-n': el => entNote(el),
+  'ent-share': () => entShare(),
+  'ent-copy': () => entCopy(),
+  'ent-print': () => entPrint(),
   match: el => { const m = findMatch(el.dataset.mid); if(!m) return; S.mSeg = el.dataset.seg || (ended(m) ? 'apres' : Date.now() >= matchTime(m) - 15 * 60e3 ? 'pendant' : 'avant'); openSheet({type:'match', mid:m.id}); },
   mseg: el => { S.mSeg = el.dataset.seg; renderSheet(); $('#sheet').scrollTo({top:0}); },
   jsel: el => { S.jSel = +el.dataset.j; rerender(); },
@@ -7474,7 +8068,7 @@ const ACT = {
     toast(`Tour ${nx.tours.length} enregistré : ${nx.tours.at(-1).reduce((a,b)=>a+b,0)}/50.`);
   },
   bar: el => { S.barSel = [el.dataset.id, +el.dataset.i]; rerender(); },
-  'tm-start': el => tmStart(el.dataset.k),
+  'tm-start': el => { TM.hvd = el.dataset.hv ? el.dataset.hv.split('|')[1] : ''; tmStart(el.dataset.k); },
   'tm-pause': () => {
     if(!TM.plan) return;
     if(TM.paused){ TM.endAt = performance.now() + TM.left * 1000; TM.paused = false; audioInit(); }
@@ -7485,13 +8079,23 @@ const ACT = {
   'tm-prev': () => { if(TM.plan){ TM.i = Math.max(0, TM.i - 1); tmGo(); } },
   'tm-stop': () => tmStop(),
   'tm-mute': () => { S.mute = !S.mute; ls.set('oal-mute', S.mute); rerender(); },
-  'tm-valid': () => { const meta = PRESETS.find(p => p.k === TM.key); tmStop(); if(meta && meta.sid) openSheet({type:'session', sid:meta.sid, w:weekInfo().w}); setTimeout(() => $('#valid')?.scrollIntoView({block:'center'}), 120); },
+  'tm-valid': () => { const meta = PRESETS.find(p => p.k === TM.key), hd = TM.hvd; tmStop(); if(meta && meta.sid) openSheet(HV_SES[meta.sid] ? {type:'hv', sid:meta.sid, d:hd || hvPickDate(meta.sid)} : {type:'session', sid:meta.sid, w:weekInfo().w}); setTimeout(() => $('#valid')?.scrollIntoView({block:'center'}), 120); },
   vma: el => { const v = Math.min(22, Math.max(8, Math.round((S.settings.vma + +el.dataset.d) * 2) / 2)); setSetting({vma:v}); },
   allvma: () => { S.showAllVma = !S.showAllVma; rerender(); },
   'val-rpe': el => { S.val.rpe = +el.dataset.n; renderSheet(); },
   'val-feel': el => { S.val.feel = el.dataset.k; renderSheet(); },
   'val-save': el => {
     if(!guard()) return;
+    if(SH.type === 'hv'){
+      const k = hvKey(SH.d, SH.sid), d = {done:true, rpe:S.val.rpe || null, feel:S.val.feel || null, note:(S.drafts['val-note'] || '').trim(), at:Date.now(), by:meId()}, N = hvAll().length, n0 = hvCount();
+      audioInit(); burstAt(el, {n:56, v:1.1}); swell();
+      S.progress = {...S.progress, [k]:d}; S.drafts['val-note'] = ''; S.val = {};
+      rerender(); save('progress', k, d);
+      const n = hvCount();
+      if(n === N && n0 < N) setTimeout(() => { burst(innerWidth / 2, innerHeight * .4, {n:90, v:1.3}); chime([1047, 1319, 1568, 2093]); toast('Prépa Hiver Canet complète. Tu es prête pour la 2e phase.'); }, 650);
+      else { chime(); toast(n > n0 ? `Séance validée. ${n} / ${N} de ta Prépa Hiver.` : 'Séance validée.'); }
+      return;
+    }
     const k = pKey(SH.w, SH.sid), d = {done:true, rpe:S.val.rpe || null, feel:S.val.feel || null, note:(S.drafts['val-note'] || '').trim(), at:Date.now(), by:meId()};
     const w = SH.w, n0 = doneCount(), wk0 = weekDone(w);
     audioInit(); burstAt(el, {n:56, v:1.1}); swell();
@@ -7505,7 +8109,7 @@ const ACT = {
   },
   'val-undo': async () => {
     if(!guard()) return;
-    const k = pKey(SH.w, SH.sid); const prev = S.progress[k];
+    const k = SH.type === 'hv' ? hvKey(SH.d, SH.sid) : pKey(SH.w, SH.sid); const prev = S.progress[k];
     const nx = {...S.progress}; delete nx[k]; S.progress = nx; rerender();
     try{ await Store.del('progress', k); }catch(e){ S.progress = {...S.progress, [k]:prev}; rerender(); writeFail(e); }
   },
@@ -7569,6 +8173,7 @@ document.addEventListener('input', e => {
   const k = e.target.dataset && e.target.dataset.draft;
   if(k) S.drafts[k] = e.target.value;
   if(k === 'ph') S.phWarn = false;
+  if(e.target.dataset && e.target.dataset.ent) entInput(e.target);
   if(e.target.dataset && e.target.dataset.mu) muInput(e.target, false);
 });
 document.addEventListener('change', e => {
@@ -7587,7 +8192,7 @@ document.addEventListener('change', e => {
 });
 
 /* ================= Navigation ================= */
-const ROUTES = ['accueil','programme','inter','ecole','entrainements','systemes','motsjeu','routine','bilan','chrono','videos','mental','victoires','pensees','adresse','profil','coach','phrases','biblio','stats','muscu','rpe'];
+const ROUTES = ['accueil','programme','hiver','entretien','inter','ecole','entrainements','systemes','motsjeu','routine','bilan','chrono','videos','mental','victoires','pensees','adresse','profil','coach','phrases','biblio','stats','muscu','rpe'];
 function route(){
   const h = location.hash.replace('#','');
   const nt = ROUTES.includes(h) ? h : 'accueil';
@@ -7652,7 +8257,7 @@ async function boot(){
   S.cwKnown = cw !== null;
   Store.db = db;
   S.mode = cw === false ? 'readonly' : 'shared';
-  S.progress = {}; S.checkins = {}; S.shots = {}; S.threads = {}; S.videos = {}; S.msgs = {}; S.mots = {}; S.routines = {}; S.objectifs = {}; S.phrases = {}; S.stats = {}; S.muscu = {}; S.exos = {}; S.rpe = {}; S.ecole = {}; S.planning = {}; S.entrprep = {}; S.systemes = {};
+  S.progress = {}; S.checkins = {}; S.shots = {}; S.threads = {}; S.videos = {}; S.msgs = {}; S.mots = {}; S.routines = {}; S.objectifs = {}; S.phrases = {}; S.stats = {}; S.muscu = {}; S.exos = {}; S.rpe = {}; S.ecole = {}; S.planning = {}; S.entrprep = {}; S.systemes = {}; S.entretien = {};
   subscribeAll();
   if(SH) openSheet(SH);
   rerender();
