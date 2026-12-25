@@ -6630,6 +6630,7 @@ function souvRange(el, to='videos', msg){
 const PREPAS = [
   {id:'pm1', fin:'2026-11-29', f:['prepa-match.jpg', 'mots-match.jpg'], quand:'samedi 17 h', titre:'Ma prépa d’avant-match', match:'Canet – SGO · Halle Pierre de Coubertin', maj:'ta prépa d’avant-match pour Canet – SGO'},
   {id:'pm2', fin:'2026-12-07', f:['prepa-match-stc.jpg', 'mots-match-stc.jpg'], quand:'dimanche 15 h 30', titre:'Ma prépa d’avant-match', match:'St Chamond – Canet · Halle André Boulloche', maj:'ta prépa d’avant-match pour St Chamond – Canet'},
+  {id:'pm3', fin:'2027-01-11', f:['prepa-match-tls.jpg', 'mots-match-tls.jpg'], quand:'dimanche 10 janvier, 15 h 30', titre:'Ma prépa d’avant-match', match:'Toulouse – Canet · Salle René Lavergne', maj:'ta prépa d’avant-match pour Toulouse – Canet'},
 ];
 const prepDone = () => ls.get('oal-prep', []);
 const prepNext = () => { const a = PREPAS.at(-1); return a && !prepDone().includes(a.id) && Date.now() < new Date(a.fin + 'T00:00:00').getTime() ? a : null; };
@@ -6679,7 +6680,7 @@ function prepRange(el){
 
 // Bannière « Appli à jour » : une fois par nouvelle version, après l'allumage des projecteurs.
 // À chaque mise en ligne : APP_V = le numéro de sw.js (alice-v22 → 22), et la phrase MAJ_TXT.
-const APP_V = 31;
+const APP_V = 32;
 const ntfLbl = n => n.hrt && !n.t ? 'un nouveau message de la semaine' : ntfTitle(n);
 const NB = ['', 'une', 'deux', 'trois', 'quatre', 'cinq'];
 // Ce qui attend sur l'accueil, mis bout à bout : « A, B et C t'attendent sur ton accueil. »
@@ -6687,8 +6688,8 @@ const MAJ_PREV = ls.get('oal-maj', 0);   // la dernière version vue, lue avant 
 const MAJ_TXT = () => {
   const a = [prepNext() && [prepNext().maj, 0], ntfNext() && [ntfLbl(ntfNext()), 0], souvNext() && ['une vidéo souvenir', 0], nvNext() && (k => [k > 1 ? `${NB[k] || k} nouvelles vidéos` : 'une nouvelle vidéo', k > 1])(VIDS.filter(v => v.nv === nvNext().id).length)].filter(Boolean);
   const NEW = 'Nouveau : la 2e phase dans Bilan, ta Prépa Hiver Canet dans Programme et ton entretien de mi-saison dans Mental.';
-  const pre = 'Ton appli est prête. Bonne prépa et bonnes fêtes ! ' + (MAJ_PREV < 30 ? NEW + ' ' : '');
-  if(!a.length) return pre.trim();
+  const pre = MAJ_PREV < 30 ? NEW + ' ' : '';
+  if(!a.length) return pre.trim() || 'Ton appli est à jour.';
   const s = a.length > 1 ? a.slice(0, -1).map(x => x[0]).join(', ') + ' et ' + a.at(-1)[0] : a[0][0];
   return pre + s[0].toUpperCase() + s.slice(1) + (a.length > 1 || a[0][1] ? ' t’attendent' : ' t’attend') + ' sur ton accueil.';
 };
@@ -6826,6 +6827,8 @@ const LIB_TEXTS = [
 ];
 const LIB_IMGS = [
   // Les deux affiches du match : « hot » = les boutons dessinés sur l'affiche (en % de l'image), qui marchent dans l'appli.
+  {k:'affiche', f:'prepa-match-tls.jpg', t:'Ma prépa d’avant-match', s:'Affiche · Toulouse – Canet, dimanche 10 janvier', hrt:true, hot:[{x:3.33, y:14.48, w:51.33, h:2.67, go:'mots-match-tls.jpg', l:'Mes mots pour le match'}, {x:17.5, y:82.41, w:41.41, h:1.16, go:'mots-match-tls.jpg', l:'Je relis mes mots pour le match'}], alt:'Affiche « De l’ombre à la lumière » pour Toulouse – Canet : Alice de dos, maillot 12, dans la salle de Toulouse, puis la journée heure par heure, du samedi soir à l’entre-deux de 15 h 30, avec la route'},
+  {k:'affiche', f:'mots-match-tls.jpg', t:'Mes mots pour le match', s:'Affiche · Toulouse – Canet, extraits des mots du jeu', hrt:true, hot:[{x:80.38, y:1.27, w:16.95, h:2.26, go:'prepa-match-tls.jpg', l:'Retour à ma prépa'}, {x:2.67, y:93.51, w:94.67, h:4.01, go:'#motsjeu', l:'Tous les mots du jeu'}], alt:'Affiche « Mes mots pour le match » pour Toulouse – Canet : les mots et les phrases de chaque moment du match'},
   {k:'affiche', f:'prepa-match-stc.jpg', t:'Ma prépa d’avant-match', s:'Affiche · St Chamond – Canet, dimanche 6 décembre', hrt:true, hot:[{x:3.33, y:11.72, w:51.33, h:3.18, go:'mots-match-stc.jpg', l:'Mes mots pour le match'}, {x:17.5, y:79.08, w:41.41, h:1.38, go:'mots-match-stc.jpg', l:'Je relis mes mots pour le match'}], alt:'Affiche « Ma prépa d’avant-match » pour St Chamond – Canet : la journée heure par heure, du samedi soir à l’entre-deux de 15 h 30, avec la route'},
   {k:'affiche', f:'mots-match-stc.jpg', t:'Mes mots pour le match', s:'Affiche · St Chamond – Canet, extraits des mots du jeu', hrt:true, hot:[{x:80.38, y:1.27, w:16.95, h:2.26, go:'prepa-match-stc.jpg', l:'Retour à ma prépa'}, {x:2.67, y:93.51, w:94.67, h:4.01, go:'#motsjeu', l:'Tous les mots du jeu'}], alt:'Affiche « Mes mots pour le match » pour St Chamond – Canet : les mots et les phrases de chaque moment du match'},
   {k:'affiche', f:'prepa-match.jpg', t:'Ma prépa d’avant-match', s:'Affiche · Canet – SGO, samedi 28 novembre', hrt:true, hot:[{x:3.33, y:13.5, w:51.33, h:3.66, go:'mots-match.jpg', l:'Mes mots pour le match'}, {x:17.5, y:79.89, w:41.41, h:1.59, go:'mots-match.jpg', l:'Je relis mes mots pour le match'}], alt:'Affiche « Ma prépa d’avant-match » : la journée du match heure par heure, du vendredi soir à l’entre-deux de 17 h'},
